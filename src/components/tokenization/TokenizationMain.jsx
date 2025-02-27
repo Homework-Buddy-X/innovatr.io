@@ -1,0 +1,43 @@
+import "../../assets/css/tokenization/tokenization.css";
+import image1 from "../../assets/images/Layer 2.png";
+import image2 from "../../assets/images/Layer 3.png";
+import image3 from "../../assets/images/tokenizationMobile.png";
+
+
+function TokenizationMain() {
+  return (
+    <>
+      <section className="tokenization-main">
+        <div className="tokenization-left">
+          <img src={image2} alt="" />
+        </div>
+        <div className="tokenization-center">
+          <p className="colored bai">
+            Tokenization is changing the way <br /> we invest in creative works.
+          </p>
+          <h2  className="bai">Unlocking Ownership in Creativity</h2>
+          <span>
+            At Innovatr, we allow artists, creators, and investors to tokenize
+            music, art, real estate, and intellectual property, making
+            high-value assets accessible to everyone. <br /> <br /> Whether you're a creator
+            looking to raise funds or an investor seeking new opportunities,
+            Innovatr empowers you to be part of the future of creative
+            ownership.
+          </span>
+          <div className="buttons">
+            <button className="filled">Read More</button>
+            <button className="gradient-border-button">Whitepaper</button>
+          </div>
+        </div>
+
+        <div className="tokenization-right">
+          <img src={image1} alt="" />
+        </div>
+
+        <img className="tokenization-mobile" src={image3} alt="" />
+      </section>
+    </>
+  );
+}
+
+export default TokenizationMain;

@@ -1,0 +1,40 @@
+import "../assets/css/style.css";
+import "../assets/css/responsive.css";
+
+import Footer from "../components/Footer";
+import Navbar from "../components/Navbar";
+import DiveIn from '../components/DiveIn'
+import ContactUs from "../components/contact/ContactUs";
+import ContactTokenize from "../components/contact/ContactTokenize";
+import SideElement from "../components/SideElement";
+
+function Contact() {
+  return (
+    <>
+      <div className="wrapper">
+        <div className="main-wrapper">
+
+          <SideElement swap={true} empty={true} />
+          <div className="container">
+            <Navbar />
+
+            <ContactUs />
+
+
+       
+          </div>
+          <SideElement swap={false} empty={true} />
+        </div>
+          <ContactTokenize />
+          <div className="container">
+          <DiveIn />
+
+          </div>
+
+        <Footer />
+      </div>
+    </>
+  );
+}
+
+export default Contact;

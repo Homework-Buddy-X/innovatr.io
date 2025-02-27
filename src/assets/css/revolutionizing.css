@@ -1,0 +1,112 @@
+.revolutionizing {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 284px;
+  padding: 0 80px;
+  gap: 95px;
+  z-index: 3;
+
+  h2 {
+    text-align: center;
+    color: #cbcbcb;
+    font-size: 48px;
+    font-weight: 500;
+  }
+}
+
+.revo-items-cont {
+  margin-top: 7px;
+  display: flex;
+  width: 100%;
+  justify-content: space-evenly;
+  gap: 20px;
+
+  .revo-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 23px;
+
+    p {
+      font-size: 32px;
+      color: #cbcbcb;
+
+      font-weight: bold;
+      text-align: center;
+      margin-top: 6px;
+    }
+    .revo-text {
+      align-items: center;
+    }
+    span {
+      font-size: 24px;
+      color: #cbcbcb;
+      max-width: 242px;
+      font-weight: 400;
+      text-align: center;
+    }
+  }
+}
+
+.buttons {
+  display: flex;
+  gap: 13px;
+  margin-top: 57px;
+  button {
+    height: 60px;
+    width: 250px;
+    font-size: 24px;
+    cursor: pointer;
+  }
+}
+
+.filled {
+  color: black;
+  background: linear-gradient(135deg, #d5897d, #c46cd4);
+  border: 0 solid transparent;
+  border-radius: 10px;
+}
+.revo-text {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  p {
+    text-align: center;
+  }
+  span {
+    text-align: center;
+  }
+}
+
+@media (max-width: 1200px) {
+  .revolutionizing {
+    gap: 0 !important;
+    h2 {
+      margin-bottom: 72px;
+    }
+    .buttons {
+      margin-top: 62px !important;
+    }
+  }
+  .revo-items-cont {
+    max-width: 440px;
+    gap: 37px !important;
+    margin: 0 !important;
+    .revo-item {
+      gap: 20px !important   ;
+      .revo-text {
+        p {
+          font-size: 24px;
+          margin-bottom: 0 !important;
+        }
+        span {
+          margin-top: 10px;
+          margin-bottom: 0 !important;
+        }
+      }
+    }
+  }
+}

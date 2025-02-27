@@ -1,0 +1,124 @@
+.start-project-main {
+  .gradient-border-button::after{
+    content: 'Tokenomics' !important;
+  }
+  position: relative;
+
+  .start-project-image-holder {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 52px;
+    z-index: 3;
+    img {
+      height: 767px;
+      width: 767px;
+    }
+  }
+
+  .start-project-text-left {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    max-width: 60%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    .colored {
+      font-size: 36px;
+    }
+    h2 {
+      color: #cbcbcb;
+      font-size: 76px;
+      line-height: 82.08px;
+      font-weight: 500;
+      margin-bottom: 17px;
+      margin-top: 3px;
+    }
+  }
+
+  .colored {
+    background: linear-gradient(135deg, #d48a78, #c275b3);
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    font-weight: 500;
+    font-size: 36px;
+  }
+  .start-project-span {
+    color: #cbcbcb !important;
+    font-size: 24px;
+  }
+
+  .buttons {
+    display: flex;
+    gap: 13px;
+    margin-top: 57px;
+    button {
+      height: 60px;
+      width: 250px;
+      cursor: pointer;
+    }
+  }
+
+  .filled {
+    color: black;
+    background: radial-gradient(
+      1320.2% 666.74% at -35.4% -188.33%,
+      #d78e6e 0%,
+      #b96bce 100%
+    );
+    /* background: linear-gradient(135deg, #D5897D, #C46CD4); */
+    border: 0 solid transparent;
+    border-radius: 10px;
+  }
+
+  .images {
+    position: relative;
+    height: 767px;
+    width: 767px;
+    .imageOne {
+      z-index: 2;
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+  }
+
+  .absolute {
+    position: absolute;
+    z-index: 1;
+    height: 541px !important;
+    width: 541px !important;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+.bgcircle-home-top {
+  position: absolute;
+  top: -90%;
+  right: -30.3%;
+  z-index: 1;
+  opacity: 36%;
+}
+.bck-side {
+  display: none;
+}
+
+.absolute-mobile {
+  display: none;
+  width: 115% !important;
+  height: 108% !important;
+}
+
+@media (max-width: 440px) {
+  .absolute-mobile {
+    position: absolute  ;
+    display: block;
+ 
+  }
+}

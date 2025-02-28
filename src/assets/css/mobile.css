@@ -272,6 +272,8 @@
           display: flex;
           flex-direction: column;
           align-items: flex-start !important;
+
+
         }
         img {
           height: 82px;
@@ -392,7 +394,6 @@
     }
 
     .phase-step {
-      margin: 20px 20px !important  ;
       .phase-right {
         p {
           font-size: 20px !important;
@@ -1714,6 +1715,9 @@
     padding-top: 0 !important;
     nav {
       flex-direction: column !important;
+      a{
+        font-size: 16px !important;
+      }
     }
   }
 }

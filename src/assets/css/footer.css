@@ -190,7 +190,7 @@ z-index: 3;
 
 
 
-@media (max-width: 540px) {
+@media (max-width: 545px) {
 
   .footer-bottom-copyright {
     nav a {
@@ -212,10 +212,37 @@ z-index: 3;
       display: flex;
       gap: 9px;
       align-items: center;
-      font-size: 8px !important;
+      font-size: 8px ;
     }
     .copyright span{
-      font-size: 8px !important;
+      font-size: 8px ;
+    }
+  }
+}
+
+@media (max-width: 440px) {
+.footer-top{
+
+  img{
+    height:65px !important ;
+  }
+}
+  .footer-bottom-copyright {
+    margin-top: 38px !important;
+    nav  {
+      display: flex;
+      gap: 9px;
+      align-items: center;
+      a{
+        font-size: 16px !important;
+
+      }
+    }
+    .copyright {
+      margin-top: 9px !important;
+      span{
+        font-size: 16px !important;
+      }
     }
   }
 }

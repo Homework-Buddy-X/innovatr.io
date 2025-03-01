@@ -12,7 +12,7 @@ function WhatIsTokenization() {
             <img src={image} alt="" />
           </div>
           <div className="what-is-tokenization-right">
-            <h2  className="bai">What is Tokenization?</h2>
+            <h2 className="bai">What is Tokenization?</h2>
             <p className="colored bai">
               Transforming Creativity into <br /> Investment{" "}
             </p>
@@ -21,7 +21,7 @@ function WhatIsTokenization() {
               assets—such as music, art, real estate, and intellectual property
               (IP)—into digital tokens that represent fractional ownership.{" "}
             </span>{" "}
-            <br /> <br />{" "}
+            <div className="mobile-gap"></div>
             <span>
               {" "}
               At Innovatr, tokenization enables creators to share ownership

@@ -19,7 +19,6 @@
   height: 100%;
   display: flex;
   flex-direction: column;
-  
 }
 .main-wrapper {
   width: 100%;
@@ -35,29 +34,27 @@
   }
 }
 
-
-
 .gradient-border-button {
   position: relative;
-  padding: 10px 20px; /* Adjust padding as needed */
-  font-size: 16px; /* Adjust font size as needed */
-  color: white; /* Text color */
-  background: transparent; /* Transparent background */
-  border: none; /* Remove default border */
-  border-radius: 12px !important; /* Rounded corners */
-  overflow: hidden; /* Ensure the pseudo-element doesn't overflow */
-  z-index: 1; /* Ensure the button content is above the pseudo-element */
+  padding: 10px 20px;
+  font-size: 16px;
+  color: white;
+  background: transparent;
+  border: none;
+  border-radius: 12px !important;
+  overflow: hidden;
+  z-index: 1;
 }
 
 .gradient-border-button {
   position: relative;
   display: inline-block;
-  padding: 10px 20px; /* Adjust padding to match your button size */
+  padding: 10px 20px;
   border-radius: 12px !important;
-  font-size: 24px ;
+  font-size: 24px;
   font-weight: lighter !important;
-  background: transparent; /* Ensure no background interferes with the border */
-  color: transparent; /* Make text transparent for gradient effect */
+  background: transparent;
+  color: transparent;
 }
 
 .gradient-border-button::before {
@@ -67,17 +64,17 @@
   left: 0;
   right: 0;
   bottom: 0;
-  z-index: -1; /* Place behind the button content */
-  border: 2px solid transparent; /* Transparent border for the gradient effect */
-  border-radius: 12px !important; /* Match the button’s border-radius */
-  background: linear-gradient(135deg, #D5897D, #C46CD4) border-box; /* Apply gradient to the border */
+  z-index: -1;
+  border: 2px solid transparent;
+  border-radius: 12px !important;
+  background: linear-gradient(135deg, #d5897d, #c46cd4) border-box;
   -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
-  -webkit-mask-composite: xor; /* Hide the inner area for border effect */
-  mask-composite: exclude; /* Hide the inner area for border effect */
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
 }
 
 .gradient-border-button::after {
-  content: "Tokenomics"; /* Text content */
+  content: "Tokenomics";
   position: absolute;
   top: 0;
   left: 0;
@@ -86,13 +83,12 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, #D5897D, #C46CD4) !important;
+  background: linear-gradient(135deg, #d5897d, #c46cd4) !important;
   -webkit-background-clip: text !important;
   -webkit-text-fill-color: transparent;
-  font-size: 24px ;
+  font-size: 24px;
   font-weight: lighter !important;
 }
-
 
 .bgcircle-about-top {
   position: absolute;
@@ -111,28 +107,19 @@
 }
 
 .filled {
-  background: linear-gradient(135deg, #D5897D, #C46CD4) !important;
-
+  background: linear-gradient(135deg, #d5897d, #c46cd4) !important;
 }
 
-
 .animated-glow {
-  transition: .1s; 
+  transition: 0.1s;
   position: absolute;
   z-index: 5;
   will-change: transform, opacity;
 }
 
-
-
-
-
 .colored {
-  background: linear-gradient(135deg, #d48a78, #c275b3) ;
-
+  background: linear-gradient(135deg, #d48a78, #c275b3);
 
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-
-
 }

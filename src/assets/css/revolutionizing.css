@@ -92,20 +92,37 @@
     }
   }
   .revo-items-cont {
+    .revo-item-img {
+      width: 85px;
+      display: flex;
+      justify-content: center;
+    }
     max-width: 440px;
     gap: 37px !important;
     margin: 0 !important;
     .revo-item {
       gap: 20px !important   ;
       .revo-text {
+        gap: 6px !important;
+
         p {
           font-size: 24px;
           margin-bottom: 0 !important;
         }
         span {
-          margin-top: 10px;
+          margin-top: 0 !important;
           margin-bottom: 0 !important;
         }
+      }
+    }
+  }
+}
+
+@media (max-width: 440px) {
+  .revolutionizing {
+    .buttons {
+      button {
+        height: 52px !important;
       }
     }
   }

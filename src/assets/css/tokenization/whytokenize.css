@@ -69,14 +69,14 @@
     align-items: center;
     width: 100%;
 
-    .buttons{
+    .buttons {
       width: 100% !important;
     }
     .why-tokenization-left {
       position: static !important;
 
       width: 87.73% !important;
-      .buttons{
+      .buttons {
         margin-top: 0 !important;
       }
       .colored {
@@ -84,7 +84,7 @@
         font-size: 24px !important;
         line-height: 32.4px;
         letter-spacing: 0px;
-        br{
+        br {
           display: none;
         }
       }
@@ -118,22 +118,33 @@
   }
 }
 
-
 @media (max-width: 640px) {
   .tokenization-background {
-
     .why-tokenization-left {
-
       .colored {
         font-weight: 700;
         font-size: 24px !important;
         line-height: 32.4px;
         letter-spacing: 0px;
-        br{
+        br {
           display: inline;
         }
       }
     }
+  }
+}
 
+@media (max-width: 440px) {
+  .why-tokenization {
+    margin-top: 0 !important;
+    .buttons {
+      button {
+        height: 52px !important;
+      }
+    }
+
+    .why-tokenization-right {
+      transform: translateY(-5px) !important;
+    }
   }
 }

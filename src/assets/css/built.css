@@ -55,7 +55,7 @@
     width: 30%;
 
     .gradient-border-button::after {
-      content: "Start Project" !important; /* Text content */
+      content: "Start Project" !important;
     }
 
     p {
@@ -107,14 +107,13 @@
 }
 
 @media (max-width: 1200px) {
-  .built{
+  .built {
     gap: 0 !important;
-    h2{
+    h2 {
       margin-bottom: 44px;
     }
-    .buttons{
-    margin-top: 62px !important;
-
+    .buttons {
+      margin-top: 62px !important;
     }
   }
   .built-items-cont {
@@ -127,10 +126,20 @@
           font-size: 24px;
           margin-bottom: 0 !important;
         }
-        span{
+        span {
           margin-top: 10px;
           margin-bottom: 0 !important;
         }
+      }
+    }
+  }
+}
+
+@media (max-width: 440px) {
+  .built {
+    .buttons {
+      button {
+        height: 52px !important;
       }
     }
   }

@@ -1,6 +1,6 @@
 .start-project-main {
-  .gradient-border-button::after{
-    content: 'Tokenomics' !important;
+  .gradient-border-button::after {
+    content: "Tokenomics" !important;
   }
   position: relative;
 
@@ -117,8 +117,7 @@
 
 @media (max-width: 440px) {
   .absolute-mobile {
-    position: absolute  ;
+    position: absolute;
     display: block;
- 
   }
 }

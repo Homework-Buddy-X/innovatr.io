@@ -124,3 +124,20 @@
   opacity: 36%;
 }
     
+
+@media (max-width: 440px) {
+.platform{
+  margin-bottom: 102px !important;
+
+  .platform-card-right{
+    gap: 0 !important;
+    span{
+      margin-top: 2px !important;
+      margin-bottom: 6px !important;
+    }
+  }
+}
+.platform-container{
+  margin-bottom: 0 !important;
+}
+}

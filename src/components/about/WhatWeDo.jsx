@@ -6,14 +6,13 @@ import icon2 from "../../assets/images/Nft, blockchain, crypto, non-fungible tok
 
 import icon3 from "../../assets/images/Nft, blockchain, graphics, art, design, illustration.svg";
 
-
 function WhatWeDo() {
   return (
     <>
       <section className="what-we-do">
-        <h2  className='bai'>What We Do</h2>
+        <h2 className="bai">What We Do</h2>
 
-        <span className='bai'>
+        <span className="bai">
           Innovatr allows creators to tokenize their music, art, real estate,
           and IP. This <br /> enables fans and investors to own fractional
           shares in the projects they <br /> believe in.

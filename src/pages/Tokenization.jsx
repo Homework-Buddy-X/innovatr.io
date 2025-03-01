@@ -15,7 +15,7 @@ import GetStarted from "../components/tokenization/GetStarted";
 function Tokenization() {
   return (
     <>
-      <div className="wrapper">
+      <div className="wrapper tokenization">
         <div className="main-wrapper">
           <SideElement empty={true} />
           <div className="container">
@@ -27,24 +27,18 @@ function Tokenization() {
         <TokenizationMain />
 
         <WhatIsTokenization />
-        
-   
 
         <div className="main-wrapper">
-        <SideElement empty={true}/>
+          <SideElement empty={true} />
 
-        <div className="container">
-        <TokenizationWork />
-        </div>
-        <SideElement empty={true}/>
-
+          <div className="container">
+            <TokenizationWork />
+          </div>
+          <SideElement empty={true} />
         </div>
         <WhyTokenize />
-         <GetStarted />
+        <GetStarted />
         <TokenizationAction />
-
-
-
 
         <Divein />
 

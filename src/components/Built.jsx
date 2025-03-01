@@ -3,8 +3,6 @@ import image from "../assets/images/Subtract.png";
 import image1 from "../assets/images/Subtract(1).png";
 import image2 from "../assets/images/Subtract(2).png";
 
-
-
 function Built() {
   return (
     <>
@@ -47,48 +45,42 @@ function Built() {
         <div className="built-items-cont">
           <div className="built-item">
             <img src={image} alt="" />
-              <div className="built-text">
-    <p>Artist & Musicians</p>
-    <span>Fund albums, concerts, and exclusive content..</span>
-    </div>
+            <div className="built-text">
+              <p>Artist & Musicians</p>
+              <span>Fund albums, concerts, and exclusive content..</span>
+            </div>
             <button className="gradient-border-button">Start Project</button>
           </div>
 
           <div className="built-item">
             <img src={image1} alt="" />
 
-              <div className="built-text">
-    <p>Creators & Innovators</p>
-    <span>Turn ideas into reality through tokenized ownership.</span>
-    </div>
+            <div className="built-text">
+              <p>Creators & Innovators</p>
+              <span>Turn ideas into reality through tokenized ownership.</span>
+            </div>
             <button className="gradient-border-button">Start Project</button>
           </div>
           <div className="built-item">
             <img src={image2} alt="" />
-    <div className="built-text">
-    <p>Investors & Fans</p>
-    <span>Be part of something bigger—own a stake in creativity.</span>
-    </div>
-          
+            <div className="built-text">
+              <p>Investors & Fans</p>
+              <span>
+                Be part of something bigger—own a stake in creativity.
+              </span>
+            </div>
+
             <button className="gradient-border-button">Start Project</button>
           </div>
-
         </div>
-          <div className="buttons">
-            <button className="filled">
-              <span>
-               Start Project
-              </span>
-               </button>
-            <button className="gradient-border-button ">
-              <span>
-              Tokenomics
-                
-              </span>
-              </button>
-
-          </div>
-
+        <div className="buttons">
+          <button className="filled">
+            <span>Start Project</span>
+          </button>
+          <button className="gradient-border-button ">
+            <span>Tokenomics</span>
+          </button>
+        </div>
       </section>
     </>
   );

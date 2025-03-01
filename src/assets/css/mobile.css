@@ -309,7 +309,7 @@
         font-size: 36px !important  ;
       }
       span {
-        font-size: 36px !important;
+        font-size: 36px ;
       }
     }
 
@@ -389,7 +389,7 @@
         font-size: 36px !important  ;
       }
       span {
-        font-size: 36px !important;
+        font-size: 24px !important;
       }
     }
 
@@ -427,6 +427,7 @@
         }
       }
     }
+    
   }
 }
 
@@ -949,11 +950,17 @@
     }
 
     .dive-in-shape {
-      top: 77% !important;
+      top: 74.2% !important;
       height: 278px !important;
       left: 50% !important;
       transform: translate(-50%, -50%) !important;
       padding: 0 !important;
+      .shape{
+        z-index: 2 !important;
+      } 
+      img{
+        z-index: 1 !important;
+      }
       .shape-text {
         margin-left: 0px !important;
         margin: 27px !important ;
@@ -1688,6 +1695,9 @@
 
 
 @media (max-width: 440px) {
+  .revolutionizing{
+    margin-top: 156px !important;
+  }
   .what-we-do{
     margin-bottom: 0 !important;
   }
@@ -1886,6 +1896,11 @@
       display: flex;
       margin-top: 65px;
     }
+    .contact-span-mobile-second{
+      display: flex;
+      margin-top: 20px;
+    }
+    
   }
   .built {
     h2 {

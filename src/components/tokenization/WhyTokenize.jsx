@@ -6,19 +6,15 @@ import image2 from "../../assets/images/tokenization31 1(1).png";
 function WhyTokenize() {
   const [isMobile, setIsMobile] = useState(false);
 
-  // Detect screen width and update state
   useEffect(() => {
     const handleResize = () => {
       setIsMobile(window.innerWidth <= 440);
     };
 
-    // Initial check
     handleResize();
 
-    // Add event listener for window resize
     window.addEventListener("resize", handleResize);
 
-    // Cleanup event listener
     return () => window.removeEventListener("resize", handleResize);
   }, []);
 

@@ -9,17 +9,13 @@ import Roadmap from "./pages/Roadmap.jsx";
 import Tokenization from "./pages/Tokenization.jsx";
 import Contact from "./pages/Contact.jsx";
 
-
 const router = createBrowserRouter([
   { path: "/", element: <HomePage /> },
   { path: "/home", element: <HomePage /> },
   { path: "/about", element: <About /> },
   { path: "/roadmap", element: <Roadmap /> },
   { path: "/contact", element: <Contact /> },
-
   { path: "/tokenization", element: <Tokenization /> },
-
-
 ]);
 
 createRoot(document.getElementById("root")).render(

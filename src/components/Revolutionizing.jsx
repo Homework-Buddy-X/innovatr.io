@@ -3,18 +3,20 @@ import image from "../assets/images/_Layer_.svg";
 import image1 from "../assets/images/_Layer_(3).svg";
 import image2 from "../assets/images/_Layer_(5).svg";
 
-
-
 function Revolutionizing() {
   return (
     <>
       <section className="revolutionizing">
-        <h2 className="bai">Revolutionizing  <br />
-           Creative Funding & Ownership</h2>
+        <h2 className="bai">
+          Revolutionizing <br />
+          Creative Funding & Ownership
+        </h2>
 
         <div className="revo-items-cont">
           <div className="revo-item">
-            <img src={image} alt="" />
+            <div className="revo-item-img">
+              <img src={image} alt="" />
+            </div>
             <div className="revo-text">
               <p>Tokenize Creativity</p>
               <span>Creators turn their projects into digital assets.</span>
@@ -22,7 +24,9 @@ function Revolutionizing() {
           </div>
 
           <div className="revo-item">
-            <img src={image1} alt="" />
+            <div className="revo-item-img">
+              <img src={image1} alt="" />
+            </div>
             <div className="revo-text">
               <p>Invest & Support</p>
               <span>
@@ -32,7 +36,9 @@ function Revolutionizing() {
           </div>
 
           <div className="revo-item">
-            <img src={image2} alt="" />
+            <div className="revo-item-img">
+              <img src={image2} alt="" />
+            </div>
             <div className="revo-text">
               <p>Share the Success</p>
 

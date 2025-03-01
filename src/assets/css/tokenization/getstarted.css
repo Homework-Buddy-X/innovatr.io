@@ -99,21 +99,20 @@
     font-weight: 700;
   }
 }
-.mobile-btn-token{
-display: none;
-height: 60px;
-width: 381px ;
-margin: 0 auto;
-margin-top: 46px;
+.mobile-btn-token {
+  display: none;
+  height: 60px;
+  width: 381px;
+  margin: 0 auto;
+  margin-top: 46px;
 }
 
 @media (max-width: 800px) {
   .tokenization-get-started {
     margin-bottom: 131px !important;
-    .mobile-btn-token{
+    .mobile-btn-token {
       display: block;
-      }
-      
+    }
 
     h2 {
       font-weight: 500;
@@ -135,10 +134,10 @@ margin-top: 46px;
         width: 385px !important;
         height: 189px !important;
         gap: 18px !important;
-        .get-started-card-text{
+        .get-started-card-text {
           margin-right: 5.4px !important;
         }
-        button{
+        button {
           display: none;
         }
         span {
@@ -164,6 +163,22 @@ margin-top: 46px;
           height: 189px !important;
         }
       }
+    }
+  }
+}
+
+@media (max-width: 440px) {
+  .tokenization-get-started {
+    margin-top: 0 !important;
+    margin-bottom: 141px !important;
+    .colored {
+      max-width: 60%;
+      margin: 14px auto 52px auto !important;
+    }
+
+    .mobile-btn-token {
+      height: 52px !important;
+      font-size: 16px !important;
     }
   }
 }

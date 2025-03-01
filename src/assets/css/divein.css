@@ -9,9 +9,9 @@
 }
 
 .dive-in-shape {
-  width: 1351px;
-  height: 475px;
-  padding: 40px;
+  width: 1200px;
+  height: 563px !important;
+  padding: 0 !important;
   position: absolute;
   right: 17%;
   top: 50%;
@@ -25,47 +25,73 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-  background-color: black;
-.shape-text{
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 20px;
-  margin-left: 150px;
-
-}
+    background-image: url("../images/rectSection.svg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    .shape-text {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 20px;
+      margin-left: 150px;
+    }
     h2 {
       font-size: 48px;
       text-align: left;
       color: #cbcbcb;
       font-weight: 500;
       font-size: 32px;
-
     }
-    span{
-        color: #cbcbcb;
-        font-weight: lighter;
-        font-size: 24px;
-        text-align: left;
-
+    span {
+      color: #cbcbcb;
+      font-weight: lighter;
+      font-size: 24px;
+      text-align: left;
     }
-    button{
-        height: 60px;
-        width: 280px;
-        font-size: 24px;
+    button {
+      height: 60px;
+      width: 280px;
+      font-size: 24px;
     }
   }
 }
 
-
-.container{
-  .dive-in{
+.container {
+  .dive-in {
     margin-top: 30px;
-    img{
+    img {
       left: -5.5%;
     }
-    .dive-in-shape{
+    .dive-in-shape {
       right: 28.7%;
+    }
+  }
+}
+
+@media (max-width: 440px) {
+  .dive-in-shape {
+    z-index: 4 !important;
+    img {
+      z-index: 3 !important;
+    }
+  }
+  .shape {
+    background-image: url("../images/diveinmobile.svg") !important;
+  }
+  .shape-text {
+    h2 {
+      margin: 0 auto !important;
+      font-size: 33px !important;
+    }
+  }
+}
+
+@media (min-width: 440px) {
+  .about,
+  .tokenization {
+    .dive-in {
+      margin-bottom: 221px !important;
     }
   }
 }

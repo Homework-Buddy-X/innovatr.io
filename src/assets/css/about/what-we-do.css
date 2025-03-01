@@ -89,10 +89,8 @@
     .cards-container {
       .card {
         p {
-
           text-align: center;
         }
-
       }
     }
   }
@@ -100,6 +98,14 @@
 @media (max-width: 440px) {
   .what-we-do {
     height: 1155px !important;
+    .buttons {
+      button {
+        height: 52px !important;
+      }
+    }
     background-image: url("../../images/mobileBg.svg") !important;
+    h2 {
+      margin-bottom: 28px !important;
+    }
   }
 }

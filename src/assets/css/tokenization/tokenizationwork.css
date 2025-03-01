@@ -206,3 +206,23 @@
     }
   }
 }
+
+@media (max-width: 440px) {
+  .tokenization-work {
+    margin-bottom: 80px !important;
+  }
+  .tokenization-items-cont {
+    max-width: 330px !important;
+    img {
+      max-width: 75px !important;
+      max-height: 88px !important;
+      height: 88px !important;
+    }
+  }
+}
+
+@media (min-width: 1200px) {
+  .tokenization-items-cont {
+    margin-top: 60px;
+  }
+}

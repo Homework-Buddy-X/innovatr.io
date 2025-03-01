@@ -5,7 +5,6 @@ import image2 from "../../assets/images/Ethereum, cryptocurrency, Eth, crypto.sv
 
 import image3 from "../../assets/images/hand, token, gold, treasure(1).svg";
 
-
 function TokenizationWork() {
   return (
     <>
@@ -27,7 +26,9 @@ function TokenizationWork() {
             <img src={image2} alt="" />
             <div className="tokenization-text">
               <p className="bai">Creators tokenize their work</p>
-              <span>Music albums, art pieces, properties, or intellectual property.</span>
+              <span>
+                Music albums, art pieces, properties, or intellectual property.
+              </span>
             </div>
           </div>
 
@@ -35,14 +36,20 @@ function TokenizationWork() {
             <img src={image} alt="" />
             <div className="tokenization-text">
               <p className="bai">Democratizing access</p>
-              <span>High-value assets are no longer reserved for the wealthy. Fans and investors alike can now own a piece of the future.</span>
+              <span>
+                High-value assets are no longer reserved for the wealthy. Fans
+                and investors alike can now own a piece of the future.
+              </span>
             </div>
           </div>
           <div className="tokenization-item">
             <img src={image3} alt="" />
             <div className="tokenization-text">
               <p className="bai">Fractional ownership</p>
-              <span>Ownership is divided into small shares (tokens) that anyone can invest in.</span>
+              <span>
+                Ownership is divided into small shares (tokens) that anyone can
+                invest in.
+              </span>
             </div>
           </div>
         </div>

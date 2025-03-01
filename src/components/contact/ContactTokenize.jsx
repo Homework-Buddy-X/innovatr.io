@@ -4,8 +4,6 @@ import "../../assets/css/contact/contacttokenize.css";
 import image from "../../assets/images/contact-form.svg";
 
 export default function TokenizationForm() {
-
-
   return (
     <div className="form-container">
       <img className="form-background" src={image} alt="" />
@@ -18,28 +16,20 @@ export default function TokenizationForm() {
             <p className="form-subtitle bai">Tokenization Inquiry Form</p>
           </div>
 
-          <form  className="form-grid">
+          <form className="form-grid">
             <div className="form-field-left">
               <div className="form-field">
                 <label htmlFor="fullName" className="form-label">
                   Full Name
                 </label>
-                <input
-                  id="fullName"
-                  type="text"
-                  className="form-input"
-                />
+                <input id="fullName" type="text" className="form-input" />
               </div>
 
               <div className="form-field">
                 <label htmlFor="email" className="form-label">
                   Email Address
                 </label>
-                <input
-                  id="email"
-                  type="email"
-                  className="form-input"
-                />
+                <input id="email" type="email" className="form-input" />
               </div>
 
               <div className="form-field full-width">
@@ -47,10 +37,7 @@ export default function TokenizationForm() {
                 <div className="asset-types">
                   <div className="asset-types-cont">
                     <button type="button" className="asset-type-badge colored">
-                      <span>
-                      Music
-
-                      </span>
+                      <span>Music</span>
                     </button>
                     <button type="button" className="asset-type-badge">
                       Art
@@ -74,22 +61,14 @@ export default function TokenizationForm() {
                 <label htmlFor="projectName" className="form-label">
                   Project Name / Title
                 </label>
-                <input
-                  id="projectName"
-                  type="text"
-                  className="form-input"
-                />
+                <input id="projectName" type="text" className="form-input" />
               </div>
 
               <div className="form-field">
                 <label htmlFor="startDate" className="form-label">
                   Desired Tokenization Start Date
                 </label>
-                <input
-                  id="startDate"
-                  type="date"
-                  className="form-input"
-                />
+                <input id="startDate" type="date" className="form-input" />
               </div>
 
               <div className="form-field description-field">
@@ -100,7 +79,11 @@ export default function TokenizationForm() {
               </div>
             </div>
             <div className="form-field form-submit">
-    <span>Once you submit your inquiry, one of our specialists will get in touch with you to discuss the next steps for tokenizing your work.</span>
+              <span>
+                Once you submit your inquiry, one of our specialists will get in
+                touch with you to discuss the next steps for tokenizing your
+                work.
+              </span>
 
               <button type="submit" className="submit-button filled">
                 Submit Inquiry

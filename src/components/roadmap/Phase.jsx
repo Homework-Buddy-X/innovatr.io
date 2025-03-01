@@ -11,10 +11,6 @@ import image3Mob from "../../assets/images/roadmapMob3.svg";
 import image4Mob from "../../assets/images/roadmapMob4.svg";
 import image5Mob from "../../assets/images/roadmapMob5.svg";
 
-
-
-
-
 function Phase() {
   return (
     <>
@@ -31,7 +27,6 @@ function Phase() {
               <img className="desk" src={image1} alt="" />
               <img className="mob" src={image1Mob} alt="" />
 
-              
               <div className="numbers">
                 <div className="num">
                   <p>Q3</p>
@@ -45,33 +40,23 @@ function Phase() {
             </div>
             <div className="phase-right phase-right-first">
               <div className="phase-text">
-                <p>Innovatr Token Launch</p>
+                <p>Company Formation</p>
                 <span>
-                  Innovatr introduces its native token ($VATR), which will serve
-                  as the backbone for <br /> transactions, staking, and
-                  governance across the platform. This token will power <br />{" "}
-                  investments, rewards, and ownership in the music industry.
+                  We are laying the foundation for Innovatr by forming the core
+                  company structure. This will include all the legal and
+                  organizational frameworks needed to scale Innovatr to global
+                  heights. Our main focus during this phase will be creating a
+                  strong base for future growth.
                 </span>
               </div>
               <div className="phase-text">
                 <p>Smart Contract Development</p>
                 <span>
-                  The foundation for tokenizing music assets is built through
-                  the deployment of smart contracts. These contracts will
-                  securely manage fractional ownership, royalties, and
-                  revenue-sharing models, allowing fans and artists to transact
-                  effortlessly and transparently.
-                </span>
-              </div>
-              <div className="phase-text">
-                <p>Platform MVP Launch</p>
-                <span>
-                  Innovatr’s Minimum Viable Product (MVP) goes live, offering
-                  users a first look at the platform’s core features: tokenized
-                  music investments, fractional ownership, and the abilityto
-                  engage directly with artists. Feedback from early users will
-                  be gathered to enhance the platform’s functionality and user
-                  experience.
+                  The development of robust and secure smart contracts will
+                  ensure the smooth and secure operation of the Innovatr
+                  ecosystem. These contracts will facilitate all transactions
+                  and ensure trust and transparency for users across the
+                  platform.
                 </span>
               </div>
             </div>
@@ -88,57 +73,97 @@ function Phase() {
           </div>
           <div className="phase-step">
             <div className="phase-left  phase-left-second">
-            <img className="desk" src={image2} alt="" />
-            <img className="mob" src={image2Mob} alt="" />
+              <img className="desk" src={image2} alt="" />
+              <img className="mob" src={image2Mob} alt="" />
               <div className="numbers">
                 <div className="num">
-                  <p>Q4</p>
+                  <p>Q1</p>
                   <span>2024</span>
                 </div>
                 <div className="num">
-                  <p>Q2</p>
+                  <p>Q3</p>
                   <span>2025</span>
                 </div>
               </div>
             </div>
             <div className="phase-right phase-right-second">
               <div className="phase-text">
-                <p>Musuic Industry Launch</p>
+                <p>Community Building</p>
                 <span>
-                  Innovatr officially enters the music industry, providing
-                  creators with the tools to tokenize their albums, royalties,
-                  and tracks. Fans can begin purchasing shares in their favorite
-                  artist's music, providing a new way to invest in and support
-                  artists directly.
+                  Our success depends on a vibrant and active community. In this
+                  phase, we will focus on building and nurturing our user base,
+                  engaging directly with creators, investors, and fans. Through
+                  outreach and targeted strategies, we aim to establish Innovatr
+                  as a trusted platform within the music industry.
                 </span>
               </div>
               <div className="phase-text">
-                <p>Community Building</p>
+                <p>NFT Launch</p>
                 <span>
-                  Innovatr focuses on growing a strong and active community of
-                  creators, fans, and investors. As the platform expands, users
-                  will be able to engage with each other through discussions,
-                  feedback, and collaboration—building a shared ecosystem around
-                  music investments.
+                  Innovatr will introduce its first series of NFTs to the
+                  market, giving early supporters and investors a chance to get
+                  involved in the groundbreaking music tokenization process.
+                  These NFTs will serve as key access points for exclusive
+                  features and content within the platform.
                 </span>
               </div>
+              <div className="phase-text">
+                <p>Innovatr Token Launch</p>
+                <span>
+                  The launch of the Innovatr token will be a critical milestone.
+                  This token will serve as the currency for all transactions
+                  within the Innovatr ecosystem, from purchasing shares in music
+                  assets to rewarding creators and investors.
+                </span>
+              </div>
+
+              <div className="phase-text">
+                <p>Platform MVP Launch</p>
+                <span>
+                  The launch of the Innovatr MVP will mark the first version of
+                  the platform, allowing users to experience the core features
+                  and functionalities. This version will be key for gathering
+                  feedback and optimizing the platform for future releases.
+                </span>
+              </div>
+
+              <div className="phase-text">
+                <p>Music Industry Partnership</p>
+                <span>
+                  Establishing strategic partnerships with key players in the
+                  music industry is a priority. We aim to collaborate with
+                  artists, labels, and music platforms to expand our reach and
+                  impact.
+                </span>
+              </div>
+
               <div className="phase-text">
                 <p>Voting Rights Implementation</p>
                 <span>
-                  Innovatr introduces governance features, allowing token
-                  holders to vote on platform developments and music industry
-                  decisions. This ensures that the community has a voice in the
-                  future direction of Innovatr and its ecosystem.
+                  Voting rights will be implemented, allowing users to have a
+                  voice in the governance of the platform. Token holders will be
+                  able to vote on key decisions, empowering the community to
+                  help shape Innovatr’s future.
                 </span>
               </div>
 
               <div className="phase-text">
                 <p>Staking Rewards</p>
                 <span>
-                  A staking program is launched, allowing users to stake $VATR
-                  tokens in exchange for rewards. These rewards will include
-                  early access to music projects, exclusive content, and a stake
-                  in the growth of the Innovatr ecosystem.
+                  Innovatr will introduce staking features, rewarding token
+                  holders with incentives for staking their tokens on the
+                  platform. This will encourage engagement and provide
+                  additional value to the community.
+                </span>
+              </div>
+
+              <div className="phase-text">
+                <p>Strategic Partnerships</p>
+                <span>
+                  Throughout this phase, we will continue to seek out and
+                  establish partnerships with organizations and companies that
+                  align with our vision. These partnerships will help broaden
+                  Innovatr’s influence and enhance our offerings.
                 </span>
               </div>
             </div>
@@ -159,43 +184,52 @@ function Phase() {
               <img className="mob" src={image3Mob} alt="" />
               <div className="numbers">
                 <div className="num">
-                  <p>Q1</p>
+                  <p>Q4</p>
                   <span>2025</span>
                 </div>
                 <div className="num">
-                  <p>Q3</p>
+                  <p>Q1</p>
                   <span>2025</span>
                 </div>
               </div>
             </div>
             <div className="phase-right phase-right-third">
               <div className="phase-text">
-                <p>Multichain Tokenization</p>
+                <p>Creator Tools</p>
                 <span>
-                  Innovatr expands its capabilities to support multiple
-                  blockchain networks, allowing users to tokenize music across a
-                  variety of chains. This expansion increases accessibility for
-                  both creators and investors, ensuring flexibility and broader
-                  reach for tokenized assets.
+                  We will introduce a suite of advanced tools for creators to
+                  manage their projects, track investment, and engage with their
+                  audiences. These tools will be designed to empower artists to
+                  better manage their tokenized content and music assets.
                 </span>
               </div>
               <div className="phase-text">
                 <p>Secondary Marketplace</p>
                 <span>
-                  A secondary marketplace is introduced, enabling users to buy,
-                  sell, and trade their tokenized music shares. This provides
-                  liquidity for investments, allowing users to realize the value
-                  of their music assets as they increase in popularity.
+                  Innovatr’s secondary marketplace will allow users to buy and
+                  sell shares in tokenized music assets. This will create
+                  liquidity and new opportunities for creators and investors
+                  alike, further establishing Innovatr as the go-to platform for
+                  music ownership and investment.
                 </span>
               </div>
               <div className="phase-text">
-                <p>Creator Tools</p>
+                <p>Multichain Tokenization</p>
                 <span>
-                  Innovatr introduces advanced tools for creators to manage
-                  their music, tokenize their works, and track investments in
-                  real time. These tools enable artists to connect with fans,
-                  offer exclusive content, and monitor the growth of their
-                  music’s tokenized assets.
+                  Expanding beyond the Solana blockchain, we will integrate
+                  multiple blockchain networks to allow greater flexibility and
+                  reach for users across the world. This will enable us to offer
+                  a more seamless and accessible experience.
+                </span>
+              </div>
+              <div className="phase-text">
+                <p>Expansion to Other Industries</p>
+                <span>
+                  While music is our starting point, Innovatr will expand into
+                  other creative industries like art, intellectual property
+                  (IP), and real estate. The core functionality for tokenizing
+                  assets will be adapted for these industries, opening up new
+                  investment opportunities.
                 </span>
               </div>
             </div>
@@ -205,64 +239,12 @@ function Phase() {
         <div className="phase-item">
           <div className="phase-text phase-text-main">
             <span className="colored">Phase IV</span>
-            <p>
-              New Industry Expansion <br />
-              and Ecosystem Growth
-            </p>
-          </div>
-          <div className="phase-step">
-            <div className="phase-left phase-left-fourth">
-              <img className="desk" src={image4} alt="" />
-              <img className="mob" src={image4Mob} alt="" />
-
-              <div className="numbers">
-                <div className="num">
-                  <p>Q3</p>
-                  <span>2025</span>
-                </div>
-                <div className="num">
-                  <p>Q4</p>
-                  <span>2025</span>
-                </div>
-              </div>
-            </div>
-            <div className="phase-right phase-right-fourth">
-              <div className="phase-text">
-                <p>Strategic Partnerships</p>
-                <span>
-                  Innovatr forms strategic partnerships with key players in the
-                  music and entertainment industries, as well as technology and
-                  blockchain companies. These partnerships will accelerate
-                  platform growth, expand the artist network, and increase
-                  global recognition for Innovatr.
-                </span>
-              </div>
-              <div className="phase-text">
-                <p>Expansion to Art, Real Estate and IP</p>
-                <span>
-                  Innovatr extends its platform beyond music, beginning to
-                  tokenize other creative assets like art, real estate, and
-                  intellectual property (IP). This expansion provides more
-                  investment opportunities and broadens the scope of Innovatr’s
-                  ecosystem to include various forms of creative work.
-                </span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div className="phase-item">
-          <div className="phase-text phase-text-main">
-            <span className="colored">Phase V</span>
-            <p>
-              New Industry Expansion <br />
-              and Ecosystem Growth
-            </p>
+            <p>Multichain Expansion and Feature Enhencement</p>
           </div>
           <div className="phase-step">
             <div className="phase-left phase-left-fifth">
-            <img className="desk" src={image5} alt="" />
-            <img className="mob" src={image5Mob} alt="" />
+              <img className="desk" src={image5} alt="" />
+              <img className="mob" src={image5Mob} alt="" />
 
               <div className="numbers">
                 <div className="num">
@@ -278,32 +260,30 @@ function Phase() {
               <div className="phase-text">
                 <p>Full Platform Launch</p>
                 <span>
-                  Innovatr launches its fully integrated platform, offering a
-                  seamless user experience for fans, creators, and investors.
-                  The platform will support a wide range of features, from music
-                  tokenization to cross-chain transactions and global investment
-                  opportunities.
+                  The full release of the Innovatr platform will mark a new era
+                  in creative investment. This phase will bring all features
+                  into full functionality, ensuring that the platform is
+                  scalable and user-friendly for everyone—from artists to
+                  investors to fans.
                 </span>
               </div>
               <div className="phase-text">
                 <p>Global Scaling</p>
                 <span>
-                  Innovatr expands its reach, moving into new international
-                  markets and working with global artists to ensure that fans
-                  from around the world can access, invest in, and share
-                  ownership of tokenized music projects. This phase marks the
-                  beginning of Innovatr’s international presence.
+                  Innovatr will scale globally, ensuring that creators and
+                  investors from all parts of the world can participate in our
+                  ecosystem. Our goal is to create a truly decentralized, global
+                  platform for creative asset ownership.
                 </span>
               </div>
 
               <div className="phase-text">
                 <p>Continuous Feature Enhancement</p>
                 <span>
-                  Innovatr will continually improve and expand its platform,
-                  introducing new features like AI-powered music discovery,
-                  enhanced fan engagement tools, and advanced analytics for
-                  creators and investors. The goal is to make Innovatr the go-to
-                  platform for creative asset ownership and investment.
+                  Innovatr’s commitment to continuous improvement means we’ll
+                  keep enhancing our platform with new features, updates, and
+                  user-driven changes. We’ll continuously evolve based on user
+                  feedback and the demands of the creative industries we serve.
                 </span>
               </div>
             </div>

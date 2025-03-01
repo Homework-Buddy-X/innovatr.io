@@ -14,7 +14,6 @@
   display: flex;
 }
 @media (max-width: 1800px) {
-
   .platform {
     width: 95% !important;
     height: 800px;
@@ -71,8 +70,8 @@
       margin-bottom: 26px;
 
       img {
-        height: 90px ;
-        width: auto ;
+        height: 90px;
+        width: auto;
       }
 
       .text {
@@ -97,7 +96,6 @@
           width: calc(100% - 100px);
         }
         button {
-          width: 100px;
           span {
             font-weight: 500;
           }
@@ -200,7 +198,6 @@
     width: calc (100% - 150px);
   }
 
-  /* music start */
 
   .music-main {
     position: relative;
@@ -247,7 +244,6 @@
       font-size: 28px !important;
     }
     .music-span {
-
       color: #cbcbcb !important;
       font-size: 20px !important;
     }
@@ -284,37 +280,31 @@
     }
   }
 
-  /* music end */
 }
 @media (max-width: 1540px) {
-
-  .contact-main{
-
-    h2{
+  .contact-main {
+    h2 {
       font-size: 48px !important;
       line-height: 50px !important;
-      br{
+      br {
         display: none !important;
       }
     }
-    .mobile-keep{
+    .mobile-keep {
       display: inline !important;
     }
-    .contact-span{
+    .contact-span {
       font-size: 20px !important;
-      br{
+      br {
         display: none;
       }
-      .keep{
+      .keep {
         display: inline !important;
       }
     }
-
-
-
   }
   .mission-main {
-    .imageOne{
+    .imageOne {
       height: 88% !important;
       width: auto !important;
     }
@@ -325,14 +315,11 @@
       color: #cbcbcb;
       font-size: 40px !important;
       line-height: 43.2px !important;
-
     }
 
     span {
       font-size: 20px !important;
     }
-
- 
   }
 
   .container {
@@ -344,10 +331,6 @@
 
   .phase {
     padding: 0 120px !important;
-    p {
-      font-size: 64px !important;
-      color: #cbcbcb;
-    }
 
     .phase-step {
       .phase-right {
@@ -355,7 +338,6 @@
           font-size: 24px !important;
           color: #bebebe;
           font-weight: bold;
-
         }
         span {
           font-size: 20px !important;
@@ -387,15 +369,11 @@
   }
 
 
-  /* start project start */
-
   .start-project-main {
     .images {
       height: 652px !important;
       width: 652px !important;
     }
-
-
 
     .images .absolute {
       width: auto !important;
@@ -407,7 +385,6 @@
     h2 {
       color: #cbcbcb;
       font-size: 64px !important;
-
     }
 
     span {
@@ -427,9 +404,7 @@
     }
   }
 
-  /* start project end */
 
-  /* music start */
 
   .music-main {
     position: relative;
@@ -476,7 +451,6 @@
       font-size: 28px !important;
     }
     .music-span {
-
       color: #cbcbcb !important;
       font-size: 20px !important;
     }
@@ -521,13 +495,8 @@
       height: 695px !important;
       width: 572px !important;
     }
-
-
-
   }
   /* mission end */
-
-
 
   /* what we do  start */
   .what-we-do {
@@ -575,7 +544,6 @@
         font-size: 24px !important;
         text-align: center;
         color: #cbcbcb;
-
       }
 
       .platform-card-right span {
@@ -686,7 +654,6 @@
       text-align: left;
       color: #cbcbcb;
       font-size: 40px !important;
-
     }
 
     span,
@@ -730,8 +697,6 @@
   /* roadmap end */
 }
 @media (max-width: 1500px) {
-
-  
   .container {
     height: 100%;
     max-width: 100% !important;
@@ -749,8 +714,8 @@
     }
 
     .images .imageOne {
-      width: auto ;
-      height: 100% ;
+      width: auto;
+      height: 100%;
     }
     .images .absolute {
       width: auto !important;
@@ -762,7 +727,6 @@
     h2 {
       color: #cbcbcb;
       font-size: 58px !important;
-
     }
 
     span {
@@ -831,7 +795,6 @@
       font-size: 28px !important;
     }
     .music-span {
-
       color: #cbcbcb !important;
       font-size: 18px !important;
     }
@@ -875,12 +838,8 @@
       height: 695px !important;
       width: 520px !important;
     }
-
-
   }
   /* mission end */
-
-
 
   /* what we do  start */
   .what-we-do {
@@ -904,7 +863,6 @@
       text-align: left;
       color: #cbcbcb;
       font-size: 40px !important;
-
     }
 
     span,
@@ -948,23 +906,23 @@
   /* roadmap end */
 }
 @media (max-width: 1370px) {
-  .filled span{
+  .filled span {
     font-size: 16px !important;
   }
-  .gradient-border-button::after{
+  .gradient-border-button::after {
     font-size: 16px !important;
   }
-    .music-text-left{
-      h2{
-        line-height: 43.2px !important;
-        margin-bottom: 13px !important;
-      }
+  .music-text-left {
+    h2 {
+      line-height: 43.2px !important;
+      margin-bottom: 13px !important;
     }
-    .music-main{
-      .buttons{
-        margin-top: 30px !important;
-      }
+  }
+  .music-main {
+    .buttons {
+      margin-top: 30px !important;
     }
+  }
   .container {
     min-width: 82%;
     height: 100%;
@@ -981,8 +939,8 @@
     }
 
     .images .imageOne {
-      width: auto ;
-      height: 100% ;
+      width: auto;
+      height: 100%;
     }
     .images .absolute {
       width: auto !important;
@@ -995,14 +953,12 @@
       color: #cbcbcb;
       font-size: 48px !important;
       line-height: 43.2px !important;
-
     }
 
     span {
       font-size: 16px;
     }
 
- 
     .buttons {
       display: flex;
       gap: 13px;
@@ -1065,7 +1021,6 @@
       font-size: 28px !important;
     }
     .music-span {
-
       color: #cbcbcb !important;
       font-size: 18px !important;
     }
@@ -1112,17 +1067,14 @@
       color: #cbcbcb;
       font-size: 40px !important;
       line-height: 43.2px !important;
-
     }
 
     span {
-      font-size: 20px ;
+      font-size: 20px;
     }
-    .filled span{
-      font-size: 24px ;
+    .filled span {
+      font-size: 24px;
     }
-
- 
   }
 
   /* mission end */
@@ -1132,33 +1084,40 @@
     max-width: 1900px !important;
     min-width: 1900px !important;
     padding: 60px !important;
-    .right{
-padding: 0 20px !important;
+    .right {
+      padding: 0 20px !important;
     }
-    .creator-card-text{
-      margin-left: 36px;
-      p{
+    .creator-card-text {
+      margin-left: 24px;
+      p {
         font-weight: 700;
         font-size: 24px;
         line-height: 25.92px;
         letter-spacing: 0px;
-
       }
-      span{
+      span {
         font-weight: 400;
         font-size: 16px !important;
         line-height: 21.6px;
         letter-spacing: 0px;
-        br{
+        br {
           display: none !important;
         }
-        
       }
     }
-    .card{
-      max-width: 440px;
+    .card:nth-child(-n + 4) img {
+      margin-left: 15px;
+    }
+
+    .card {
+      max-width: 420px;
+      display: flex;
+      justify-content: space-between;
       width: 100%;
-      img{
+      .creator-card-text {
+        width: 267px;
+      }
+      img {
         height: 82px !important;
         width: auto !important;
       }
@@ -1192,7 +1151,6 @@ padding: 0 20px !important;
       text-align: left;
       color: #cbcbcb;
       font-size: 40px !important;
-
     }
 
     span,
@@ -1327,7 +1285,6 @@ padding: 0 20px !important;
       font-size: 28px !important;
     }
     .music-span {
-
       color: #cbcbcb !important;
       font-size: 18px !important;
     }
@@ -1382,8 +1339,8 @@ padding: 0 20px !important;
     }
 
     .images .imageOne {
-      width: auto ;
-      height: 100% ;
+      width: auto;
+      height: 100%;
     }
 
     .images .absolute {
@@ -1396,7 +1353,6 @@ padding: 0 20px !important;
     h2 {
       color: #cbcbcb;
       font-size: 48px !important;
-
     }
 
     .start-project-span {
@@ -1428,7 +1384,6 @@ padding: 0 20px !important;
       text-align: left;
       color: #cbcbcb;
       font-size: 40px !important;
-
     }
 
     span,
@@ -1509,5 +1464,3 @@ padding: 0 20px !important;
     /* why innovatr end */
   }
 }
-
-

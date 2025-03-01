@@ -1,9 +1,9 @@
 .music-main {
   position: relative;
-  .gradient-border-button::after{
-    content: 'Tokenomics' !important;
+  .gradient-border-button::after {
+    content: "Tokenomics" !important;
   }
-  .imageMobile{
+  .imageMobile {
     display: none;
   }
   .music-image-holder {
@@ -13,10 +13,9 @@
     z-index: 3;
     height: auto;
     img {
-        height: 812px;
+      height: 812px;
 
-        width: 1015px;
-
+      width: 1015px;
     }
   }
 
@@ -41,18 +40,15 @@
   }
 
   .colored {
-    background: linear-gradient(135deg, #d48a78, #c275b3) ;
-
+    background: linear-gradient(135deg, #d48a78, #c275b3);
 
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-
 
     font-weight: 500;
     font-size: 36px;
   }
   .music-span {
-
     color: #cbcbcb !important;
     font-size: 24px;
   }
@@ -71,7 +67,11 @@
 
   .filled {
     color: black;
-    background: radial-gradient(circle at calc(50% - 20px) 50%, #d78e6e, #b96bce);
+    background: radial-gradient(
+      circle at calc(50% - 20px) 50%,
+      #d78e6e,
+      #b96bce
+    );
     border: 0 solid transparent;
     border-radius: 10px;
   }
@@ -87,7 +87,6 @@
       top: 50%;
       left: 62.6%;
       transform: translate(-50%, -50%);
-
     }
   }
 
@@ -108,4 +107,10 @@
   right: -30.3%;
   z-index: 1;
   opacity: 36%;
+}
+
+@media (min-width: 440px) {
+  .music-span {
+    margin-top: 22px !important;
+  }
 }

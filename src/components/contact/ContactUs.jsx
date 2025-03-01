@@ -19,31 +19,29 @@ function ContactUs() {
             from around the world.
             <br className="keep" />
             <br className="keep" />
-            
-            
             Use the form below to reach out to our team and start the <br />
             journey of tokenizing your music, art, properties, or <br />{" "}
             intellectual property. We’ll guide you through the process <br />{" "}
             and provide you with everything you need to get started. future.
           </span>
           <div className="buttons">
-                <button className='filled'>
-                    <span> Launch the App</span>
-                </button>
-                <button className='gradient-border-button'>
-                <span>Whitepaper</span>
-                </button>
-            </div>
-            <span className="contact-span-mobile">
+            <button className="filled">
+              <span> Launch the App</span>
+            </button>
+            <button className="gradient-border-button">
+              <span>Whitepaper</span>
+            </button>
+          </div>
+          <span className="contact-span-mobile">
             Are you a musician, artist, real estate developer, or IP holder{" "}
             <br />
             looking to tokenize your creations and raise funds directly <br />{" "}
             from your community? Innovatr is here to help you transform <br />{" "}
             your work into a digital asset and open it up to investors <br />{" "}
             from around the world.
-            <br className="keep" />
-            <br className="keep" />
+          </span>
 
+          <span className="contact-span-mobile contact-span-mobile-second">
             Use the form below to reach out to our team and start the <br />
             journey of tokenizing your music, art, properties, or <br />{" "}
             intellectual property. We’ll guide you through the process <br />{" "}
@@ -55,8 +53,6 @@ function ContactUs() {
             <img className="imageOne" src={image} alt="" />
           </div>
         </div>
-
-
       </section>
     </>
   );

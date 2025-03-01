@@ -39,12 +39,10 @@ function StartProject() {
         <img className="absolute-mobile" src={image3} alt="" />
 
         <div className="start-project-image-holder">
-
           <div className="images">
             <img className="absolute" src={imageTwo} alt="" />
 
             <img className="imageOne" src={image} alt="" />
-
           </div>
         </div>
         <div className="start-project-text-left">

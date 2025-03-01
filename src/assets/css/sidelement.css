@@ -1,23 +1,21 @@
 .side-element {
   width: 100%;
   z-index: 3;
-  height: fit-content
+  height: fit-content;
 }
 
 .swap svg {
-  transform: rotate(180deg); 
+  transform: rotate(180deg);
 }
 
-
 .side-element.empty {
-  width: 965px; /* Same width as the SVG */
+  width: 965px;
 }
 .side-element {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
 }
-
 
 .swap {
   align-items: flex-start !important;
@@ -27,19 +25,13 @@
     flex-direction: column;
     align-items: flex-end;
   }
-  
 }
 
 .side-element {
   position: relative;
-  overflow: visible; /* Allows SVG to move outside its container */
+  overflow: visible;
 }
 
-
-
-
-
-/* Ensure the parent container doesn't clip the moving SVG */
 .side {
   position: relative;
   overflow: visible;

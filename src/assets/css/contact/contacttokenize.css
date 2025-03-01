@@ -1,260 +1,252 @@
 .form-container {
-    min-height: 1136px;
+  min-height: 1136px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-top: 50px;
+  span {
     width: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    position: relative;
-    margin-top: 50px;
-    span{
-      width: 100%;
-      color: #BEBEBE;
-      margin-bottom: 53px;
-      font-size: 20px;
-    }
-
-  }
-  
-  .form-wrapper {
-    width: 100%;
-    max-width: 1000px;
-    position: absolute;
-    left: 50%;
-    top: 50%;
-    transform: translate(-50%, -50%);
-    z-index: 1;
-  }
-  
-  .form-background {
-    z-index: 1;
-    max-width: 2267px;
-    
-  }
-  
-  .form-content {
-    position: relative;
-    padding: 2rem;
-  }
-  
-  .form-header {
-    text-align: center;
-    margin-bottom: 2rem;
-  }
-  
-  .form-title {
-    font-size: 64px;
-    font-weight: 500;
-    color: white;
-    margin-bottom: 0.5rem;
-  }
-  
-  .form-subtitle {
-    color: rgb(161, 161, 170);
-    font-size: 32px;
-  }
-  
-  .form-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
-  }
-  
-  .form-field {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-    button{
-      height: 60px;
-    }
-  }
-  
-  .form-label {
-    color: rgb(161, 161, 170);
+    color: #bebebe;
+    margin-bottom: 53px;
     font-size: 20px;
   }
-  
-  .form-input,
-  .form-textarea {
-    width: 100%;
-    background-color: transparent;
-    border: 1px solid rgb(39, 39, 42);
-    color: white;
-    padding: 0.5rem;
-    border-radius: 0.375rem;
-    outline: none;
+}
+
+.form-wrapper {
+  width: 100%;
+  max-width: 1000px;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+.form-background {
+  z-index: 1;
+  max-width: 2267px;
+}
+
+.form-content {
+  position: relative;
+  padding: 2rem;
+}
+
+.form-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.form-title {
+  font-size: 64px;
+  font-weight: 500;
+  color: white;
+  margin-bottom: 0.5rem;
+}
+
+.form-subtitle {
+  color: rgb(161, 161, 170);
+  font-size: 32px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  button {
     height: 60px;
   }
-  .form-field{
+}
 
-    .colored {
-      background: linear-gradient(to bottom right, #d48a78, #c275b3);
-      background-clip: border-box;
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      position: relative;
-      overflow: hidden !important;
-      border: 5px solid #000; /* Adjust the thickness and color as needed */
+.form-label {
+  color: rgb(161, 161, 170);
+  font-size: 20px;
+}
+
+.form-input,
+.form-textarea {
+  width: 100%;
+  background-color: transparent;
+  border: 1px solid rgb(39, 39, 42);
+  color: white;
+  padding: 0.5rem;
+  border-radius: 0.375rem;
+  outline: none;
+  height: 60px;
+}
+.form-field {
+  .colored {
+    background: linear-gradient(to bottom right, #d48a78, #c275b3);
+    background-clip: border-box;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    position: relative;
+    overflow: hidden !important;
+    border: 5px solid #000;
   }
-  
+
   .colored span {
-      background: linear-gradient(to bottom right, #d48a78, #c275b3);
-      background-clip: border-box;
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      z-index: 2;
+    background: linear-gradient(to bottom right, #d48a78, #c275b3);
+    background-clip: border-box;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    z-index: 2;
   }
+}
 
-  }
-  
- 
+.form-textarea {
+  min-height: 130px;
+  resize: vertical;
+}
 
+.asset-types {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 
-  
-  .form-textarea {
-    min-height: 130px; /* Increased height to match the image */
-    resize: vertical;
-  }
-  
-  .asset-types {
+  .asset-types-cont {
     display: flex;
-    flex-direction: column;
     gap: 10px;
-    
-    .asset-types-cont {
-      display: flex;
-      gap: 10px;
-      align-items: center;
-    }
+    align-items: center;
   }
-  
-  .asset-type-badge {
-    background-color: transparent;
-    border: 1px solid rgb(39, 39, 42);
-    color: white;
-    padding: 0.25rem 0.75rem;
-    border-radius: 10px;
-    cursor: pointer;
-    transition: background-color 0.2s;
-    width: 50%;
-    height: 60px;
-    font-weight: 500;
-    font-size: 24px;
-    line-height: 26.88px;
-    letter-spacing: 0px;
-    text-align: center;
+}
+
+.asset-type-badge {
+  background-color: transparent;
+  border: 1px solid rgb(39, 39, 42);
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  width: 50%;
+  height: 60px;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 26.88px;
+  letter-spacing: 0px;
+  text-align: center;
+}
+
+.submit-button {
+  color: black;
+  padding: 0.75rem 2rem;
+  border: none;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  width: 250px;
+  font-size: 24px;
+  margin: 0 auto;
+  background: linear-gradient(
+    to bottom right,
+    #d48a78,
+    #c275b3
+  ); 
+}
+
+.submit-button:hover {
+  background-color: rgba(232, 125, 137, 0.9);
+}
+
+.form-submit {
+  text-align: center;
+  margin: 1rem auto; 
+  width: 100%;
+  grid-column: span 2; 
+  order: 2; 
+}
+
+.form-field-right {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.form-field-left {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.description-field {
+  order: 2; 
+}
+
+@media (min-width: 768px) {
+  .form-content {
+    padding: 3rem;
   }
-  
-  .submit-button {
-    color: black;
-    padding: 0.75rem 2rem;
-    border: none;
-    border-radius: 0.375rem;
-    cursor: pointer;
-    transition: background-color 0.2s;
-    width: 250px;
-    font-size: 24px;
-    margin: 0 auto; /* Centers the button horizontally */
-    background: linear-gradient(to bottom right, #d48a78, #c275b3); /* Match the button color from the image */
+
+  .form-grid {
+    grid-template-columns: repeat(2, 1fr);
+    display: grid;
   }
-  
-  .submit-button:hover {
-    background-color: rgba(232, 125, 137, 0.9);
+
+  .form-field.full-width {
+    grid-column: span 2;
   }
-  
-  .form-submit {
-    text-align: center;
-    margin: 1rem auto; /* Centers the button horizontally and adds vertical margin */
-    width: 100%; /* Ensures it spans the full width of its container */
-    grid-column: span 2; /* Ensures it spans both columns in the grid on larger screens */
-    order: 2; /* Moves it to the very bottom of the form by reordering in the grid */
-  }
-  
+
   .form-field-right {
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
   }
-  .form-field-left {
+
+  .description-field {
+    order: 2;
+  }
+}
+
+@media (max-width: 1200px) {
+  .form-background {
+    display: none;
+  }
+  .form-content {
+    padding: 1.5rem;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr; 
+    gap: 1rem; 
+  }
+
+  .form-field,
+  .form-field-left,
+  .form-field-right {
+    width: 100%; 
     display: flex;
     flex-direction: column;
-    gap: 1.5rem;
-  }
-  
-  
-  .description-field {
-    order: 2; /* Moves the description textarea to the bottom of the right column */
-  }
-  
-  @media (min-width: 768px) {
-    .form-content {
-      padding: 3rem;
-    }
-  
-    .form-grid {
-      grid-template-columns: repeat(2, 1fr);
-      display: grid; /* Ensure grid layout is explicitly set */
-    }
-  
-    .form-field.full-width {
-      grid-column: span 2;
-    }
-
-    .form-field-right {
-      display: flex;
-      flex-direction: column;
-      gap: 1.5rem;
-    }
-  
-    .description-field {
-      order: 2; /* Ensures the description textarea stays at the bottom of the right column on larger screens */
-    }
+    gap: 0.75rem; 
   }
 
+  .asset-type-badge {
+    background-color: black;
+    color: white; 
+    border: 1px solid rgb(39, 39, 42); 
+    padding: 0.25rem 0.75rem; 
+    border-radius: 10px; 
+    cursor: pointer;
+    transition: background-color 0.2s; 
+    width: 50%; 
+    height: 60px;
+    font-weight: 500; 
+    font-size: 24px;
+    line-height: 26.88px; 
+    letter-spacing: 0px; 
+    text-align: center;
+  }
 
-
-  @media (max-width: 1200px) {
- 
-    .form-background {
-      display: none;
-    }
-    .form-content {
-      padding: 1.5rem; /* Reduce padding for smaller screens */
-    }
-  
-    .form-grid {
-      grid-template-columns: 1fr; /* Single column layout */
-      gap: 1rem; /* Reduce gap between fields for compactness */
-    }
-  
-    .form-field,
-    .form-field-left,
-    .form-field-right {
-      width: 100%; /* Ensure full width for all fields */
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem; /* Adjust gap for smaller screens */
-    }
-  
-    .asset-type-badge {
-      background-color: black; /* Match the black background from the second image */
-      color: white; /* Ensure text is white for contrast */
-      border: 1px solid rgb(39, 39, 42); /* Retain the border style */
-      padding: 0.25rem 0.75rem; /* Keep the padding consistent */
-      border-radius: 10px; /* Keep the rounded corners */
-      cursor: pointer;
-      transition: background-color 0.2s; /* Keep the hover transition */
-      width: 50%; /* Maintain the width */
-      height: 60px; /* Maintain the height */
-      font-weight: 500; /* Keep the font weight */
-      font-size: 24px; /* Keep the font size */
-      line-height: 26.88px; /* Keep the line height */
-      letter-spacing: 0px; /* Keep the letter spacing */
-      text-align: center; /* Center the text */
-    }
-  
-   .form-field{
-    .colored::after{
-      content: '';
+  .form-field {
+    .colored::after {
+      content: "";
       position: absolute;
       top: 0;
       left: 0;
@@ -262,48 +254,45 @@
       height: 100%;
       background: black;
       background-clip: border-box;
-      z-index:-1;
-      
-    }
-
-   }
-  
-    .submit-button {
-      width: 100%; /* Full width for the submit button */
-      max-width: 500px; /* Maintain max width but allow full width on small screens */
-      height: 52px !important;
-      font-size: 16px !important;
-    }
-  
-    .form-submit {
-      grid-column: span 1; /* Ensure submit button spans the single column */
-      text-align: center; /* Center-align the text and button */
-    }
-  
-    .form-title {
-      font-size: 36px; /* Reduce title size for smaller screens */
-    }
-  
-    .form-subtitle {
-      font-size: 20px; /* Reduce subtitle size for smaller screens */
-    }
-  
-    .form-label {
-      font-size: 16px; /* Reduce label size for smaller screens */
-    }
-  
-    .form-input,
-    .form-textarea {
-      height: 50px; /* Adjust input height for smaller screens */
-      background-color: black; /* Match the input background to black for consistency */
-    }
-  
-    .form-textarea {
-      min-height: 100px; /* Reduce textarea height for smaller screens */
-    }
-
-
-    .form-content{
-      padding: 0 6% !important;
+      z-index: -1;
     }
   }
+
+  .submit-button {
+    width: 100%;
+    max-width: 500px;
+    height: 52px !important;
+    font-size: 16px !important;
+  }
+
+  .form-submit {
+    grid-column: span 1; 
+    text-align: center; 
+  }
+
+  .form-title {
+    font-size: 36px; 
+  }
+
+  .form-subtitle {
+    font-size: 20px;
+  }
+
+  .form-label {
+    font-size: 16px; 
+  }
+
+  .form-input,
+  .form-textarea {
+    height: 50px; 
+    background-color: black; 
+  }
+
+  .form-textarea {
+    min-height: 100px; 
+  }
+
+  .form-content {
+    padding: 0 6% !important;
+  }
+}

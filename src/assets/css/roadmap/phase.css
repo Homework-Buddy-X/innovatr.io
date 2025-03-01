@@ -3,35 +3,31 @@
   width: 100%;
   margin-top: 134px;
   padding: 0 210px;
-  .mob{
-    display: none ;
+  .mob {
+    display: none;
   }
 
   .colored {
-    background: linear-gradient(135deg, #d48a78, #c275b3) ;
-
+    background: linear-gradient(135deg, #d48a78, #c275b3);
 
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 
-
     font-weight: bold;
     font-size: 48px;
-  font-family: 'Bai Jamjuree', sans-serif !important;
-
+    font-family: "Bai Jamjuree", sans-serif !important;
   }
 
   p {
     font-size: 64px;
     color: #cbcbcb;
-  font-family: 'Bai Jamjuree', sans-serif !important;
-
+    font-family: "Bai Jamjuree", sans-serif !important;
   }
 
   .phase-step {
     margin-top: 10px;
     display: flex;
-    gap: 52px;
+    gap: 22px;
     width: 100%;
 
     .phase-right {
@@ -39,7 +35,6 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 20px;
       p {
         font-size: 32px;
         color: #bebebe;
@@ -51,7 +46,7 @@
     }
   }
 }
-.phase-left {   
+.phase-left {
   position: relative;
   .numbers {
     position: absolute;
@@ -60,86 +55,104 @@
     width: 100%;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
     .num {
       display: flex;
       flex-direction: column;
       align-items: center;
-      p{
+      p {
         font-size: 53px;
         font-weight: bold;
-    
-        color: #BEBEBE;
+
+        color: #bebebe;
       }
-      span{
+      span {
         font-size: 27px;
         font-weight: bold;
-    
+
         color: rgba(190, 190, 190, 0.5);
       }
     }
   }
 }
-.phase-text{
-  p,span{
-  font-family: 'DM Sans', sans-serif !important;
-
+.phase-text {
+  p,
+  span {
+    font-family: "DM Sans", sans-serif !important;
   }
 }
 
-.phase-text-main{
+.phase-text-main {
   margin: 40px 0;
 }
 
 .phase-right-first {
   padding: 110px 0 145px 0;
 }
-.phase-left-first .numbers{
-    padding: 120px 0 165px 0;
-  }
+.phase-left-first .numbers {
+  padding: 120px 0 165px 0;
+}
 .phase-right-second {
   padding: 125px 0 110px 0;
 }
 
-.phase-left-second .numbers{
-    padding: 145px 0 110px 0;
-  }
+.phase-left-second .numbers {
+  padding: 145px 0 110px 0;
+}
 .phase-right-third {
   padding: 125px 0 120px 0;
 }
 
-.phase-left-third .numbers{
-    padding: 143px 0 140px 0;
-  }
+.phase-left-third .numbers {
+  padding: 143px 0 140px 0;
+}
 .phase-right-fourth {
   padding: 125px 0 130px 0;
 }
 
-.phase-left-fourth .numbers{
-    padding: 145px 0 145px 0;
+.phase-left-fourth .numbers {
+  padding: 145px 0 145px 0;
+}
+
+.phase-right-fifth {
+  padding: 125px 0 130px 0;
+}
+
+@media (max-width: 1100px) {
+  .last {
+    font-size: 31.7 !important;
   }
-
-  .phase-right-fifth {
-    padding: 125px 0 130px 0;
-  }
-  
-
-    @media (max-width: 1100px) {
-      .last{
-        font-size: 31.7 !important;
-      }
-    
-    }
-
-
-  
+}
 
 @media (min-width: 1100px) {
-  .phase-left-fifth .numbers{
+  .phase-left-fifth .numbers {
     padding: 120px 0 140px 0;
-    span{
+    span {
       font-size: 48px !important;
     }
   }
+}
 
+@media (max-width: 840px) {
+  .phase-text-main {
+    .colored {
+      font-size: 24px !important;
+    }
+    p {
+      margin-top: 19px !important;
+    }
+  }
+  .phase-left {
+    .numbers .num {
+      margin-bottom: 10px !important;
+    }
+  }
+}
+
+@media (min-width: 1100px) {
+  .numbers {
+    gap: 35px;
+  }
+  .phase-step {
+    gap: 52px !important;
+  }
 }

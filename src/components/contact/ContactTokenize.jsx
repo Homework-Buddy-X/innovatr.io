@@ -40,16 +40,16 @@ export default function TokenizationForm() {
                       <span>Music</span>
                     </button>
                     <button type="button" className="asset-type-badge">
-                      Art
+                      <span>Art</span>
                     </button>
                   </div>
 
                   <div className="asset-types-cont">
                     <button type="button" className="asset-type-badge">
-                      Real Estate
+                      <span>Real Estate</span>
                     </button>
                     <button type="button" className="asset-type-badge">
-                      IP
+                      <span>IP</span>
                     </button>
                   </div>
                 </div>

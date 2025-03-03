@@ -31,19 +31,29 @@ function Roadmap() {
             </span>
             <ul>
               <li>
-                <p className="bai">45% • Staking, Reward Pool, Airdrops</p>
+                <p className="bai">45%</p>
+                <p className="bai">•</p>
+                <p className="bai">Staking, Reward Pool, Airdrops</p>
               </li>
               <li>
-                <p className="bai">20% • Team Allocation</p>
+                <p className="bai">20%</p>
+                <p className="bai">•</p>
+                <p className="bai">Team Allocation</p>
               </li>
               <li>
-                <p className="bai">20% • Strategic Reserve</p>
+                <p className="bai">20%</p>
+                <p className="bai">•</p>
+                <p className="bai">Strategic Reserve</p>
               </li>
               <li>
-                <p className="bai">10% • Liquidity</p>
+                <p className="bai">10%</p>
+                <p className="bai">•</p>
+                <p className="bai">Liquidity</p>
               </li>
               <li>
-                <p className="bai">5% • Investors</p>
+                <p className="bai">5%</p>
+                <p className="bai">•</p>
+                <p className="bai">Investors</p>
               </li>
             </ul>
 

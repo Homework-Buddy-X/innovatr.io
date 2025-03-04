@@ -1,9 +1,11 @@
+import { useNavigate } from "react-router-dom";
 import "../../assets/css/tokenization/tokenization.css";
 import image1 from "../../assets/images/Layer 2.png";
 import image2 from "../../assets/images/Layer 3.png";
 import image3 from "../../assets/images/tokenizationMobile.png";
 
 function TokenizationMain() {
+  const navigate = useNavigate()
   return (
     <>
       <section className="tokenization-main">

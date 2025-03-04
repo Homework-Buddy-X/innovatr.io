@@ -2,12 +2,14 @@ import "../assets/css/built.css";
 import image from "../assets/images/Subtract.png";
 import image1 from "../assets/images/Subtract(1).png";
 import image2 from "../assets/images/Subtract(2).png";
+import { useNavigate } from "react-router-dom";
 
 function Built() {
+  const navigate = useNavigate()
   return (
     <>
       <section className="built">
-        <svg
+        {/* <svg
           className="bgcircle"
           width="1943"
           height="1943"
@@ -36,7 +38,7 @@ function Built() {
               <stop offset="1" stop-color="#C0684C" stop-opacity="0" />
             </radialGradient>
           </defs>
-        </svg>
+        </svg> */}
         <h2 className="bai">
           Built for Visionaries, <br />
           Backed by Communities
@@ -49,7 +51,9 @@ function Built() {
               <p>Artist & Musicians</p>
               <span>Fund albums, concerts, and exclusive content..</span>
             </div>
-            <button className="gradient-border-button">Start Project</button>
+            <button onClick={() => navigate('/contact')} className="gradient-border-button">
+              Start Project 
+            </button>
           </div>
 
           <div className="built-item">
@@ -59,7 +63,7 @@ function Built() {
               <p>Creators & Innovators</p>
               <span>Turn ideas into reality through tokenized ownership.</span>
             </div>
-            <button className="gradient-border-button">Start Project</button>
+            <button onClick={() => navigate('/contact')} className="gradient-border-button">Start Project</button>
           </div>
           <div className="built-item">
             <img src={image2} alt="" />
@@ -70,11 +74,11 @@ function Built() {
               </span>
             </div>
 
-            <button className="gradient-border-button">Start Project</button>
+            <button onClick={() => navigate('/contact')} className="gradient-border-button">Start Project</button>
           </div>
         </div>
         <div className="buttons">
-          <button className="filled">
+          <button onClick={() => navigate('/contact')} className="filled">
             <span>Start Project</span>
           </button>
           <button className="gradient-border-button ">

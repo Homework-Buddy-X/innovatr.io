@@ -4,8 +4,10 @@ import imagetwo from "../assets/images/Mask group(3).png";
 
 import imagethree from "../assets/images/roadmapsecodn.svg";
 import imagefour from "../assets/images/Mask group(4).png";
+import { useNavigate } from "react-router-dom";
 
 function Roadmap() {
+  const navigate = useNavigate()
   return (
     <>
       <section className="roadmap">
@@ -59,7 +61,7 @@ function Roadmap() {
 
             <div className="buttons">
               <button className="filled">Docs</button>
-              <button className="gradient-border-button">Tokenomics</button>
+              <button onClick={()=> navigate('/tokenization')} className="gradient-border-button">Tokenomics</button>
             </div>
           </div>
           <div className="roadmap-bottom">
@@ -89,7 +91,7 @@ function Roadmap() {
             </span>
 
             <div className="buttons">
-              <button className="filled">Full Roadmap</button>
+              <button onClick={()=> navigate('/roadmap')} className="filled">Full Roadmap</button>
             </div>
           </div>
         </div>

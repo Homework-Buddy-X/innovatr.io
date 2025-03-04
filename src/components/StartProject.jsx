@@ -2,11 +2,13 @@ import "../assets/css/startproject.css";
 import image from "../assets/images/mainImage 1.png";
 import imageTwo from "../assets/images/Mask group.png";
 import image3 from "../assets/images/Mask group(5).png";
+import { useNavigate } from "react-router-dom";
 function StartProject() {
+  const navigate = useNavigate()
   return (
     <>
       <section className="start-project-main">
-        <svg
+        {/* <svg
           className="bgcircle-home-top"
           width="1943"
           height="1943"
@@ -35,7 +37,7 @@ function StartProject() {
               <stop offset="1" stop-color="#C0684C" stop-opacity="0" />
             </radialGradient>
           </defs>
-        </svg>
+        </svg> */}
         <img className="absolute-mobile" src={image3} alt="" />
 
         <div className="start-project-image-holder">
@@ -55,10 +57,10 @@ function StartProject() {
             come together to fund, invest, and thrive.
           </span>
           <div className="buttons">
-            <button className="filled">
+            <button onClick={() => navigate('/contact')} className="filled">
               <span>Start Project</span>
             </button>
-            <button className="gradient-border-button ">
+            <button onClick={() => navigate('/tokenization')} className="gradient-border-button ">
               <span>Tokenomics</span>
             </button>
           </div>

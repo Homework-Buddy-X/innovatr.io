@@ -5,8 +5,10 @@ import icon1 from "../../assets/images/Nft, blockchain, pictures, illustrations,
 import icon2 from "../../assets/images/Nft, blockchain, crypto, non-fungible token, globe, flow.svg";
 
 import icon3 from "../../assets/images/Nft, blockchain, graphics, art, design, illustration.svg";
+import { useNavigate } from "react-router-dom";
 
 function WhatWeDo() {
+  const navigate = useNavigate()
   return (
     <>
       <section className="what-we-do">
@@ -53,7 +55,7 @@ function WhatWeDo() {
           </div>
         </div>
         <div className="buttons">
-          <button className="filled">
+          <button onClick={()=> navigate('/tokenization')} className="filled">
             <span>Tokenization</span>
           </button>
           <button className="gradient-border-button ">

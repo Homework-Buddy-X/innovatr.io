@@ -1,6 +1,6 @@
 import "../assets/css/platform.css";
 import icon from "../assets/images/Group 59.svg";
-import image from "../assets/images/Rectangle 27.png";
+import image from "../assets/images/Play_This.webp";
 import imagebck from "../assets/images/Group 69.svg";
 
 import icon1 from "../assets/images/_Layer_(1).svg";

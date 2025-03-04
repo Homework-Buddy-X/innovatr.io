@@ -37,6 +37,12 @@
     }
   }
 
+  @supports (-webkit-backdrop-filter: none) {
+    .start-project-text-left {
+      margin-bottom: 30px;
+    }
+  }
+
   .colored {
     background: linear-gradient(135deg, #d48a78, #c275b3);
 

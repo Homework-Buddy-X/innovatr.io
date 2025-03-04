@@ -19,6 +19,7 @@
   flex-direction: column;
   gap: 95px;
   position: relative;
+  z-index: 3;
   h2 {
     z-index: 4;
     text-align: center;

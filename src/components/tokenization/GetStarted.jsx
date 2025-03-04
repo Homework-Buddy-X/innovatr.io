@@ -2,8 +2,10 @@ import "../../assets/css/tokenization/getstarted.css";
 import image from "../../assets/images/Subtract.png";
 import bg from "../../assets/images/SubtractBG.svg";
 import image1 from "../../assets/images/Subtract(2).png";
+import { useNavigate } from "react-router-dom";
 
 function GetStarted() {
+  const navigate = useNavigate()
   return (
     <>
       <section className="tokenization-get-started">
@@ -20,7 +22,7 @@ function GetStarted() {
               <span>
                 Tokenize your work and directly engage with your community.
               </span>
-              <button className="filled"> Launch the app</button>
+              <button onClick={()=> navigate('/contact')} className="filled"> Launch the app</button>
             </div>
           </div>
           <div className="get-started-card">
@@ -32,11 +34,11 @@ function GetStarted() {
               <span>
                 Invest, and own a part of the projects you believe in.
               </span>
-              <button className="filled"> Launch the app</button>
+              <button onClick={()=> navigate('/contact')} className="filled"> Launch the app</button>
             </div>
           </div>
         </div>
-        <button className="filled mobile-btn-token">Launch the App</button>
+        <button onClick={()=> navigate('/contact')} className="filled mobile-btn-token">Launch the App</button>
       </section>
     </>
   );

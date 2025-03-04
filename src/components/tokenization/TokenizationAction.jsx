@@ -2,8 +2,10 @@ import Tokenization from "../../pages/Tokenization";
 import "../../assets/css/tokenization/tokenizeaction.css";
 
 import image from "../../assets/images/image 33.png";
+import { useNavigate } from "react-router-dom";
 
 function TokenizationAction() {
+  const navigate = useNavigate()
   return (
     <>
       <section className="action-tokenization">
@@ -43,7 +45,7 @@ function TokenizationAction() {
             </span>
 
             <div className="buttons">
-              <button className="filled">Launch App</button>
+              <button onClick={()=> navigate('/contact')} className="filled">Launch App</button>
               <button className="gradient-border-button">Whitepaper</button>
             </div>
           </div>

@@ -71,6 +71,7 @@
 @media (max-width: 440px) {
   .dive-in-shape {
     z-index: 4 !important;
+    height: auto !important;
     img {
       z-index: 3 !important;
     }

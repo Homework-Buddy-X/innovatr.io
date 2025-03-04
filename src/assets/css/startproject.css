@@ -58,6 +58,7 @@
   }
 
   .buttons {
+    position: relative;
     display: flex;
     gap: 13px;
     margin-top: 57px;

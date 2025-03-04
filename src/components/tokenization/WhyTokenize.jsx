@@ -2,9 +2,11 @@ import { useState, useEffect } from "react";
 import "../../assets/css/tokenization/whytokenize.css";
 import image from "../../assets/images/tokenization31 1.png";
 import image2 from "../../assets/images/tokenization31 1(1).png";
+import { useNavigate } from "react-router-dom";
 
 function WhyTokenize() {
   const [isMobile, setIsMobile] = useState(false);
+  const navigate = useNavigate()
 
   useEffect(() => {
     const handleResize = () => {
@@ -54,7 +56,7 @@ function WhyTokenize() {
             </span>
 
             <div className="buttons">
-              <button className="filled">Launch App</button>
+              <button onClick={()=> navigate('/contact')} className="filled">Launch App</button>
               <button className="gradient-border-button">Whitepaper</button>
             </div>
           </div>

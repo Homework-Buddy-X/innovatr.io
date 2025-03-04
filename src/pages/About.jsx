@@ -13,7 +13,7 @@ function About() {
   return (
     <>
       <div className="wrapper about">
-        <svg
+        {/* <svg
           className="bgcircle-about-top"
           width="1943"
           height="1943"
@@ -42,7 +42,7 @@ function About() {
               <stop offset="1" stop-color="#C0684C" stop-opacity="0" />
             </radialGradient>
           </defs>
-        </svg>
+        </svg> */}
         <div className="main-wrapper">
           <SideElement swap={true} empty={true} />
 
@@ -58,7 +58,7 @@ function About() {
 
         <Footer />
 
-        <svg
+        {/* <svg
           className="bgcircle-about-bottom"
           width="1943"
           height="1943"
@@ -87,7 +87,7 @@ function About() {
               <stop offset="1" stop-color="#C0684C" stop-opacity="0" />
             </radialGradient>
           </defs>
-        </svg>
+        </svg> */}
       </div>
     </>
   );

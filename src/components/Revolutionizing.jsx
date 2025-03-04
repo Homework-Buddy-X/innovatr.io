@@ -2,8 +2,10 @@ import "../assets/css/revolutionizing.css";
 import image from "../assets/images/_Layer_.svg";
 import image1 from "../assets/images/_Layer_(3).svg";
 import image2 from "../assets/images/_Layer_(5).svg";
+import { useNavigate } from "react-router-dom";
 
 function Revolutionizing() {
+  const navigate = useNavigate()
   return (
     <>
       <section className="revolutionizing">
@@ -48,7 +50,7 @@ function Revolutionizing() {
         </div>
 
         <div className="buttons">
-          <button className="filled">
+          <button onClick={() => navigate('/contact')} className="filled">
             <span>Start Project</span>
           </button>
           <button className="gradient-border-button">

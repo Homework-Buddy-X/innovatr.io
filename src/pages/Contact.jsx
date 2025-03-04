@@ -9,13 +9,14 @@ import ContactTokenize from "../components/contact/ContactTokenize";
 import SideElement from "../components/SideElement";
 
 function Contact() {
+  window.scrollTo(0,0)
   return (
     <>
       <div className="wrapper">
         <div className="main-wrapper">
           <SideElement swap={true} empty={true} />
           <div className="container">
-            <Navbar />
+            <Navbar/>
 
             <ContactUs />
           </div>

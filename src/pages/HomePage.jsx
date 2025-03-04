@@ -31,8 +31,9 @@ function HomePage() {
     "shape",
     "footer-main",
   ];
-
+  
   useEffect(() => {
+    window.scrollTo(0,0)
     const handleResize = () => {
       setIsDesktop(window.innerWidth > 1208);
     };

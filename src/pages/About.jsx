@@ -10,6 +10,7 @@ import SideElement from "../components/SideElement";
 import WhyInnovatr from "../components/about/WhyInnovatr";
 
 function About() {
+  window.scrollTo(0,0)
   return (
     <>
       <div className="wrapper about">

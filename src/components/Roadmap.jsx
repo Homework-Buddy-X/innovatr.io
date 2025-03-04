@@ -60,7 +60,7 @@ function Roadmap() {
             </ul>
 
             <div className="buttons">
-              <button className="filled">Docs</button>
+              <button onClick={() => window.open("https://innovatr.gitbook.io/whitepaper", "_blank")} className="filled">Docs</button>
               <button onClick={()=> navigate('/tokenization')} className="gradient-border-button">Tokenomics</button>
             </div>
           </div>

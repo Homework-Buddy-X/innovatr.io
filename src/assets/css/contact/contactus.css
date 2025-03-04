@@ -63,7 +63,7 @@
     }
   }
 
-  .filled {
+  button.filled {
     color: black;
     background: radial-gradient(
       circle at calc(50% - 20px) 50%,
@@ -72,6 +72,11 @@
     );
     border: 0 solid transparent;
     border-radius: 10px;
+  }
+  button.gray-out{
+    filter: grayscale(100%);
+    opacity: 30%;
+    pointer-events: none;
   }
 
   .images {

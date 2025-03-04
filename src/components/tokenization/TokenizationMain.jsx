@@ -26,8 +26,8 @@ function TokenizationMain() {
             creative ownership.
           </span>
           <div className="buttons">
-            <button className="filled">Read More</button>
-            <button className="gradient-border-button">Whitepaper</button>
+            <button onClick={() => navigate('/about')} className="filled">Read More</button>
+            <button onClick={() => window.open("https://innovatr.gitbook.io/whitepaper", "_blank")} className="gradient-border-button">Whitepaper</button>
           </div>
         </div>
 

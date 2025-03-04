@@ -71,6 +71,11 @@
 
     .buttons {
       width: 100% !important;
+      button.gray-out{
+        filter: grayscale(100%);
+        opacity: 30%;
+        pointer-events: none;
+      }
     }
     .why-tokenization-left {
       position: static !important;

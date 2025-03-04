@@ -45,8 +45,8 @@ function TokenizationAction() {
             </span>
 
             <div className="buttons">
-              <button onClick={()=> navigate('/contact')} className="filled">Launch App</button>
-              <button className="gradient-border-button">Whitepaper</button>
+              <button onClick={()=> navigate('/contact')} className="filled gray-out">Launch App</button>
+              <button onClick={() => window.open("https://innovatr.gitbook.io/whitepaper", "_blank")} className="gradient-border-button">Whitepaper</button>
             </div>
           </div>
         </div>

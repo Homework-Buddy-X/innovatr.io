@@ -53,7 +53,7 @@ function Revolutionizing() {
           <button onClick={() => navigate('/contact')} className="filled">
             <span>Start Project</span>
           </button>
-          <button className="gradient-border-button">
+          <button onClick={() => window.open("https://innovatr.gitbook.io/whitepaper", "_blank")} className="gradient-border-button">
             <span>Tokenomics</span>
           </button>
         </div>

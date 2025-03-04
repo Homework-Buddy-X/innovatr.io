@@ -5,7 +5,7 @@ import image from "../../assets/images/contact-form.svg";
 
 export default function TokenizationForm() {
   return (
-    <div className="form-container">
+    <div className="form-container bai">
       <img className="form-background" src={image} alt="" />
       <div className="form-wrapper">
         <div className="form-content">
@@ -13,62 +13,74 @@ export default function TokenizationForm() {
             <h2 className="form-title bai">
               Tokenize Your Creative <br /> Work with Innovatr
             </h2>
-            <p className="form-subtitle bai">Tokenization Inquiry Form</p>
+            <p className="form-subtitle bai">Lets get you funded</p>
           </div>
 
           <form className="form-grid">
             <div className="form-field-left">
-              <div className="form-field">
-                <label htmlFor="fullName" className="form-label">
-                  Full Name
-                </label>
-                <input id="fullName" type="text" className="form-input" />
-              </div>
+                <div className="form-field">
+                  <label htmlFor="fullName" className="form-label">
+                    Full Name
+                  </label>
+                  <input id="fullName" type="text" className="form-input bai" />
+                </div>
 
               <div className="form-field">
                 <label htmlFor="email" className="form-label">
                   Email Address
                 </label>
-                <input id="email" type="email" className="form-input" />
+                <input id="email" type="email" className="form-input bai" />
               </div>
 
-              <div className="form-field full-width">
-                <label className="form-label">Type of Asset to Tokenize</label>
-                <div className="asset-types">
-                  <div className="asset-types-cont">
-                    <button type="button" className="asset-type-badge colored">
-                      <span>Music</span>
-                    </button>
-                    <button type="button" className="asset-type-badge">
-                      <span>Art</span>
-                    </button>
-                  </div>
-
-                  <div className="asset-types-cont">
-                    <button type="button" className="asset-type-badge">
-                      <span>Real Estate</span>
-                    </button>
-                    <button type="button" className="asset-type-badge">
-                      <span>IP</span>
-                    </button>
-                  </div>
-                </div>
+              <div className="form-field description-field">
+                <label htmlFor="description" className="form-label">
+                  Why would you like funding?
+                </label>
+                <textarea id="description" className="form-textarea" />
               </div>
             </div>
 
             <div className="form-field-right">
-              <div className="form-field">
-                <label htmlFor="projectName" className="form-label">
-                  Project Name / Title
-                </label>
-                <input id="projectName" type="text" className="form-input" />
+              <div className="form-field-group">
+                <div className="form-field">
+                  <label htmlFor="instagram" className="form-label">
+                    Instagram
+                  </label>
+                  <div className="input-box">
+                    <span className="input-box-icon bai">@</span>
+                    <input id="instagram" type="text" className="form-input bai"/>
+                  </div>
+                </div>
+                <div className="form-field">
+                  <label htmlFor="youtube" className="form-label">
+                    YouTube
+                  </label>
+                  <div className="input-box">
+                    <span className="input-box-icon bai">@</span>
+                    <input id="youtube" type="text" className="form-input bai" />
+                  </div>
+                </div>
               </div>
 
-              <div className="form-field">
-                <label htmlFor="startDate" className="form-label">
-                  Desired Tokenization Start Date
-                </label>
-                <input id="startDate" type="date" className="form-input" />
+              <div className="form-field-group">
+                <div className="form-field">
+                  <label htmlFor="twitter" className="form-label">
+                    X
+                  </label>
+                  <div className="input-box">
+                    <span className="input-box-icon bai">@</span>
+                    <input id="twitter" type="text" className="form-input bai" />
+                  </div>
+                </div>
+                <div className="form-field">
+                  <label htmlFor="spotify" className="form-label">
+                    Spotify
+                  </label>
+                  <div className="input-box">
+                    <span className="input-box-icon bai">@</span>
+                    <input id="spotify" type="text" className="form-input bai" />
+                  </div>
+                </div>
               </div>
 
               <div className="form-field description-field">

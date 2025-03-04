@@ -139,6 +139,7 @@
   background: linear-gradient(90deg, #d78e6e, #b96bce);
   border-radius: 10px;
   padding: 10px 15px;
+  font-weight: 600;
   transition: color 0.3s ease;
 }
 

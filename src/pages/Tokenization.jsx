@@ -13,6 +13,7 @@ import WhyTokenize from "../components/tokenization/WhyTokenize";
 import GetStarted from "../components/tokenization/GetStarted";
 
 function Tokenization() {
+  window.scrollTo(0,0)
   return (
     <>
       <div className="wrapper tokenization">

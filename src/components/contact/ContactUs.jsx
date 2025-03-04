@@ -25,10 +25,10 @@ function ContactUs() {
             and provide you with everything you need to get started. future.
           </span>
           <div className="buttons">
-            <button className="filled">
+            <button disabled className="filled gray-out">
               <span> Launch the App</span>
             </button>
-            <button className="gradient-border-button">
+            <button onClick={() => window.open("https://innovatr.gitbook.io/whitepaper", "_blank")} className="gradient-border-button">
               <span>Whitepaper</span>
             </button>
           </div>

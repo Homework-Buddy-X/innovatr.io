@@ -1,9 +1,7 @@
-import { useNavigate } from "react-router-dom";
 import "../assets/css/divein.css";
 import image from "../assets/images/DOWNLOAD APP 1.png";
 
 function DiveIn() {
-  const navigate = useNavigate()
   return (
     <>
       <section className="dive-in">
@@ -16,7 +14,7 @@ function DiveIn() {
                 <br />
                 real estate, and IP today.
               </span>
-              <button onClick={()=> navigate('/contact')} className="filled">Launch the App</button>
+              <button disabled className="filled gray-out">Launch the App</button>
             </div>
           </div>
         </div>

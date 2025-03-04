@@ -17,6 +17,7 @@ function Roadmap() {
   const glowComponents = ["side-element-full", "footer", "creatorSec"];
 
   useEffect(() => {
+    window.scrollTo(0,0)
     const handleResize = () => {
       setIsDesktop(window.innerWidth > 1208);
     };

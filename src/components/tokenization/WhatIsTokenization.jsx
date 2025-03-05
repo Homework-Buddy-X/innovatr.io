@@ -1,7 +1,7 @@
 import Tokenization from "../../pages/Tokenization";
 import "../../assets/css/tokenization/whatistokenization.css";
 
-import image from "../../assets/images/tokenomics1 1.png";
+import image from "../../assets/images/tokenomics1 1.webp";
 import { useNavigate } from "react-router-dom";
 
 function WhatIsTokenization() {

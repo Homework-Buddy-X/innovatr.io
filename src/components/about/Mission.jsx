@@ -1,6 +1,6 @@
 import { useNavigate } from "react-router-dom";
 import "../../assets/css/about/mission.css";
-import image from "../../assets/images/aristoteln 1.png";
+import image from "../../assets/images/aristoteln 1.webp";
 
 function Mission() {
   const navigate = useNavigate()

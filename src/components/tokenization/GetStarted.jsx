@@ -1,7 +1,7 @@
 import "../../assets/css/tokenization/getstarted.css";
-import image from "../../assets/images/Subtract.png";
+import image from "../../assets/images/Subtract.webp";
 import bg from "../../assets/images/SubtractBG.svg";
-import image1 from "../../assets/images/Subtract(2).png";
+import image1 from "../../assets/images/Subtract(2).webp";
 
 function GetStarted() {
   return (

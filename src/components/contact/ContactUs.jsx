@@ -1,5 +1,5 @@
 import "../../assets/css/contact/contactus.css";
-import image from "../../assets/images/hermes 1.png";
+import image from "../../assets/images/hermes 1.webp";
 
 function ContactUs() {
   return (

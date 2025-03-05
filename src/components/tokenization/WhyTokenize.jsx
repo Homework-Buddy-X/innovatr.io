@@ -1,12 +1,10 @@
 import { useState, useEffect } from "react";
 import "../../assets/css/tokenization/whytokenize.css";
-import image from "../../assets/images/tokenization31 1.png";
-import image2 from "../../assets/images/tokenization31 1(1).png";
-import { useNavigate } from "react-router-dom";
+import image from "../../assets/images/tokenization31 1.webp";
+import image2 from "../../assets/images/tokenization31 1(1).webp";
 
 function WhyTokenize() {
   const [isMobile, setIsMobile] = useState(false);
-  const navigate = useNavigate()
 
   useEffect(() => {
     const handleResize = () => {

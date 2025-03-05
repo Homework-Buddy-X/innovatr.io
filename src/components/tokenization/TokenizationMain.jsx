@@ -1,8 +1,8 @@
 import { useNavigate } from "react-router-dom";
 import "../../assets/css/tokenization/tokenization.css";
-import image1 from "../../assets/images/Layer 2.png";
-import image2 from "../../assets/images/Layer 3.png";
-import image3 from "../../assets/images/tokenizationMobile.png";
+import image1 from "../../assets/images/Layer 2.webp";
+import image2 from "../../assets/images/Layer 3.webp";
+import image3 from "../../assets/images/tokenizationMobile.webp";
 
 function TokenizationMain() {
   const navigate = useNavigate()

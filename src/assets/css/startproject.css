@@ -127,4 +127,7 @@
     position: absolute;
     display: block;
   }
+  .start-project-text-left{
+    margin-bottom: 30px;
+  }
 }

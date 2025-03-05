@@ -7,6 +7,8 @@ import DiveIn from "../components/DiveIn";
 import ContactUs from "../components/contact/ContactUs";
 import ContactTokenize from "../components/contact/ContactTokenize";
 import SideElement from "../components/SideElement";
+import NavbarArrow from '../components/navbar-arrow'
+
 
 function Contact() {
   window.scrollTo(0,0)
@@ -28,6 +30,7 @@ function Contact() {
         </div>
 
         <Footer />
+        <NavbarArrow/>
       </div>
     </>
   );

@@ -8,6 +8,7 @@ import Mission from "../components/about/Mission";
 import WhatWeDo from "../components/about/WhatWeDo";
 import SideElement from "../components/SideElement";
 import WhyInnovatr from "../components/about/WhyInnovatr";
+import NavbarArrow from '../components/navbar-arrow'
 
 function About() {
   window.scrollTo(0,0)
@@ -89,6 +90,7 @@ function About() {
             </radialGradient>
           </defs>
         </svg> */}
+        <NavbarArrow/>
       </div>
     </>
   );

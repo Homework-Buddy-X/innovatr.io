@@ -13,6 +13,7 @@ import Creator from "../components/Creator";
 import Platform from "../components/Platform";
 import Roadmap from "../components/Roadmap";
 import Divein from "../components/DiveIn";
+import NavbarArrow from "../components/navbar-arrow";
 
 function HomePage() {
   const glowRef = useRef(null);
@@ -175,6 +176,7 @@ function HomePage() {
         <Roadmap />
         <Divein />
         <Footer className="footer" />
+        <NavbarArrow/>
       </div>
     </>
   );

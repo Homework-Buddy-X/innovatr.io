@@ -7,6 +7,7 @@ import Navbar from "../components/Navbar";
 import Music from "../components/roadmap/Music";
 import Phase from "../components/roadmap/Phase";
 import DiveIn from "../components/DiveIn";
+import NavbarArrow from '../components/navbar-arrow'
 import { useState, useRef, useEffect } from "react";
 
 function Roadmap() {
@@ -127,6 +128,7 @@ function Roadmap() {
         </div>
 
         <Footer />
+        <NavbarArrow/>
       </div>
     </>
   );

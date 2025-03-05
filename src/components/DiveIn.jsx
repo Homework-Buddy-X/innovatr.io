@@ -1,5 +1,5 @@
 import "../assets/css/divein.css";
-import image from "../assets/images/DOWNLOAD APP 1.png";
+import image from "../assets/images/DOWNLOAD APP 1.webp";
 
 function DiveIn() {
   return (

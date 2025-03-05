@@ -1,7 +1,7 @@
 import "../assets/css/built.css";
-import image from "../assets/images/Subtract.png";
-import image1 from "../assets/images/Subtract(1).png";
-import image2 from "../assets/images/Subtract(2).png";
+import image from "../assets/images/Subtract.webp";
+import image1 from "../assets/images/Subtract(1).webp";
+import image2 from "../assets/images/Subtract(2).webp";
 import { useNavigate } from "react-router-dom";
 
 function Built() {

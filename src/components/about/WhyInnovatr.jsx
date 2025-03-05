@@ -1,6 +1,6 @@
 import "../../assets/css/about/whyinnovatr.css";
 
-import image from "../../assets/images/4ben1 1.png";
+import image from "../../assets/images/4ben1 1.webp";
 
 function WhyInnovatr() {
   return (

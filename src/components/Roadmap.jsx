@@ -1,9 +1,9 @@
 import "../assets/css/roadmap.css";
 import image from "../assets/images/roadmap.svg";
-import imagetwo from "../assets/images/Mask group(3).png";
+import imagetwo from "../assets/images/Mask group(3).webp";
 
 import imagethree from "../assets/images/roadmapsecodn.svg";
-import imagefour from "../assets/images/Mask group(4).png";
+import imagefour from "../assets/images/Mask group(4).webp";
 import { useNavigate } from "react-router-dom";
 
 function Roadmap() {

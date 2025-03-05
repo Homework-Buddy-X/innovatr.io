@@ -1,7 +1,7 @@
 import Tokenization from "../../pages/Tokenization";
 import "../../assets/css/tokenization/tokenizeaction.css";
 
-import image from "../../assets/images/image 33.png";
+import image from "../../assets/images/image 33.webp";
 import { useNavigate } from "react-router-dom";
 
 function TokenizationAction() {

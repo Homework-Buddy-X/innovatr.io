@@ -1,5 +1,5 @@
 import "../assets/css/creator.css";
-import image from "../assets/images/Untitled-1 1(1).png";
+import image from "../assets/images/Untitled-1 1(1).webp";
 import icon from "../assets/images/Blockchain, blocks, new block, lock.svg";
 
 import icon1 from "../assets/images/exchange integration, exchange wallet, money, currency, cryptocurrency.svg";

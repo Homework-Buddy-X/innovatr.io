@@ -1,7 +1,7 @@
 import "../assets/css/startproject.css";
-import image from "../assets/images/mainImage 1.png";
-import imageTwo from "../assets/images/Mask group.png";
-import image3 from "../assets/images/Mask group(5).png";
+import image from "../assets/images/mainImage 1.webp";
+import imageTwo from "../assets/images/Mask group.webp";
+import image3 from "../assets/images/Mask group(5).webp";
 import { useNavigate } from "react-router-dom";
 function StartProject() {
   const navigate = useNavigate()

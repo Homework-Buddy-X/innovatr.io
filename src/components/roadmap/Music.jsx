@@ -1,6 +1,6 @@
 import "../../assets/css/roadmap/music.css";
-import image from "../../assets/images/roadmap1 1.png";
-import imageMobile from "../../assets/images/roadmap1 1(1).png";
+import image from "../../assets/images/roadmap1 1.webp";
+import imageMobile from "../../assets/images/roadmap1 1(1).webp";
 import { useNavigate } from "react-router-dom";
 
 function Music() {

@@ -1,5 +1,8 @@
 import React from "react";
+import Lottie from "lottie-react";
 import "../assets/css/sidelement.css";
+import flow1Animation from "../assets/lotties/flow1.json";
+import PropTypes from "prop-types";
 
 function SideElement({ swap, empty, count = 1 }) {
   return (
@@ -31,13 +34,13 @@ function SideElement({ swap, empty, count = 1 }) {
                 <path
                   d="M158.568 2359.59L158.573 2359.6L1033.47 3236.06L1036.03 3238.63L1036.03 3235C1036.03 3157.4 1036.03 3056.07 1036.04 2998.39C1036.04 2977.68 1036.04 2962.6 1036.04 2956.26L1036.04 2594.08L1036.04 2593.83L1035.96 2593.59C1035.96 2593.59 1035.96 2593.59 1035.96 2593.59C1035.95 2593.55 1035.91 2593.38 1035.87 2592.99C1035.83 2592.59 1035.79 2592.04 1035.75 2591.35C1035.68 2589.97 1035.62 2588.08 1035.58 2585.76C1035.49 2581.11 1035.47 2574.75 1035.49 2567.24C1035.54 2552.23 1035.75 2532.65 1035.97 2513.07L1036 2510.07C1036.21 2491.5 1036.42 2473.13 1036.48 2458.87C1036.51 2451.35 1036.51 2444.97 1036.44 2440.29C1036.41 2437.96 1036.36 2436.03 1036.29 2434.6C1036.26 2433.89 1036.22 2433.28 1036.17 2432.81C1036.14 2432.48 1036.1 2432.13 1036.04 2431.84L1036.04 2273.88L1036.04 2087.89L1036.02 1910.72C1036.02 1877.46 1036.03 1815.66 1036.03 1752.21C1036.04 1685.23 1036.04 1616.4 1036.04 1577.34C1036.04 1529.03 1036.04 1518.32 1036.03 1507.03C1036.03 1496.08 1036.02 1484.6 1036.02 1437.74L1036.02 988.188L1036.02 450.288L1036.02 362.513C1036.02 253.44 1036.01 75.0608 1036.01 8L1036.01 4.37402L1033.45 6.94019L158.573 883.36L158.569 883.364C57.9241 984.836 1.49994 1122.49 1.49993 1265.92L1.49987 1977.03C1.49985 2120.47 58.1093 2258.12 158.568 2359.59Z"
                   stroke="url(#paint1_radial_381_4537)"
-                  stroke-width="3"
+                  strokeWidth="3"
                 />
                 <path
                   d="M158.568 2359.59L158.573 2359.6L1033.47 3236.06L1036.03 3238.63L1036.03 3235C1036.03 3157.4 1036.03 3056.07 1036.04 2998.39C1036.04 2977.68 1036.04 2962.6 1036.04 2956.26L1036.04 2594.08L1036.04 2593.83L1035.96 2593.59C1035.96 2593.59 1035.96 2593.59 1035.96 2593.59C1035.95 2593.55 1035.91 2593.38 1035.87 2592.99C1035.83 2592.59 1035.79 2592.04 1035.75 2591.35C1035.68 2589.97 1035.62 2588.08 1035.58 2585.76C1035.49 2581.11 1035.47 2574.75 1035.49 2567.24C1035.54 2552.23 1035.75 2532.65 1035.97 2513.07L1036 2510.07C1036.21 2491.5 1036.42 2473.13 1036.48 2458.87C1036.51 2451.35 1036.51 2444.97 1036.44 2440.29C1036.41 2437.96 1036.36 2436.03 1036.29 2434.6C1036.26 2433.89 1036.22 2433.28 1036.17 2432.81C1036.14 2432.48 1036.1 2432.13 1036.04 2431.84L1036.04 2273.88L1036.04 2087.89L1036.02 1910.72C1036.02 1877.46 1036.03 1815.66 1036.03 1752.21C1036.04 1685.23 1036.04 1616.4 1036.04 1577.34C1036.04 1529.03 1036.04 1518.32 1036.03 1507.03C1036.03 1496.08 1036.02 1484.6 1036.02 1437.74L1036.02 988.188L1036.02 450.288L1036.02 362.513C1036.02 253.44 1036.01 75.0608 1036.01 8L1036.01 4.37402L1033.45 6.94019L158.573 883.36L158.569 883.364C57.9241 984.836 1.49994 1122.49 1.49993 1265.92L1.49987 1977.03C1.49985 2120.47 58.1093 2258.12 158.568 2359.59Z"
                   stroke="white"
-                  stroke-opacity="0.17"
-                  stroke-width="3"
+                  strokeOpacity="0.17"
+                  strokeWidth="3"
                 />
                 <defs>
                   <filter
@@ -47,9 +50,9 @@ function SideElement({ swap, empty, count = 1 }) {
                     width="1038"
                     height="3245.5"
                     filterUnits="userSpaceOnUse"
-                    color-interpolation-filters="sRGB"
+                    colorInterpolationFilters="sRGB"
                   >
-                    <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                    <feFlood floodOpacity="0" result="BackgroundImageFix" />
                     <feBlend
                       mode="normal"
                       in="SourceGraphic"
@@ -88,7 +91,7 @@ function SideElement({ swap, empty, count = 1 }) {
                     gradientUnits="userSpaceOnUse"
                     gradientTransform="translate(-965.518 1919.56) rotate(-10.2804) scale(1843.35 915.5)"
                   >
-                    <stop stop-color="#120B09" />
+                    <stop stopColor="#120B09" />
                     <stop offset="1" />
                   </radialGradient>
                   <radialGradient
@@ -99,11 +102,14 @@ function SideElement({ swap, empty, count = 1 }) {
                     gradientUnits="userSpaceOnUse"
                     gradientTransform="translate(-540.165 1741.7) rotate(-3.62777) scale(1099.02 1098.79)"
                   >
-                    <stop stop-color="#BB72C1" stop-opacity="0.09" />
-                    <stop offset="1" stop-color="#D78E6E" stop-opacity="0" />
+                    <stop stopColor="#BB72C1" stopOpacity="0.09" />
+                    <stop offset="1" stopColor="#D78E6E" stopOpacity="0" />
                   </radialGradient>
                 </defs>
               </svg>
+              <div className={`lottie-container`}>
+                <Lottie animationData={flow1Animation} loop={true} />
+              </div>
             </div>
           ))
         ) : (
@@ -113,5 +119,11 @@ function SideElement({ swap, empty, count = 1 }) {
     </>
   );
 }
+
+SideElement.propTypes = {
+  swap: PropTypes.bool,
+  empty: PropTypes.bool,
+  count: PropTypes.number,
+};
 
 export default SideElement;

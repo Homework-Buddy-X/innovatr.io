@@ -172,10 +172,16 @@
     max-width: 1362px;
     width: 66%;
   }
+  .menu {
+    right: 17.4%;
+  }
 }
 @media (max-width: 1100px) {
   .mobile-menu-content {
     width: 80% !important;
+  }
+  .menu {
+    right: 10%;
   }
 }
 

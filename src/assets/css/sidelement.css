@@ -4,13 +4,14 @@
   height: fit-content;
 }
 
-.swap svg {
-  transform: rotate(180deg);
+.swap {
+  transform: rotateY(180deg);
 }
 
 .side-element.empty {
   width: 965px;
 }
+
 .side-element {
   display: flex;
   flex-direction: column;
@@ -37,4 +38,20 @@
   overflow: visible;
   display: flex;
   flex-direction: column;
+}
+
+.lottie-container {
+  position: absolute;
+  top: 0;
+  left: -12px;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+  transform: rotateY(180deg);
+}
+
+.lottie-container > div {
+  width: 100%;
+  height: 100%;
 }

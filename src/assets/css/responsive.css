@@ -632,7 +632,6 @@
     justify-content: flex-end;
 
     z-index: 3;
-    height: 80% !important;
     svg {
       width: auto;
       height: 100% !important;

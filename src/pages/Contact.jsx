@@ -1,24 +1,23 @@
 import "../assets/css/style.css";
 import "../assets/css/responsive.css";
 
-import Footer from "../components/Footer";
 import Navbar from "../components/Navbar";
+import Footer from "../components/Footer";
 import DiveIn from "../components/DiveIn";
 import ContactUs from "../components/contact/ContactUs";
 import ContactTokenize from "../components/contact/ContactTokenize";
 import SideElement from "../components/SideElement";
-import NavbarArrow from '../components/navbar-arrow'
-
+import NavbarArrow from "../components/navbar-arrow";
 
 function Contact() {
-  window.scrollTo(0,0)
+  window.scrollTo(0, 0);
   return (
     <>
       <div className="wrapper">
         <div className="main-wrapper">
           <SideElement swap={true} empty={true} />
           <div className="container">
-            <Navbar/>
+            <Navbar />
 
             <ContactUs />
           </div>
@@ -30,7 +29,7 @@ function Contact() {
         </div>
 
         <Footer />
-        <NavbarArrow/>
+        <NavbarArrow />
       </div>
     </>
   );

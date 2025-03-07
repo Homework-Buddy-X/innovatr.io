@@ -4,7 +4,7 @@ import imageMobile from "../../assets/images/roadmap1 1(1).webp";
 import { useNavigate } from "react-router-dom";
 
 function Music() {
-  const navigate = useNavigate()
+  const navigate = useNavigate();
   return (
     <>
       <section className="music-main">
@@ -28,10 +28,13 @@ function Music() {
             future.
           </span>
           <div className="buttons">
-            <button onClick={()=> navigate('/contact')} className="filled">
+            <button onClick={() => navigate("/contact")} className="filled">
               <span>Start Project</span>
             </button>
-            <button onClick={()=> navigate('/tokenization')} className="gradient-border-button ">
+            <button
+              onClick={() => navigate("/tokenization")}
+              className="gradient-border-button "
+            >
               <span>Tokenomics</span>
             </button>
           </div>

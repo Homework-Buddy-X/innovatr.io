@@ -7,7 +7,7 @@ import imagefour from "../assets/images/Mask group(4).webp";
 import { useNavigate } from "react-router-dom";
 
 function Roadmap() {
-  const navigate = useNavigate()
+  const navigate = useNavigate();
   return (
     <>
       <section className="roadmap">
@@ -60,8 +60,23 @@ function Roadmap() {
             </ul>
 
             <div className="buttons">
-              <button onClick={() => window.open("https://innovatr.gitbook.io/whitepaper", "_blank")} className="filled">Docs</button>
-              <button onClick={()=> navigate('/tokenization')} className="gradient-border-button">Tokenomics</button>
+              <button
+                onClick={() =>
+                  window.open(
+                    "https://innovatr.gitbook.io/whitepaper",
+                    "_blank",
+                  )
+                }
+                className="filled"
+              >
+                Docs
+              </button>
+              <button
+                onClick={() => navigate("/tokenization")}
+                className="gradient-border-button"
+              >
+                Tokenomics
+              </button>
             </div>
           </div>
           <div className="roadmap-bottom">
@@ -91,7 +106,9 @@ function Roadmap() {
             </span>
 
             <div className="buttons">
-              <button onClick={()=> navigate('/roadmap')} className="filled">Full Roadmap</button>
+              <button onClick={() => navigate("/roadmap")} className="filled">
+                Full Roadmap
+              </button>
             </div>
           </div>
         </div>

@@ -3,7 +3,7 @@ import "../../assets/css/about/mission.css";
 import image from "../../assets/images/aristoteln 1.webp";
 
 function Mission() {
-  const navigate = useNavigate()
+  const navigate = useNavigate();
   return (
     <>
       <section className="mission-main">
@@ -24,10 +24,13 @@ function Mission() {
             owned, invested in, and shared.{" "}
           </span>
           <div className="buttons">
-            <button onClick={()=> navigate('/contact')} className="filled">
+            <button onClick={() => navigate("/contact")} className="filled">
               <span>Start Project</span>
             </button>
-            <button onClick={()=> navigate('/tokenization')} className="gradient-border-button ">
+            <button
+              onClick={() => navigate("/tokenization")}
+              className="gradient-border-button "
+            >
               <span>Tokenomics</span>
             </button>
           </div>

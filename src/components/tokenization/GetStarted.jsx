@@ -20,7 +20,10 @@ function GetStarted() {
               <span>
                 Tokenize your work and directly engage with your community.
               </span>
-              <button disabled className="filled gray-out"> Launch the app</button>
+              <button disabled className="filled gray-out">
+                {" "}
+                Launch the app
+              </button>
             </div>
           </div>
           <div className="get-started-card">
@@ -32,11 +35,16 @@ function GetStarted() {
               <span>
                 Invest, and own a part of the projects you believe in.
               </span>
-              <button disabled className="filled gray-out"> Launch the app</button>
+              <button disabled className="filled gray-out">
+                {" "}
+                Launch the app
+              </button>
             </div>
           </div>
         </div>
-        <button disabled className="filled gray-out mobile-btn-token">Launch the App</button>
+        <button disabled className="filled gray-out mobile-btn-token">
+          Launch the App
+        </button>
       </section>
     </>
   );

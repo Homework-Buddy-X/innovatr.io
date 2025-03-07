@@ -18,12 +18,12 @@ export default function TokenizationForm() {
 
           <form className="form-grid">
             <div className="form-field-left">
-                <div className="form-field">
-                  <label htmlFor="fullName" className="form-label">
-                    Full Name
-                  </label>
-                  <input id="fullName" type="text" className="form-input bai" />
-                </div>
+              <div className="form-field">
+                <label htmlFor="fullName" className="form-label">
+                  Full Name
+                </label>
+                <input id="fullName" type="text" className="form-input bai" />
+              </div>
 
               <div className="form-field">
                 <label htmlFor="email" className="form-label">
@@ -48,7 +48,11 @@ export default function TokenizationForm() {
                   </label>
                   <div className="input-box">
                     <span className="input-box-icon bai">@</span>
-                    <input id="instagram" type="text" className="form-input bai"/>
+                    <input
+                      id="instagram"
+                      type="text"
+                      className="form-input bai"
+                    />
                   </div>
                 </div>
                 <div className="form-field">
@@ -57,7 +61,11 @@ export default function TokenizationForm() {
                   </label>
                   <div className="input-box">
                     <span className="input-box-icon bai">@</span>
-                    <input id="youtube" type="text" className="form-input bai" />
+                    <input
+                      id="youtube"
+                      type="text"
+                      className="form-input bai"
+                    />
                   </div>
                 </div>
               </div>
@@ -69,7 +77,11 @@ export default function TokenizationForm() {
                   </label>
                   <div className="input-box">
                     <span className="input-box-icon bai">@</span>
-                    <input id="twitter" type="text" className="form-input bai" />
+                    <input
+                      id="twitter"
+                      type="text"
+                      className="form-input bai"
+                    />
                   </div>
                 </div>
                 <div className="form-field">
@@ -78,7 +90,11 @@ export default function TokenizationForm() {
                   </label>
                   <div className="input-box">
                     <span className="input-box-icon bai">@</span>
-                    <input id="spotify" type="text" className="form-input bai" />
+                    <input
+                      id="spotify"
+                      type="text"
+                      className="form-input bai"
+                    />
                   </div>
                 </div>
               </div>

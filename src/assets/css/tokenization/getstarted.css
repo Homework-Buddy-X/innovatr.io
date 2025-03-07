@@ -81,7 +81,7 @@
     height: 60px;
     font-size: 24px;
   }
-  button.gray-out{
+  button.gray-out {
     filter: grayscale(100%);
     opacity: 30%;
     pointer-events: none;

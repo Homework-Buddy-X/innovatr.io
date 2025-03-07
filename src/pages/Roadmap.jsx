@@ -7,7 +7,7 @@ import Navbar from "../components/Navbar";
 import Music from "../components/roadmap/Music";
 import Phase from "../components/roadmap/Phase";
 import DiveIn from "../components/DiveIn";
-import NavbarArrow from '../components/navbar-arrow'
+import NavbarArrow from "../components/navbar-arrow";
 import { useState, useRef, useEffect } from "react";
 
 function Roadmap() {
@@ -18,7 +18,7 @@ function Roadmap() {
   const glowComponents = ["side-element-full", "footer", "creatorSec"];
 
   useEffect(() => {
-    window.scrollTo(0,0)
+    window.scrollTo(0, 0);
     const handleResize = () => {
       setIsDesktop(window.innerWidth > 1208);
     };
@@ -128,7 +128,7 @@ function Roadmap() {
         </div>
 
         <Footer />
-        <NavbarArrow/>
+        <NavbarArrow />
       </div>
     </>
   );

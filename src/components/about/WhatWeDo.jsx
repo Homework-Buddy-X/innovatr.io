@@ -8,7 +8,7 @@ import icon3 from "../../assets/images/Nft, blockchain, graphics, art, design, i
 import { useNavigate } from "react-router-dom";
 
 function WhatWeDo() {
-  const navigate = useNavigate()
+  const navigate = useNavigate();
   return (
     <>
       <section className="what-we-do">
@@ -55,10 +55,15 @@ function WhatWeDo() {
           </div>
         </div>
         <div className="buttons">
-          <button onClick={()=> navigate('/tokenization')} className="filled">
+          <button onClick={() => navigate("/tokenization")} className="filled">
             <span>Tokenization</span>
           </button>
-          <button onClick={() => window.open("https://innovatr.gitbook.io/whitepaper", "_blank")} className="gradient-border-button ">
+          <button
+            onClick={() =>
+              window.open("https://innovatr.gitbook.io/whitepaper", "_blank")
+            }
+            className="gradient-border-button "
+          >
             <span>Whitepaper</span>
           </button>
         </div>

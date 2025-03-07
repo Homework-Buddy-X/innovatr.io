@@ -3,7 +3,7 @@
   height: 800px;
   display: flex;
   z-index: 4;
-  .mobile-text{
+  .mobile-text {
     display: none;
     color: #cbcbcb;
     font-size: 48px;
@@ -12,7 +12,6 @@
     line-height: 108%;
     font-weight: 400;
   }
-
 }
 .platform-container {
   width: 100%;
@@ -123,21 +122,20 @@
   z-index: 2;
   opacity: 36%;
 }
-    
 
 @media (max-width: 440px) {
-.platform{
-  margin-bottom: 102px !important;
+  .platform {
+    margin-bottom: 102px !important;
 
-  .platform-card-right{
-    gap: 0 !important;
-    span{
-      margin-top: 2px !important;
-      margin-bottom: 6px !important;
+    .platform-card-right {
+      gap: 0 !important;
+      span {
+        margin-top: 2px !important;
+        margin-bottom: 6px !important;
+      }
     }
   }
-}
-.platform-container{
-  margin-bottom: 0 !important;
-}
+  .platform-container {
+    margin-bottom: 0 !important;
+  }
 }

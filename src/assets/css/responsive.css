@@ -198,7 +198,6 @@
     width: calc (100% - 150px);
   }
 
-
   .music-main {
     position: relative;
 
@@ -279,7 +278,6 @@
       }
     }
   }
-
 }
 @media (max-width: 1540px) {
   .contact-main {
@@ -368,7 +366,6 @@
     }
   }
 
-
   .start-project-main {
     .images {
       height: 652px !important;
@@ -403,8 +400,6 @@
       }
     }
   }
-
-
 
   .music-main {
     position: relative;

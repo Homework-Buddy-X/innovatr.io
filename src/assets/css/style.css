@@ -68,7 +68,9 @@
   border: 2px solid transparent;
   border-radius: 12px !important;
   background: linear-gradient(135deg, #d5897d, #c46cd4) border-box;
-  -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+  -webkit-mask:
+    linear-gradient(#fff 0 0) padding-box,
+    linear-gradient(#fff 0 0);
   -webkit-mask-composite: xor;
   mask-composite: exclude;
 }

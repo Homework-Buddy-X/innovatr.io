@@ -8,10 +8,10 @@ import Mission from "../components/about/Mission";
 import WhatWeDo from "../components/about/WhatWeDo";
 import SideElement from "../components/SideElement";
 import WhyInnovatr from "../components/about/WhyInnovatr";
-import NavbarArrow from '../components/navbar-arrow'
+import NavbarArrow from "../components/navbar-arrow";
 
 function About() {
-  window.scrollTo(0,0)
+  window.scrollTo(0, 0);
   return (
     <>
       <div className="wrapper about">
@@ -90,7 +90,7 @@ function About() {
             </radialGradient>
           </defs>
         </svg> */}
-        <NavbarArrow/>
+        <NavbarArrow />
       </div>
     </>
   );

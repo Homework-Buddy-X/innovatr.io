@@ -6,7 +6,9 @@
   margin: 0;
   box-sizing: border-box;
   font-family: "DM Sans", sans-serif;
-  font-feature-settings: "ss02" on, "ss03" on;
+  font-feature-settings:
+    "ss02" on,
+    "ss03" on;
 }
 
 #root {
@@ -19,7 +21,9 @@
   margin: 0;
   box-sizing: border-box;
   font-family: "DM Sans", sans-serif;
-  font-feature-settings: "ss02" on, "ss03" on;
+  font-feature-settings:
+    "ss02" on,
+    "ss03" on;
 }
 html {
   scroll-behavior: smooth;

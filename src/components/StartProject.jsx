@@ -4,7 +4,7 @@ import imageTwo from "../assets/images/Mask group.webp";
 import image3 from "../assets/images/Mask group(5).webp";
 import { useNavigate } from "react-router-dom";
 function StartProject() {
-  const navigate = useNavigate()
+  const navigate = useNavigate();
   return (
     <>
       <section className="start-project-main">
@@ -57,10 +57,13 @@ function StartProject() {
             come together to fund, invest, and thrive.
           </span>
           <div className="buttons">
-            <button onClick={() => navigate('/contact')} className="filled">
+            <button onClick={() => navigate("/contact")} className="filled">
               <span>Start Project</span>
             </button>
-            <button onClick={() => navigate('/tokenization')} className="gradient-border-button ">
+            <button
+              onClick={() => navigate("/tokenization")}
+              className="gradient-border-button "
+            >
               <span>Tokenomics</span>
             </button>
           </div>

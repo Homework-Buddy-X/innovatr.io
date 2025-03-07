@@ -73,7 +73,7 @@
     border: 0 solid transparent;
     border-radius: 10px;
   }
-  button.gray-out{
+  button.gray-out {
     filter: grayscale(100%);
     opacity: 30%;
     pointer-events: none;

@@ -5,7 +5,7 @@ import image2 from "../assets/images/_Layer_(5).svg";
 import { useNavigate } from "react-router-dom";
 
 function Revolutionizing() {
-  const navigate = useNavigate()
+  const navigate = useNavigate();
   return (
     <>
       <section className="revolutionizing">
@@ -50,10 +50,15 @@ function Revolutionizing() {
         </div>
 
         <div className="buttons">
-          <button onClick={() => navigate('/contact')} className="filled">
+          <button onClick={() => navigate("/contact")} className="filled">
             <span>Start Project</span>
           </button>
-          <button onClick={() => window.open("https://innovatr.gitbook.io/whitepaper", "_blank")} className="gradient-border-button">
+          <button
+            onClick={() =>
+              window.open("https://innovatr.gitbook.io/whitepaper", "_blank")
+            }
+            className="gradient-border-button"
+          >
             <span>Tokenomics</span>
           </button>
         </div>

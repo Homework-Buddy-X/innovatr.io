@@ -11,10 +11,10 @@ import WhatIsTokenization from "../components/tokenization/WhatIsTokenization";
 import TokenizationAction from "../components/tokenization/TokenizationAction";
 import WhyTokenize from "../components/tokenization/WhyTokenize";
 import GetStarted from "../components/tokenization/GetStarted";
-import NavbarArrow from '../components/navbar-arrow'
+import NavbarArrow from "../components/navbar-arrow";
 
 function Tokenization() {
-  window.scrollTo(0,0)
+  window.scrollTo(0, 0);
   return (
     <>
       <div className="wrapper tokenization">
@@ -45,7 +45,7 @@ function Tokenization() {
         <Divein />
 
         <Footer />
-        <NavbarArrow/>
+        <NavbarArrow />
       </div>
     </>
   );

@@ -8,7 +8,7 @@
   margin-bottom: 124px;
   .buttons {
     margin-top: 20px !important;
-    button.gray-out{
+    button.gray-out {
       filter: grayscale(100%);
       opacity: 30%;
       pointer-events: none;

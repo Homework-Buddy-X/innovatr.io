@@ -54,8 +54,7 @@
   background: linear-gradient(90deg, #d78e6e, #b96bce);
   padding: 10px;
   cursor: pointer;
-  z-index: 6;
-  position: relative;
+  position: fixed;
 }
 
 .menu .line {
@@ -96,7 +95,7 @@
 }
 
 .mobile-menu {
-  position: absolute;
+  position: fixed;
   right: -100%;
   top: 0;
   width: 100%;
@@ -181,6 +180,12 @@
 }
 
 @media (max-width: 800px) {
+  .navbar {
+    max-width: 87.73% !important;
+  }
+  .menu {
+    right: 6.135%;
+  }
   .mobile-menu-content {
     width: 100% !important;
     max-width: 87.73% !important;

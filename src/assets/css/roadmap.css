@@ -73,11 +73,11 @@
     flex-direction: column;
     gap: 10px;
     margin-top: 31px;
-    li{
-      display: flex; 
+    li {
+      display: flex;
       flex-direction: row;
       gap: 1rem;
-      :first-child{
+      :first-child {
         width: 3rem;
       }
     }
@@ -116,12 +116,12 @@
 }
 
 @media (max-width: 440px) {
-  .roadmap-text{
+  .roadmap-text {
     padding: 5rem 14rem !important;
     ul {
-      li{
+      li {
         gap: 1.4rem;
-        :first-child{
+        :first-child {
           width: 2.5rem;
         }
       }
@@ -130,7 +130,7 @@
 }
 
 @media (max-width: 360px) {
-  .roadmap-text{
+  .roadmap-text {
     padding: 3rem 16rem !important;
   }
 }

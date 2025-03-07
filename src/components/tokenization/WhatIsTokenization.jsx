@@ -5,7 +5,7 @@ import image from "../../assets/images/tokenomics1 1.webp";
 import { useNavigate } from "react-router-dom";
 
 function WhatIsTokenization() {
-  const navigate = useNavigate()
+  const navigate = useNavigate();
   return (
     <>
       <section className="what-is-tokenization">
@@ -32,8 +32,20 @@ function WhatIsTokenization() {
               exclusive assets.
             </span>
             <div className="buttons">
-              <button onClick={()=> navigate('/about')} className="filled">Read More</button>
-              <button onClick={() => window.open("https://innovatr.gitbook.io/whitepaper", "_blank")} className="gradient-border-button">Whitepaper</button>
+              <button onClick={() => navigate("/about")} className="filled">
+                Read More
+              </button>
+              <button
+                onClick={() =>
+                  window.open(
+                    "https://innovatr.gitbook.io/whitepaper",
+                    "_blank",
+                  )
+                }
+                className="gradient-border-button"
+              >
+                Whitepaper
+              </button>
             </div>
           </div>
         </div>

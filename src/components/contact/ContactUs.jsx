@@ -28,7 +28,12 @@ function ContactUs() {
             <button disabled className="filled gray-out">
               <span> Launch the App</span>
             </button>
-            <button onClick={() => window.open("https://innovatr.gitbook.io/whitepaper", "_blank")} className="gradient-border-button">
+            <button
+              onClick={() =>
+                window.open("https://innovatr.gitbook.io/whitepaper", "_blank")
+              }
+              className="gradient-border-button"
+            >
               <span>Whitepaper</span>
             </button>
           </div>

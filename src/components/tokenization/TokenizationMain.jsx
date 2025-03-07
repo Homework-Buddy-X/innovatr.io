@@ -5,7 +5,7 @@ import image2 from "../../assets/images/Layer 3.webp";
 import image3 from "../../assets/images/tokenizationMobile.webp";
 
 function TokenizationMain() {
-  const navigate = useNavigate()
+  const navigate = useNavigate();
   return (
     <>
       <section className="tokenization-main">
@@ -26,8 +26,17 @@ function TokenizationMain() {
             creative ownership.
           </span>
           <div className="buttons">
-            <button onClick={() => navigate('/about')} className="filled">Read More</button>
-            <button onClick={() => window.open("https://innovatr.gitbook.io/whitepaper", "_blank")} className="gradient-border-button">Whitepaper</button>
+            <button onClick={() => navigate("/about")} className="filled">
+              Read More
+            </button>
+            <button
+              onClick={() =>
+                window.open("https://innovatr.gitbook.io/whitepaper", "_blank")
+              }
+              className="gradient-border-button"
+            >
+              Whitepaper
+            </button>
           </div>
         </div>
 

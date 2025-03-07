@@ -12,10 +12,10 @@ import { useState, useRef, useEffect } from "react";
 
 function Roadmap() {
   const glowRef = useRef(null);
-  const [isGlowVisible, setIsGlowVisible] = useState(false);
+  const [isGlowVisible, setIsGlowVisible] = useState(true);
   const [isDesktop, setIsDesktop] = useState(window.innerWidth > 768);
 
-  const glowComponents = ["side-element-full", "footer", "creatorSec"];
+  const nonGlowComponents = ["side-element", "footer", "creatorSec", "roadmap"];
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -42,19 +42,38 @@ function Roadmap() {
           y - 971.5
         }px)`;
 
-        let isOverGlowComponent = false;
+        let isOverGlowComponent = true;
 
-        glowComponents.forEach((className) => {
+        nonGlowComponents.forEach((className) => {
           const elements = document.querySelectorAll(`.${className}`);
           elements.forEach((element) => {
-            const rect = element.getBoundingClientRect();
-            if (
-              x >= rect.left &&
-              x <= rect.right &&
-              y >= rect.top &&
-              y <= rect.bottom
-            ) {
-              isOverGlowComponent = true;
+            if (className === "side-element") {
+              // Get the element's dimensions
+              const rect = element.getBoundingClientRect();
+              const elementHeight = rect.height;
+              // Define the middle section (only the middle black part will not glow)
+              const middleStart = rect.top + elementHeight * 0.2;
+              const middleEnd = rect.top + elementHeight * 0.8;
+
+              // Only disable glow if mouse is in middle section
+              if (
+                x >= rect.left &&
+                x <= rect.right &&
+                y >= middleStart &&
+                y <= middleEnd
+              ) {
+                isOverGlowComponent = false;
+              }
+            } else {
+              const rect = element.getBoundingClientRect();
+              if (
+                x >= rect.left &&
+                x <= rect.right &&
+                y >= rect.top &&
+                y <= rect.bottom
+              ) {
+                isOverGlowComponent = false;
+              }
             }
           });
         });

@@ -30,6 +30,7 @@ function DiveIn() {
             </div>
           </div>
         </div>
+
         <img src={image} alt="" />
       </section>
     </>

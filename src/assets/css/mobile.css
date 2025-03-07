@@ -80,7 +80,6 @@
       text-align: center;
       margin-bottom: 37px !important;
       margin-top: 31px !important;
-
     }
   }
 
@@ -126,7 +125,7 @@
       flex-direction: column;
       align-items: center !important;
     }
-    .why-innovatr-cards-container{
+    .why-innovatr-cards-container {
       display: flex;
       flex-direction: column !important;
       align-items: center !important;
@@ -272,8 +271,6 @@
           display: flex;
           flex-direction: column;
           align-items: flex-start !important;
-
-
         }
         img {
           height: 82px;
@@ -309,7 +306,7 @@
         font-size: 36px !important  ;
       }
       span {
-        font-size: 36px ;
+        font-size: 36px;
       }
     }
 
@@ -427,7 +424,6 @@
         }
       }
     }
-    
   }
 }
 
@@ -955,10 +951,10 @@
       left: 50% !important;
       transform: translate(-50%, -50%) !important;
       padding: 0 !important;
-      .shape{
+      .shape {
         z-index: 2 !important;
-      } 
-      img{
+      }
+      img {
         z-index: 1 !important;
       }
       .shape-text {
@@ -1096,7 +1092,7 @@
         height: 85px !important;
         width: auto !important;
       }
-      .revo-text{
+      .revo-text {
         align-items: flex-start !important;
       }
       p {
@@ -1343,27 +1339,27 @@
   }
   .mission-main {
     max-width: 87.73% !important;
-    .buttons{
+    .buttons {
       width: 100% !important;
-      button{
+      button {
         width: 50% !important;
       }
     }
   }
 
-  .tokenization-main{
-    .buttons{
+  .tokenization-main {
+    .buttons {
       width: 100% !important;
-      button{
+      button {
         width: 50% !important;
       }
     }
   }
   .music-main {
     max-width: 87.73% !important;
-    .buttons{
+    .buttons {
       width: 100% !important;
-      button{
+      button {
         width: 50% !important;
       }
     }
@@ -1410,7 +1406,6 @@
     }
   }
 
-
   .start-project-main {
     margin-top: 32px !important;
   }
@@ -1444,7 +1439,7 @@
     margin-top: 0 !important;
   }
   .main-wrapper {
-    z-index: 3;
+    z-index: 99;
   }
   .navbar {
     width: 100% !important;
@@ -1686,22 +1681,19 @@
 }
 
 @media (max-width: 1110px) {
-  .revolutionizing{
+  .revolutionizing {
     margin-top: 0 !important;
   }
-  
-
 }
 
-
 @media (max-width: 440px) {
-  .revolutionizing{
+  .revolutionizing {
     margin-top: 156px !important;
   }
-  .what-we-do{
+  .what-we-do {
     margin-bottom: 0 !important;
   }
-  .why-innovatr{
+  .why-innovatr {
     margin-bottom: 110px !important;
     max-height: calc(1264px - 100px) !important;
     justify-content: end !important;
@@ -1725,7 +1717,7 @@
     padding-top: 0 !important;
     nav {
       flex-direction: column !important;
-      a{
+      a {
         font-size: 16px !important;
       }
     }
@@ -1737,14 +1729,13 @@
     .buttons {
       display: flex !important;
       margin-top: 0 !important;
-
     }
-    .built-item{
-      p{
+    .built-item {
+      p {
         text-align: left !important;
         margin-top: 0 !important;
       }
-      span{
+      span {
         text-align: left !important;
       }
     }
@@ -1896,11 +1887,10 @@
       display: flex;
       margin-top: 65px;
     }
-    .contact-span-mobile-second{
+    .contact-span-mobile-second {
       display: flex;
       margin-top: 20px;
     }
-    
   }
   .built {
     h2 {

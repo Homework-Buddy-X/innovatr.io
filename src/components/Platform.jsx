@@ -4,9 +4,10 @@ import image1 from "../assets/images/platform/1.webp";
 import image2 from "../assets/images/platform/2.webp";
 import PropTypes from "prop-types";
 import { useState } from "react";
-import icon1 from "../assets/images/_Layer_(1).svg";
-import icon2 from "../assets/images/Group 60.svg";
-import icon3 from "../assets/images/_Layer_(2).svg";
+import icon1 from "../assets/images/platform/icon1.svg";
+import icon2 from "../assets/images/platform/icon2.svg";
+import icon3 from "../assets/images/platform/icon3.svg";
+import icon4 from "../assets/images/platform/icon4.svg";
 
 function Platform() {
   const [activeButtonIndex, setActiveButtonIndex] = useState(0);
@@ -32,16 +33,20 @@ function Platform() {
       title: "Tokenize Music",
       description: "Transform your music into digital assets.",
       image: image1,
-      disabled: false,
+      disabled: true,
     },
     {
-      icon: icon2,
+      icon: icon4,
       title: "Track Earnings",
       description: "Monitor your revenue streams in real-time.",
       image: image2,
-      disabled: false,
+      disabled: true,
     },
   ];
+
+  const platformButtonsFiltered = platformButtons.filter(
+    (button) => !button.disabled,
+  );
 
   const handleButtonClick = (index) => {
     if (activeButtonIndex === index || platformButtons[index].disabled) {
@@ -87,12 +92,14 @@ function Platform() {
             </div>
 
             <div className="platform-screenshots">
-              {platformButtons
+              {platformButtonsFiltered
                 .filter((button) => !button.disabled)
                 .map((button, index) => {
                   const relativePosition =
-                    (index - activeButtonIndex + platformButtons.length) %
-                    platformButtons.length;
+                    (index -
+                      activeButtonIndex +
+                      platformButtonsFiltered.length) %
+                    platformButtonsFiltered.length;
 
                   return (
                     <img
@@ -109,8 +116,9 @@ function Platform() {
                             ? "translateX(0%) translateY(0%)"
                             : isImageChanging && relativePosition === 0
                               ? "translateX(0%) translateY(-20%)"
-                              : `translateX(${relativePosition * 10}%) translateY(-${relativePosition * 10}%)`,
-                        zIndex: platformButtons.length - relativePosition,
+                              : `translateX(${relativePosition * 20}%) translateY(-${relativePosition * 30}%)`,
+                        zIndex:
+                          platformButtonsFiltered.length - relativePosition,
                         opacity: relativePosition === 0 ? 1 : 0.5,
                       }}
                     />
@@ -139,7 +147,14 @@ const PlatformButton = ({
       onClick={onClick}
       disabled={disabled}
     >
-      <img src={icon} alt={title} className="platform-icon" />
+      <img
+        src={icon}
+        alt={title}
+        className="platform-icon"
+        style={{
+          filter: isActive ? "none" : "grayscale(100%)",
+        }}
+      />
       <div className="platform-item-content">
         <p className="bai">{title}</p>
         {isActive && (

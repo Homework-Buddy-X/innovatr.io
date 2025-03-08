@@ -1,21 +1,4 @@
 @media (max-width: 1210px) {
-  .platform-left {
-    width: 100% !important;
-    .platform-card {
-      width: 100%;
-      height: fit-content !important;
-    }
-    .platform-items {
-      width: 100%;
-      .platform-item {
-        width: 100%;
-        padding: 16px 25px;
-        border: 1px solid grey;
-        border-radius: 14.35px;
-      }
-    }
-  }
-
   .mobile-text {
     display: flex !important;
   }
@@ -27,27 +10,7 @@
       }
     }
   }
-  .platform {
-    width: 90% !important;
-    flex-direction: column-reverse !important;
-    align-items: center !important;
 
-    h2 {
-      display: none;
-    }
-    .platfrom-right,
-    .platfrom-left {
-      width: 100% !important;
-    }
-    .platform-right {
-      width: 100% !important;
-
-      .back {
-        position: static;
-        transform: translate(0%, 0%) !important;
-      }
-    }
-  }
   .built-items-cont {
     max-width: 90%;
     .buttons {

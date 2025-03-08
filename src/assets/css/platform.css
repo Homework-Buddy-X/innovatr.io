@@ -190,9 +190,12 @@
 }
 
 @media (max-width: 1200px) {
+  .platform {
+    width: 100% !important;
+  }
   .platform-main {
     flex-direction: column;
-    gap: 120px;
+    gap: 200px;
   }
 
   .platform-items {
@@ -207,6 +210,9 @@
 }
 
 @media (max-width: 768px) {
+  .platform-main {
+    gap: 140px;
+  }
   .platform {
     padding: 40px 20px;
   }
@@ -221,6 +227,9 @@
 }
 
 @media (max-width: 480px) {
+  .platform-main {
+    gap: 100px;
+  }
   .platform-header h1 {
     font-size: 36px;
   }

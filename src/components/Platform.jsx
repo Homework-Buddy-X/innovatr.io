@@ -62,7 +62,7 @@ function Platform() {
   };
 
   return (
-    <div className="platform-container">
+    <div className="platform-container container">
       <section className="platform">
         <div className="platform-content">
           <div className="platform-header">

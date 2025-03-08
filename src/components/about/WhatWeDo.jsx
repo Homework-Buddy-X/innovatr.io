@@ -63,9 +63,7 @@ function WhatWeDo() {
               window.open("https://innovatr.gitbook.io/whitepaper", "_blank")
             }
             className="gradient-border-button "
-          >
-            <span>Whitepaper</span>
-          </button>
+          ></button>
         </div>
       </section>
     </>

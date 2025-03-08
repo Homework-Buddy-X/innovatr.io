@@ -13,7 +13,7 @@ function Contact() {
   window.scrollTo(0, 0);
   return (
     <>
-      <div className="wrapper">
+      <div className="wrapper contact-wrapper">
         <div className="main-wrapper">
           <SideElement swap={true} empty={true} />
           <div className="container">

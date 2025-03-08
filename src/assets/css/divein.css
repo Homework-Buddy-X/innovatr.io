@@ -93,6 +93,9 @@
 }
 
 @media (max-width: 440px) {
+  .contact-wrapper .dive-in {
+    margin-top: 200px !important;
+  }
   .dive-in-shape {
     z-index: 4 !important;
     height: auto !important;

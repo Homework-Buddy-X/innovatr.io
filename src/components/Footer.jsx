@@ -51,7 +51,14 @@ function Footer() {
                 <span>Sign up for newsletter</span>
               </div>
               <div className="subscribe">
-                <input type="text" />
+                <input
+                  type="text"
+                  style={{
+                    color: "white",
+                    fontSize: "20px",
+                    paddingInlineStart: "10px",
+                  }}
+                />
                 <button>
                   <span>Subscribe</span>
                 </button>

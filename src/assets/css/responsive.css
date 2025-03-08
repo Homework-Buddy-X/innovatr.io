@@ -10,13 +10,11 @@
 
 .platform {
   width: 1550px;
-  height: 800px;
   display: flex;
 }
 @media (max-width: 1800px) {
   .platform {
     width: 95% !important;
-    height: 800px;
     display: flex;
   }
   .dive-in {

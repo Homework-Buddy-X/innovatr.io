@@ -15,7 +15,7 @@ function Roadmap() {
   const [isGlowVisible, setIsGlowVisible] = useState(true);
   const [isDesktop, setIsDesktop] = useState(window.innerWidth > 768);
 
-  const nonGlowComponents = ["side-element", "footer", "creatorSec", "roadmap"];
+  const nonGlowComponents = ["side-element"];
 
   useEffect(() => {
     window.scrollTo(0, 0);

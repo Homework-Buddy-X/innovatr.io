@@ -670,6 +670,9 @@
     max-width: 1900px !important;
     min-width: 1900px !important;
     padding: 60px !important;
+    .hidden-desktop {
+      display: unset !important;
+    }
     h2 {
       font-size: 40px !important;
     }

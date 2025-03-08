@@ -72,8 +72,8 @@
 
 .images {
   position: relative;
-  min-height: 540px;
-  min-width: 540px;
+  min-height: 650px;
+  min-width: 650px;
   img {
     position: absolute;
     width: 100%;
@@ -136,5 +136,18 @@
   }
   .start-project-text-left {
     margin-bottom: 30px;
+  }
+}
+
+@media (min-width: 1400px) {
+  .start-project-main {
+    .images {
+      min-height: 800px;
+      min-width: 800px;
+    }
+    .circle {
+      width: 400px;
+      height: 400px;
+    }
   }
 }

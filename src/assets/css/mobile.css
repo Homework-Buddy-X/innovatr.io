@@ -992,7 +992,7 @@
   .start-project-main {
     height: fit-content;
     display: flex;
-    flex-direction: column-reverse;
+    flex-direction: column;
     align-items: center;
     width: 100% !important;
     gap: 30px;
@@ -1021,21 +1021,6 @@
         margin-top: 23px !important;
         button {
           width: 50% !important;
-        }
-      }
-    }
-    .start-project-image-holder {
-      width: 100% !important;
-      display: flex;
-      justify-content: center !important;
-      .images {
-        width: 100% !important;
-        height: 790px !important;
-        margin-top: 80px !important;
-        .imageOne {
-          width: fit-content;
-          height: auto;
-          max-width: 100%;
         }
       }
     }
@@ -1411,6 +1396,16 @@
 
   .start-project-main {
     margin-top: 32px !important;
+    .images {
+      .moon {
+        width: 80px;
+        height: 80px;
+      }
+      .circle {
+        width: 230px;
+        height: 230px;
+      }
+    }
   }
   .music-main {
     margin-top: 32px !important;
@@ -1501,6 +1496,10 @@
     }
   }
   .start-project-main {
+    .images {
+      min-height: 400px;
+      min-width: 400px;
+    }
     .absolute {
       display: none;
     }
@@ -1919,24 +1918,6 @@
     justify-content: flex-end;
   }
 
-  .start-project-image-holder {
-    width: 100%;
-    position: absolute;
-    z-index: 2;
-    left: -58%;
-    top: -38% !important;
-    .imageOne {
-      height: auto !important;
-      width: 280% !important;
-      max-width: 280% !important;
-      top: 0 !important;
-      -webkit-mask-image: linear-gradient(
-        to bottom,
-        rgba(0, 0, 0, 1),
-        rgba(0, 0, 0, 0)
-      );
-    }
-  }
   .start-project-main {
     padding-bottom: 51px !important;
     margin-top: 0 !important;

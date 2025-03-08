@@ -116,7 +116,6 @@
 .animated-glow {
   transition: 0.1s;
   position: absolute;
-  z-index: 5;
   will-change: transform, opacity;
 }
 

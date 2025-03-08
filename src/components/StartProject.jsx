@@ -1,54 +1,78 @@
 import "../assets/css/startproject.css";
-import image from "../assets/images/mainImage 1.webp";
-import imageTwo from "../assets/images/Mask group.webp";
-import image3 from "../assets/images/Mask group(5).webp";
+import bottom from "../assets/images/hero-image/bottom.webp";
+import circle from "../assets/images/hero-image/circle.webp";
+import icarus from "../assets/images/hero-image/icarus.webp";
+import leftwing from "../assets/images/hero-image/leftwing.webp";
+import marbleMoon from "../assets/images/hero-image/marbleMoon.webp";
+import moon from "../assets/images/hero-image/moon.webp";
 import { useNavigate } from "react-router-dom";
+import { useEffect, useRef } from "react";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
+
 function StartProject() {
   const navigate = useNavigate();
+  const marbleMoonRef = useRef(null);
+  const icarusRef = useRef(null);
+  const leftWingRef = useRef(null);
+  const bottomRef = useRef(null);
+
+  useEffect(() => {
+    // Marble Moon animation - going up
+    gsap.to(marbleMoonRef.current, {
+      y: -20,
+      scrollTrigger: {
+        trigger: ".start-project-main",
+        start: "top-=200 top",
+        end: "bottom center",
+        scrub: 1,
+      },
+    });
+
+    // Icarus animation - going top right
+    gsap.to(icarusRef.current, {
+      x: 20,
+      y: -20,
+      scrollTrigger: {
+        trigger: ".start-project-main",
+        start: "top-=200 top",
+        end: "bottom center",
+        scrub: 1,
+      },
+    });
+
+    // Left Wing animation - going bottom left
+    gsap.to(leftWingRef.current, {
+      x: -20,
+      y: 20,
+      scrollTrigger: {
+        trigger: ".start-project-main",
+        start: "top-=200 top",
+        end: "bottom center",
+        scrub: 1,
+      },
+    });
+
+    // Bottom animation - going bottom
+    gsap.to(bottomRef.current, {
+      y: 20,
+      scrollTrigger: {
+        trigger: ".start-project-main",
+        start: "top-=200 top",
+        end: "bottom center",
+        scrub: 1,
+      },
+    });
+  }, []);
+
   return (
     <>
       <section className="start-project-main">
-        {/* <svg
-          className="bgcircle-home-top"
-          width="1943"
-          height="1943"
-          viewBox="0 0 1943 1943"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <circle
-            opacity="0.36"
-            cx="971.5"
-            cy="971.5"
-            r="971.5"
-            fill="url(#paint0_radial_381_4282)"
-            fill-opacity="0.38"
-          />
-          <defs>
-            <radialGradient
-              id="paint0_radial_381_4282"
-              cx="0"
-              cy="0"
-              r="1"
-              gradientUnits="userSpaceOnUse"
-              gradientTransform="translate(971.5 971.5) rotate(49.1069) scale(876.348)"
-            >
-              <stop stop-color="#FFC9B8" />
-              <stop offset="1" stop-color="#C0684C" stop-opacity="0" />
-            </radialGradient>
-          </defs>
-        </svg> */}
-        <img className="absolute-mobile" src={image3} alt="" />
-
-        <div className="start-project-image-holder">
-          <div className="images">
-            <img className="absolute" src={imageTwo} alt="" />
-
-            <img className="imageOne" src={image} alt="" />
-          </div>
-        </div>
         <div className="start-project-text-left">
           <span className="colored bai">Own a Piece of the Future</span>
+
           <h2 className="bai">
             Empowering <br /> Creativity Through <br /> Blockchain
           </h2>
@@ -67,6 +91,24 @@ function StartProject() {
               <span>Tokenomics</span>
             </button>
           </div>
+        </div>
+        <div className="images">
+          <img src={circle} alt="Circle" className="circle" />
+          <img src={moon} alt="Moon" className="moon" />
+          <img
+            ref={marbleMoonRef}
+            src={marbleMoon}
+            alt="Marble Moon"
+            className="marble-moon"
+          />
+          <img ref={bottomRef} src={bottom} alt="Bottom" className="bottom" />
+          <img
+            ref={leftWingRef}
+            src={leftwing}
+            alt="Left Wing"
+            className="left-wing"
+          />
+          <img ref={icarusRef} src={icarus} alt="Icarus" className="icarus" />
         </div>
       </section>
     </>

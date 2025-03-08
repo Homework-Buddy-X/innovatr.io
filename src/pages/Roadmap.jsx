@@ -12,15 +12,13 @@ import { useEffect } from "react";
 import AnimatedGlow from "../components/AnimatedGlow";
 
 function Roadmap() {
-  const nonGlowComponents = [];
-
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
 
   return (
     <>
-      <AnimatedGlow nonGlowComponents={nonGlowComponents} />
+      <AnimatedGlow />
       <div className="wrapper">
         <div className="main-wrapper">
           <SideElement swap={true} empty={false} count={2} />

@@ -1,9 +1,8 @@
 import { useRef, useEffect, useState } from "react";
 import PropTypes from "prop-types";
 
-const AnimatedGlow = ({ nonGlowComponents }) => {
+const AnimatedGlow = () => {
   const glowRef = useRef(null);
-  const [isGlowVisible, setIsGlowVisible] = useState(true);
   const [currentPos, setCurrentPos] = useState({ x: 0, y: 0 });
   const targetPosRef = useRef({ x: 0, y: 0 });
   const [isDesktop, setIsDesktop] = useState(window.innerWidth > 768);
@@ -28,41 +27,6 @@ const AnimatedGlow = ({ nonGlowComponents }) => {
       const y = e.clientY;
 
       targetPosRef.current = { x: x - 971.5, y: y - 971.5 };
-
-      let isOverGlowComponent = true;
-
-      nonGlowComponents.forEach((className) => {
-        const elements = document.querySelectorAll(`.${className}`);
-        elements.forEach((element) => {
-          if (className === "side-element") {
-            const rect = element.getBoundingClientRect();
-            const elementHeight = rect.height;
-            const middleStart = rect.top + elementHeight * 0.2;
-            const middleEnd = rect.top + elementHeight * 0.8;
-
-            if (
-              x >= rect.left &&
-              x <= rect.right &&
-              y >= middleStart &&
-              y <= middleEnd
-            ) {
-              isOverGlowComponent = false;
-            }
-          } else {
-            const rect = element.getBoundingClientRect();
-            if (
-              x >= rect.left &&
-              x <= rect.right &&
-              y >= rect.top &&
-              y <= rect.bottom
-            ) {
-              isOverGlowComponent = false;
-            }
-          }
-        });
-      });
-
-      setIsGlowVisible(isOverGlowComponent);
     };
 
     window.addEventListener("mousemove", handleMouseMove);
@@ -70,7 +34,7 @@ const AnimatedGlow = ({ nonGlowComponents }) => {
     return () => {
       window.removeEventListener("mousemove", handleMouseMove);
     };
-  }, [isDesktop, nonGlowComponents]);
+  }, [isDesktop]);
 
   useEffect(() => {
     if (!isDesktop) return;
@@ -121,7 +85,6 @@ const AnimatedGlow = ({ nonGlowComponents }) => {
         top: 0,
         left: 0,
         pointerEvents: "none",
-        opacity: isGlowVisible ? 1 : 0,
       }}
     >
       <circle

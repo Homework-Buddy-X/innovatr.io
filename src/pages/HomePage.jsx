@@ -17,15 +17,13 @@ import NavbarArrow from "../components/navbar-arrow";
 import AnimatedGlow from "../components/AnimatedGlow";
 
 function HomePage() {
-  const nonGlowComponents = [];
-
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
 
   return (
     <>
-      <AnimatedGlow nonGlowComponents={nonGlowComponents} />
+      <AnimatedGlow />
 
       <div className="wrapper">
         <div className="main-wrapper">

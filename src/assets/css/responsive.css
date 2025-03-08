@@ -1074,13 +1074,10 @@
   /* mission end */
   /* creator  start */
   .creatorSec {
-    height: 900px !important;
     max-width: 1900px !important;
     min-width: 1900px !important;
     padding: 60px !important;
-    .right {
-      padding: 0 20px !important;
-    }
+
     .creator-card-text {
       margin-left: 24px;
       p {
@@ -1207,7 +1204,7 @@
 @media (max-width: 1330px) {
   /* creator  start */
   .creatorSec {
-    height: 800px !important;
+    height: 1100px !important;
     max-width: 1600px !important;
     min-width: 1600px !important;
     padding: 30px !important;

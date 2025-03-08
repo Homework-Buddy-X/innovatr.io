@@ -7,13 +7,15 @@
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
-  border-radius: 2000px;
   margin-bottom: 190px;
   display: flex;
   flex-direction: column;
   align-items: center;
   z-index: 4;
   padding: 104px 0 !important;
+  .hidden-desktop {
+    display: none;
+  }
   h2 {
     text-align: center;
     color: #cbcbcb;
@@ -49,7 +51,7 @@
   flex-direction: column;
   justify-content: flex-start;
   align-items: flex-start;
-  padding-top: 80px !important;
+  padding-top: 40px !important;
   gap: 28px;
 }
 .left {
@@ -90,7 +92,7 @@
   }
 }
 .mobile {
-  display: none;
+  display: none !important;
 }
 
 .creator-card-text {
@@ -115,5 +117,11 @@
       display: flex;
       justify-content: center;
     }
+  }
+}
+
+@media (min-width: 1400px) {
+  .creatorSec {
+    background-size: contain;
   }
 }

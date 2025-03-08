@@ -1,17 +1,12 @@
-import React from "react";
 import "../assets/css/navbararrow.css";
+import arrow from "../assets/images/navbar-arrow.webp";
 
 const NavbarArrow = () => {
   const handleClick = () => {
     window.scrollTo(0, 0);
   };
   return (
-    <img
-      onClick={handleClick}
-      className="navbar-arrow"
-      src="/src/assets/images/navbar-arrow.webp"
-      alt=""
-    />
+    <img onClick={handleClick} className="navbar-arrow" src={arrow} alt="" />
   );
 };
 

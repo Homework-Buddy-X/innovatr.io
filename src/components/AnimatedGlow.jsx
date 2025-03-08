@@ -79,7 +79,7 @@ const AnimatedGlow = ({ nonGlowComponents }) => {
 
     const updatePosition = () => {
       setCurrentPos((prevPos) => {
-        const easing = 0.1;
+        const easing = 0.04;
         const dx = (targetPosRef.current.x - prevPos.x) * easing;
         const dy = (targetPosRef.current.y - prevPos.y) * easing;
 

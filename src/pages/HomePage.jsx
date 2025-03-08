@@ -17,7 +17,7 @@ import NavbarArrow from "../components/navbar-arrow";
 import AnimatedGlow from "../components/AnimatedGlow";
 
 function HomePage() {
-  const nonGlowComponents = ["side-element", "footer", "creatorSec", "roadmap"];
+  const nonGlowComponents = [];
 
   useEffect(() => {
     window.scrollTo(0, 0);

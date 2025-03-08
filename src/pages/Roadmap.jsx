@@ -12,7 +12,7 @@ import { useEffect } from "react";
 import AnimatedGlow from "../components/AnimatedGlow";
 
 function Roadmap() {
-  const nonGlowComponents = ["side-element"];
+  const nonGlowComponents = [];
 
   useEffect(() => {
     window.scrollTo(0, 0);

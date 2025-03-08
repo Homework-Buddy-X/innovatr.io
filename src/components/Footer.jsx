@@ -3,8 +3,9 @@ import x from "../assets/images/x.svg";
 import dc from "../assets/images/dc.svg";
 import gh from "../assets/images/cib_github.svg";
 import tg from "../assets/images/Vector(4).svg";
-
 import footerLogo from "../assets/images/Vector(1).svg";
+import Lottie from "lottie-react";
+import topBotAnimation from "../assets/lotties/topBot.json";
 
 function Footer() {
   return (
@@ -111,77 +112,58 @@ function Footer() {
           </div>
         </div>
 
-        <div className="img footer">
+        <div className="img footer" style={{ position: "relative" }}>
           <svg
-            width="2269"
-            height="673"
-            viewBox="0 0 2269 673"
+            width="2267"
+            height="672"
+            viewBox="0 0 2267 672"
             fill="none"
             xmlns="http://www.w3.org/2000/svg"
           >
             <path
-              d="M2268 672C2268 672 2268 551.244 2268 402.283V370.41C2268 318.892 2247.72 269.508 2211.66 233.229C2063.77 84.4275 1863.14 1.00017 1654.09 1.00014L614.784 1C405.727 0.999972 205.098 84.7007 57.2082 233.229C21.2346 269.424 1 318.695 1 370.094V402.191C1 551.202 1 672 1 672"
-              stroke="url(#paint0_radial_704_2100)"
-              strokeWidth="2"
-            />
-            <path
-              d="M2268 672C2268 672 2268 551.244 2268 402.283V370.41C2268 318.892 2247.72 269.508 2211.66 233.229C2063.77 84.4275 1863.14 1.00017 1654.09 1.00014L614.784 1C405.727 0.999972 205.098 84.7007 57.2082 233.229C21.2346 269.424 1 318.695 1 370.094V402.191C1 551.202 1 672 1 672"
-              stroke="url(#paint1_radial_704_2100)"
-              strokeWidth="2"
-            />
-            <path
               fillRule="evenodd"
               clipRule="evenodd"
-              d="M34.2129 672.057C34.2129 672.057 34.2129 556.47 34.2129 413.886V383.174C34.2129 333.992 53.8547 286.846 88.7743 252.212C232.331 110.09 427.082 30 630.014 30L1638.87 30.0001C1841.8 30.0002 2036.55 109.829 2180.11 252.212C2215.11 286.926 2234.79 334.181 2234.79 383.476V413.975C2234.79 556.51 2234.79 672.058 2234.79 672.058L34.2129 672.057Z"
+              d="M33.2129 671.057C33.2129 671.057 33.2129 555.47 33.2129 412.886V382.174C33.2129 332.992 52.8547 285.846 87.7743 251.212C231.331 109.09 426.082 29 629.014 29L1637.87 29.0001C1840.8 29.0002 2035.55 108.829 2179.11 251.212C2214.11 285.926 2233.79 333.181 2233.79 382.476V412.975C2233.79 555.51 2233.79 671.058 2233.79 671.058L33.2129 671.057Z"
               fill="#D9D9D9"
             />
             <path
               fillRule="evenodd"
               clipRule="evenodd"
-              d="M34.2129 672.057C34.2129 672.057 34.2129 556.47 34.2129 413.886V383.174C34.2129 333.992 53.8547 286.846 88.7743 252.212C232.331 110.09 427.082 30 630.014 30L1638.87 30.0001C1841.8 30.0002 2036.55 109.829 2180.11 252.212C2215.11 286.926 2234.79 334.181 2234.79 383.476V413.975C2234.79 556.51 2234.79 672.058 2234.79 672.058L34.2129 672.057Z"
-              fill="url(#paint2_radial_704_2100)"
+              d="M33.2129 671.057C33.2129 671.057 33.2129 555.47 33.2129 412.886V382.174C33.2129 332.992 52.8547 285.846 87.7743 251.212C231.331 109.09 426.082 29 629.014 29L1637.87 29.0001C1840.8 29.0002 2035.55 108.829 2179.11 251.212C2214.11 285.926 2233.79 333.181 2233.79 382.476V412.975C2233.79 555.51 2233.79 671.058 2233.79 671.058L33.2129 671.057Z"
+              fill="url(#paint0_radial_1037_821)"
             />
             <path
-              d="M2234.79 672.058C2234.79 672.058 2234.79 556.51 2234.79 413.975V383.476C2234.79 334.181 2215.11 286.926 2180.11 252.212C2036.55 109.829 1841.8 30.0002 1638.87 30.0001L630.014 30C427.082 30 232.331 110.09 88.7743 252.212C53.8547 286.846 34.2129 333.992 34.2129 383.174V413.886C34.2129 556.47 34.2129 672.057 34.2129 672.057"
+              d="M2233.79 671.058C2233.79 671.058 2233.79 555.51 2233.79 412.975V382.476C2233.79 333.181 2214.11 285.926 2179.11 251.212C2035.55 108.829 1840.8 29.0002 1637.87 29.0001L629.014 29C426.082 29 231.331 109.09 87.7743 251.212C52.8547 285.846 33.2129 332.992 33.2129 382.174V412.886C33.2129 555.47 33.2129 671.057 33.2129 671.057"
               stroke="white"
               strokeOpacity="0.17"
             />
             <defs>
               <radialGradient
-                id="paint0_radial_704_2100"
+                id="paint0_radial_1037_821"
                 cx="0"
                 cy="0"
                 r="1"
                 gradientUnits="userSpaceOnUse"
-                gradientTransform="translate(2453.75 211.686) rotate(174.487) scale(1325.38 207.691)"
-              >
-                <stop stopColor="#D78E6E" />
-                <stop offset="1" stopColor="#B96BCE" stopOpacity="0" />
-              </radialGradient>
-              <radialGradient
-                id="paint1_radial_704_2100"
-                cx="0"
-                cy="0"
-                r="1"
-                gradientUnits="userSpaceOnUse"
-                gradientTransform="translate(476.954 88.2192) rotate(27.8895) scale(859.084 725.299)"
-              >
-                <stop stopColor="#D78E6E" />
-                <stop offset="1" stopColor="#B96BCE" stopOpacity="0" />
-              </radialGradient>
-              <radialGradient
-                id="paint2_radial_704_2100"
-                cx="0"
-                cy="0"
-                r="1"
-                gradientUnits="userSpaceOnUse"
-                gradientTransform="translate(4584.21 1982) rotate(-172.625) scale(4186.4 3988.85)"
+                gradientTransform="translate(4583.21 1981) rotate(-172.625) scale(4186.4 3988.85)"
               >
                 <stop stopColor="#120B09" />
                 <stop offset="1" />
               </radialGradient>
             </defs>
           </svg>
+
+          <div
+            style={{
+              position: "absolute",
+              top: 0,
+              left: 0,
+              width: "100%",
+              pointerEvents: "none",
+              zIndex: 1,
+            }}
+          >
+            <Lottie animationData={topBotAnimation} loop={true} />
+          </div>
         </div>
         <div className="img-second">
           <svg

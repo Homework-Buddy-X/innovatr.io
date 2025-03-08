@@ -80,6 +80,28 @@
   }
 }
 
+.shape .lottie {
+  position: absolute;
+  right: -50px;
+  bottom: -20px;
+}
+
+@media (max-width: 1500px) {
+  .shape .lottie {
+    bottom: 0px;
+  }
+}
+
+@media (max-width: 1400px) {
+  .shape .lottie {
+    bottom: 20px;
+  }
+}
+@media (max-width: 1200px) {
+  .shape .lottie {
+    display: none;
+  }
+}
 .container {
   .dive-in {
     margin-top: 30px;

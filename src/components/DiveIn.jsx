@@ -2,14 +2,19 @@ import "../assets/css/divein.css";
 import image from "../assets/images/DOWNLOAD APP 1.webp";
 import rectSection from "../assets/images/rectSection.svg";
 import diveinmobile from "../assets/images/diveinmobile.svg";
+import Lottie from "lottie-react";
+import miniAnimation from "../assets/lotties/mini.json";
 
 function DiveIn() {
   return (
     <>
       <section className="dive-in">
         <div className="dive-in-shape">
-          <div className="shape">
+          <div className="shape" style={{ position: "relative" }}>
             <img className="shape-bg-desktop" src={rectSection} alt="" />
+            <div className="lottie">
+              <Lottie animationData={miniAnimation} />
+            </div>
             <div className="shape-text">
               <img className="shape-bg-mobile" src={diveinmobile} alt="" />
               <h2

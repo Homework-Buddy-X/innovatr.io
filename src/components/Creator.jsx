@@ -1,21 +1,21 @@
 import "../assets/css/creator.css";
 import image from "../assets/images/Untitled-1 1(1).webp";
 import icon from "../assets/images/Blockchain, blocks, new block, lock.svg";
-
 import icon1 from "../assets/images/exchange integration, exchange wallet, money, currency, cryptocurrency.svg";
-
 import icon2 from "../assets/images/user, search, magnifier, person, Nft, blockchain.svg";
-
 import icon3 from "../assets/images/hand, token, gold, treasure.svg";
-
 import icon4 from "../assets/images/laptop, Nft, blockchain, crypto, non-fungible token.svg";
-
 import icon5 from "../assets/images/decentralized autonomous organization, DAO, team, group, tick, network.svg";
+import Lottie from "lottie-react";
+import topBotAnimation from "../assets/lotties/middle.json";
 
 function Creator() {
   return (
     <>
       <section className="creatorSec">
+        <div className="lottie">
+          <Lottie animationData={topBotAnimation} loop={true} />
+        </div>
         <h2 className="bai">
           Own, Invest, Thrive <br />
           in the Creator Economy

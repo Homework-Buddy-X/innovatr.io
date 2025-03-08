@@ -12,7 +12,14 @@ function DiveIn() {
             <img className="shape-bg-desktop" src={rectSection} alt="" />
             <div className="shape-text">
               <img className="shape-bg-mobile" src={diveinmobile} alt="" />
-              <h2 className="bai">Ready to Dive In?</h2>
+              <h2
+                className="bai"
+                style={{
+                  whiteSpace: "nowrap",
+                }}
+              >
+                Ready to Dive In?
+              </h2>
               <span>
                 Join Innovatr and start investing in the future of music, art,{" "}
                 <br />

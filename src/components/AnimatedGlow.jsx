@@ -1,32 +1,21 @@
-import { useRef, useEffect, useState } from "react";
+import { useRef } from "react";
+import gsap from "gsap";
+import { useGSAP } from "@gsap/react";
 import PropTypes from "prop-types";
 
 const AnimatedGlow = () => {
   const glowRef = useRef(null);
-  const [currentPos, setCurrentPos] = useState({ x: 0, y: 0 });
-  const targetPosRef = useRef({ x: 0, y: 0 });
-  const [isDesktop, setIsDesktop] = useState(window.innerWidth > 768);
 
-  useEffect(() => {
-    const handleResize = () => {
-      setIsDesktop(window.innerWidth > 1208);
-    };
-
-    window.addEventListener("resize", handleResize);
-
-    return () => {
-      window.removeEventListener("resize", handleResize);
-    };
-  }, []);
-
-  useEffect(() => {
-    if (!isDesktop) return;
-
+  useGSAP(() => {
     const handleMouseMove = (e) => {
-      const x = e.clientX;
-      const y = e.clientY;
+      if (!glowRef.current) return;
 
-      targetPosRef.current = { x: x - 971.5, y: y - 971.5 };
+      gsap.to(glowRef.current, {
+        x: e.clientX - 971.5,
+        y: e.clientY - 971.5,
+        duration: 0.5,
+        ease: "power2.out",
+      });
     };
 
     window.addEventListener("mousemove", handleMouseMove);
@@ -34,42 +23,9 @@ const AnimatedGlow = () => {
     return () => {
       window.removeEventListener("mousemove", handleMouseMove);
     };
-  }, [isDesktop]);
+  }, []);
 
-  useEffect(() => {
-    if (!isDesktop) return;
-
-    let animationFrameId;
-
-    const updatePosition = () => {
-      setCurrentPos((prevPos) => {
-        const easing = 0.05;
-        const dx = (targetPosRef.current.x - prevPos.x) * easing;
-        const dy = (targetPosRef.current.y - prevPos.y) * easing;
-
-        return {
-          x: prevPos.x + dx,
-          y: prevPos.y + dy,
-        };
-      });
-
-      animationFrameId = requestAnimationFrame(updatePosition);
-    };
-
-    animationFrameId = requestAnimationFrame(updatePosition);
-
-    return () => {
-      cancelAnimationFrame(animationFrameId);
-    };
-  }, [isDesktop]);
-
-  useEffect(() => {
-    if (glowRef.current) {
-      glowRef.current.style.transform = `translate(${currentPos.x}px, ${currentPos.y}px)`;
-    }
-  }, [currentPos]);
-
-  if (!isDesktop) return null;
+  if (typeof window !== "undefined" && window.innerWidth <= 768) return null;
 
   return (
     <svg

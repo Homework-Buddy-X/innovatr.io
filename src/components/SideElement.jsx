@@ -22,10 +22,10 @@ function SideElement({ swap, empty, count = 1 }) {
                 width="965"
                 height="3243"
                 viewBox="0 0 965 3243"
-                fill="none"
+                fill="#020202"
                 xmlns="http://www.w3.org/2000/svg"
               >
-                <g filter="url(#filter0_i_381_4537)">
+                <g>
                   <path d="M159.634 2358.54L1034.53 3235C1034.53 3129.54 1034.54 2980.25 1034.54 2956.26L1034.54 2594.08C1032.69 2588.68 1036.2 2437.42 1034.54 2432.02C1034.54 2376.38 1034.54 2358.54 1034.54 2273.88C1034.54 2212.86 1034.54 2156.34 1034.54 2087.89L1034.52 1910.72C1034.52 1842.27 1034.54 1653.48 1034.54 1577.34C1034.54 1482.15 1034.52 1532.92 1034.52 1437.74L1034.52 988.188L1034.52 450.288C1034.52 426.293 1034.51 103.728 1034.51 8L159.634 884.42C59.2697 985.609 2.99994 1122.88 2.99993 1265.92L2.99987 1977.03C2.99985 2120.07 59.454 2257.35 159.634 2358.54Z" />
                   <path
                     d="M159.634 2358.54L1034.53 3235C1034.53 3129.54 1034.54 2980.25 1034.54 2956.26L1034.54 2594.08C1032.69 2588.68 1036.2 2437.42 1034.54 2432.02C1034.54 2376.38 1034.54 2358.54 1034.54 2273.88C1034.54 2212.86 1034.54 2156.34 1034.54 2087.89L1034.52 1910.72C1034.52 1842.27 1034.54 1653.48 1034.54 1577.34C1034.54 1482.15 1034.52 1532.92 1034.52 1437.74L1034.52 988.188L1034.52 450.288C1034.52 426.293 1034.51 103.728 1034.51 8L159.634 884.42C59.2697 985.609 2.99994 1122.88 2.99993 1265.92L2.99987 1977.03C2.99985 2120.07 59.454 2257.35 159.634 2358.54Z"
@@ -42,63 +42,6 @@ function SideElement({ swap, empty, count = 1 }) {
                   stroke="white"
                   strokeOpacity="0.17"
                 />
-                <defs>
-                  <filter
-                    id="filter0_i_381_4537"
-                    x="-0.000244141"
-                    y="0.748291"
-                    width="1038"
-                    height="3245.5"
-                    filterUnits="userSpaceOnUse"
-                    colorInterpolationFilters="sRGB"
-                  >
-                    <feFlood floodOpacity="0" result="BackgroundImageFix" />
-                    <feBlend
-                      mode="normal"
-                      in="SourceGraphic"
-                      in2="BackgroundImageFix"
-                      result="shape"
-                    />
-
-                    <feComposite
-                      in2="hardAlpha"
-                      operator="arithmetic"
-                      k2="-1"
-                      k3="1"
-                    />
-                    <feColorMatrix
-                      type="matrix"
-                      values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0"
-                    />
-                    <feBlend
-                      mode="normal"
-                      in2="shape"
-                      result="effect1_innerShadow_381_4537"
-                    />
-                  </filter>
-                  <radialGradient
-                    id="paint0_radial_381_4537"
-                    cx="0"
-                    cy="0"
-                    r="1"
-                    gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(-965.518 1919.56) rotate(-10.2804) scale(1843.35 915.5)"
-                  >
-                    <stop stopColor="#120B09" />
-                    <stop offset="1" />
-                  </radialGradient>
-                  <radialGradient
-                    id="paint1_radial_381_4537"
-                    cx="0"
-                    cy="0"
-                    r="1"
-                    gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(-540.165 1741.7) rotate(-3.62777) scale(1099.02 1098.79)"
-                  >
-                    <stop stopColor="#BB72C1" stopOpacity="0.09" />
-                    <stop offset="1" stopColor="#D78E6E" stopOpacity="0" />
-                  </radialGradient>
-                </defs>
               </svg>
               <div className={`lottie-container`}>
                 <Lottie animationData={flow1Animation} loop={true} />

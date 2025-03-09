@@ -66,16 +66,19 @@ function StartProject() {
 
   useGSAP(
     () => {
+      let mm = gsap.matchMedia();
       // Create animations for each element
       ELEMENT_ANIMATIONS.forEach((element) => {
-        gsap.to(element.ref.current, {
-          x: element.animateTo.x,
-          y: element.animateTo.y,
-          ease: ANIMATION_CONFIG.ease,
-          scrollTrigger: {
-            ...ANIMATION_CONFIG.scrollTrigger,
-            trigger: containerRef.current,
-          },
+        mm.add("(min-width: 440px)", () => {
+          gsap.to(element.ref.current, {
+            x: element.animateTo.x,
+            y: element.animateTo.y,
+            ease: ANIMATION_CONFIG.ease,
+            scrollTrigger: {
+              ...ANIMATION_CONFIG.scrollTrigger,
+              trigger: containerRef.current,
+            },
+          });
         });
       });
     },
@@ -107,7 +110,7 @@ function StartProject() {
             </button>
           </div>
         </div>
-        <div className="images">
+        <div className="images absolute-mobile">
           <img src={circle} alt="Circle" className="circle" />
           <img src={moon} alt="Moon" className="moon" />
           <img

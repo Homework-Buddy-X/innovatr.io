@@ -1874,6 +1874,7 @@
 
 @media (max-width: 440px) {
   .start-project-text-left {
+    flex: 1;
     position: relative;
     width: 100% !important;
     max-width: 100% !important;
@@ -1882,7 +1883,7 @@
   }
 
   .start-project-main {
-    padding-bottom: 51px !important;
+    position: relative;
     margin-top: 0 !important;
     height: calc(100vh - 96px) !important;
     .absolute-mobile {
@@ -1892,6 +1893,33 @@
         rgba(0, 0, 0, 0)
       );
     }
+
+    .absolute-mobile {
+      position: absolute;
+      min-height: 900px;
+      min-width: 900px;
+      bottom: 5%;
+      .icarus {
+        transform: translateX(-25%);
+      }
+      .left-wing,
+      .marble-moon {
+        display: none;
+      }
+      .circle {
+        top: 30%;
+        left: 15%;
+        scale: 1.5;
+      }
+      .moon {
+        transform: translateX(150%) translateY(70%);
+        scale: 2;
+      }
+    }
+    .start-project-text-left {
+      margin-bottom: 30px;
+    }
+
     .buttons {
       margin-top: 20px !important;
     }

@@ -31,10 +31,46 @@ function HomePage() {
           <div className="container">
             <Navbar />
             <StartProject />
-            <Revolutionizing />
-            <Built />
+            <div style={{ position: "relative" }}>
+              <div
+                className="gradient-circle"
+                style={{
+                  position: "absolute",
+                  left: "50%",
+                  transform: "translateX(-50%)",
+                  width: "1500px",
+                  height: "1500px",
+                }}
+              />
+              <Revolutionizing />
+            </div>
+            <div style={{ position: "relative" }}>
+              <div
+                className="gradient-circle"
+                style={{
+                  position: "absolute",
+                  left: "50%",
+                  transform: "translateX(-50%)",
+                  width: "1500px",
+                  height: "1500px",
+                }}
+              />
+              <Built />
+            </div>
           </div>
-          <SideElement swap={false} empty={false} className="side-element" />
+          <div style={{ position: "relative" }}>
+            <div
+              className="gradient-circle"
+              style={{
+                position: "absolute",
+                top: "10%",
+                right: "-20%",
+                width: "1500px",
+                height: "1500px",
+              }}
+            />
+            <SideElement swap={false} empty={false} className="side-element" />
+          </div>
         </div>
         <Creator />
         <Platform />

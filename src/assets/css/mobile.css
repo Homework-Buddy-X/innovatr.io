@@ -1885,7 +1885,7 @@
   .start-project-main {
     position: relative;
     margin-top: 0 !important;
-    height: calc(100vh - 96px) !important;
+    height: calc(100dvh - 96px) !important;
     .absolute-mobile {
       -webkit-mask-image: linear-gradient(
         to bottom,

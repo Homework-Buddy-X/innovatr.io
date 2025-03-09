@@ -6,7 +6,6 @@ import tg from "../assets/images/Vector(4).svg";
 import footerLogo from "../assets/images/Vector(1).svg";
 import Lottie from "lottie-react";
 import topBotAnimation from "../assets/lotties/topBot.json";
-
 function Footer() {
   return (
     <>
@@ -32,7 +31,7 @@ function Footer() {
             </div>
 
             <div>
-              <a href="">
+              <a href="/">
                 <img src={tg} alt="" />
               </a>
             </div>
@@ -40,7 +39,9 @@ function Footer() {
         </div>
         <div className="footer-main">
           <div className="footer-top">
-            <img src={footerLogo} alt="Footer" />
+            <a href="/#">
+              <img src={footerLogo} alt="Footer" />
+            </a>
             <div className="text">
               <span>Revolutionizing ownership</span>
               <span> through blockchain technology.</span>
@@ -49,7 +50,7 @@ function Footer() {
           <div className="footer-bottom">
             <div className="footer-left">
               <div className="text">
-                <span>Sign up for newsletter</span>
+                <span>It pays to be early</span>
               </div>
               <div className="subscribe">
                 <input

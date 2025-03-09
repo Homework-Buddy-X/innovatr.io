@@ -21,7 +21,29 @@ function Roadmap() {
       <AnimatedGlow />
       <div className="wrapper">
         <div className="main-wrapper">
-          <SideElement swap={true} empty={false} count={2} />
+          <div style={{ position: "relative" }}>
+            <div
+              className="gradient-circle"
+              style={{
+                position: "absolute",
+                top: "20%",
+                right: "-30%",
+                width: "1500px",
+                height: "1500px",
+              }}
+            />
+            <div
+              className="gradient-circle"
+              style={{
+                position: "absolute",
+                bottom: "20%",
+                right: "-75%",
+                width: "1500px",
+                height: "1500px",
+              }}
+            />
+            <SideElement swap={true} empty={false} count={2} />
+          </div>
 
           <div className="container">
             <Navbar />
@@ -29,7 +51,39 @@ function Roadmap() {
             <Phase />
             <DiveIn />
           </div>
-          <SideElement swap={false} empty={false} count={2} />
+          <div style={{ position: "relative" }}>
+            <div
+              className="gradient-circle"
+              style={{
+                position: "absolute",
+                top: 0,
+                right: 0,
+                width: "1500px",
+                height: "1500px",
+              }}
+            />
+            <div
+              className="gradient-circle"
+              style={{
+                position: "absolute",
+                bottom: "30%",
+                right: "10%",
+                width: "1500px",
+                height: "1500px",
+              }}
+            />
+            <div
+              className="gradient-circle"
+              style={{
+                position: "absolute",
+                bottom: "18%",
+                right: 0,
+                width: "1500px",
+                height: "1500px",
+              }}
+            />
+            <SideElement swap={false} empty={false} count={2} />
+          </div>
         </div>
 
         <Footer />

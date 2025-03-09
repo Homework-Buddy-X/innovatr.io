@@ -98,6 +98,17 @@ function Platform() {
       }}
     >
       <div
+        className="gradient-circle"
+        style={{
+          position: "absolute",
+          top: 0,
+          right: 0,
+          width: "1500px",
+          height: "1500px",
+          zIndex: "-1",
+        }}
+      />
+      <div
         style={{
           backgroundColor: "rgba(0, 0, 0, 0.3)",
           width: "1000px",
@@ -111,6 +122,7 @@ function Platform() {
           zIndex: "-1",
         }}
       />
+
       <div
         style={{
           position: "absolute",

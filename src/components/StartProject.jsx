@@ -112,7 +112,7 @@ function StartProject() {
         </div>
         <div className="images absolute-mobile">
           <img src={circle} alt="Circle" className="circle" />
-          <div className="moon-before"></div>
+          <div className="moon-before gradient-circle" />
           <img src={moon} alt="Moon" className="moon" />
           <img
             ref={marbleMoonRef}

@@ -28,17 +28,53 @@ function Tokenization() {
         </div>
         <TokenizationMain />
 
-        <WhatIsTokenization />
-
+        <div style={{ position: "relative" }}>
+          <div
+            className="gradient-circle"
+            style={{
+              position: "absolute",
+              top: 0,
+              right: 0,
+              transform: "translateX(50%)",
+              width: "1500px",
+              height: "1500px",
+            }}
+          />
+          <WhatIsTokenization />
+        </div>
         <div className="main-wrapper">
           <SideElement empty={true} />
 
-          <div className="container">
+          <div className="container" style={{ position: "relative" }}>
+            <div
+              className="gradient-circle"
+              style={{
+                position: "absolute",
+                top: "50%",
+                left: "50%",
+                transform: "translate(-50%, -50%)",
+                width: "1500px",
+                height: "1500px",
+              }}
+            />
             <TokenizationWork />
           </div>
           <SideElement empty={true} />
         </div>
-        <WhyTokenize />
+        <div style={{ position: "relative" }}>
+          <div
+            className="gradient-circle"
+            style={{
+              position: "absolute",
+              bottom: 0,
+              transform: "translateY(50%)",
+              right: 0,
+              width: "1500px",
+              height: "1500px",
+            }}
+          />
+          <WhyTokenize />
+        </div>
         <GetStarted />
         <TokenizationAction />
 

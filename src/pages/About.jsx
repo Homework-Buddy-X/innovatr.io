@@ -15,36 +15,17 @@ function About() {
   return (
     <>
       <div className="wrapper about">
-        {/* <svg
-          className="bgcircle-about-top"
-          width="1943"
-          height="1943"
-          viewBox="0 0 1943 1943"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <circle
-            opacity="0.36"
-            cx="971.5"
-            cy="971.5"
-            r="971.5"
-            fill="url(#paint0_radial_381_4282)"
-            fill-opacity="0.38"
-          />
-          <defs>
-            <radialGradient
-              id="paint0_radial_381_4282"
-              cx="0"
-              cy="0"
-              r="1"
-              gradientUnits="userSpaceOnUse"
-              gradientTransform="translate(971.5 971.5) rotate(49.1069) scale(876.348)"
-            >
-              <stop stop-color="#FFC9B8" />
-              <stop offset="1" stop-color="#C0684C" stop-opacity="0" />
-            </radialGradient>
-          </defs>
-        </svg> */}
+        <div
+          className="gradient-circle"
+          style={{
+            position: "absolute",
+            top: 0,
+            left: 0,
+            transform: "translateY(-60%)",
+            width: "1500px",
+            height: "1500px",
+          }}
+        />
         <div className="main-wrapper">
           <SideElement swap={true} empty={true} />
 
@@ -56,40 +37,23 @@ function About() {
         </div>
         <WhatWeDo />
         <WhyInnovatr />
-        <Divein />
+        <div style={{ position: "relative" }}>
+          <div
+            className="gradient-circle"
+            style={{
+              position: "absolute",
+              top: "50%",
+              left: 0,
+              transform: "translateY(-50%)",
+              width: "1500px",
+              height: "1500px",
+            }}
+          />
+          <Divein />
+        </div>
 
         <Footer />
 
-        {/* <svg
-          className="bgcircle-about-bottom"
-          width="1943"
-          height="1943"
-          viewBox="0 0 1943 1943"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <circle
-            opacity="0.36"
-            cx="971.5"
-            cy="971.5"
-            r="971.5"
-            fill="url(#paint0_radial_381_4282)"
-            fill-opacity="0.38"
-          />
-          <defs>
-            <radialGradient
-              id="paint0_radial_381_4282"
-              cx="0"
-              cy="0"
-              r="1"
-              gradientUnits="userSpaceOnUse"
-              gradientTransform="translate(971.5 971.5) rotate(49.1069) scale(876.348)"
-            >
-              <stop stop-color="#FFC9B8" />
-              <stop offset="1" stop-color="#C0684C" stop-opacity="0" />
-            </radialGradient>
-          </defs>
-        </svg> */}
         <NavbarArrow />
       </div>
     </>

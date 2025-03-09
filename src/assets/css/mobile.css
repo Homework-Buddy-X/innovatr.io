@@ -1915,6 +1915,17 @@
         transform: translateX(150%) translateY(70%);
         scale: 2;
       }
+      .moon-before {
+        position: absolute;
+        top: 10%;
+        right: 10%;
+        width: 200px;
+        height: 200px;
+        background: linear-gradient(to bottom right, #d48a78, #c275b3);
+        border-radius: 50%;
+        filter: blur(150px);
+        will-change: transform;
+      }
     }
     .start-project-text-left {
       margin-bottom: 30px;

@@ -23,7 +23,20 @@ function Contact() {
           </div>
           <SideElement swap={false} empty={true} />
         </div>
-        <ContactTokenize />
+        <div style={{ position: "relative" }}>
+          <div
+            className="gradient-circle"
+            style={{
+              position: "absolute",
+              top: 0,
+              right: 0,
+              transform: "translateX(50%)",
+              width: "1500px",
+              height: "1500px",
+            }}
+          />
+          <ContactTokenize />
+        </div>
         <div className="container">
           <DiveIn />
         </div>

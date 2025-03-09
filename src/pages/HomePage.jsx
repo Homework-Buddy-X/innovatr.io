@@ -42,9 +42,11 @@ function HomePage() {
               style={{
                 position: "absolute",
                 top: "10%",
-                right: "-20%",
+                right: "0px",
                 width: "1500px",
                 height: "1500px",
+                background:
+                  "radial-gradient(50% 50% at 50% 50%, #2A0B17 0%, rgba(8, 2, 6, 0.00) 100%)",
               }}
             />
             <SideElement swap={false} empty={false} className="side-element" />

@@ -8,8 +8,7 @@ import icon2 from "../assets/images/platform/icon2.svg";
 import icon3 from "../assets/images/platform/icon3.svg";
 import icon4 from "../assets/images/platform/icon4.svg";
 import Lottie from "lottie-react";
-import leftAnimation from "../assets/lotties/left.json";
-import rightAnimation from "../assets/lotties/right.json";
+import appPres from "../assets/lotties/appPres.json";
 
 function DelayedLottie({ animationData, delay }) {
   const lottieRef = useRef(null);
@@ -126,36 +125,15 @@ function Platform() {
       <div
         style={{
           position: "absolute",
-          left: 0,
-          transform: "translateX(-80%) translateY(-20%)",
           pointerEvents: "none",
+          transform: "translateY(-10%) translateX(-10vw)",
+          maxWidth: "3000px",
           zIndex: -2,
         }}
+        className="right-lotties"
       >
-        <Lottie animationData={leftAnimation} loop={true} />
+        <Lottie animationData={appPres} loop={true} />
       </div>
-      {[
-        { translateY: "-15%", translateX: "0%", delay: 0 },
-        { translateY: "-15%", translateX: "40%", delay: 0.3 },
-        { translateY: "-15%", translateX: "10%", delay: 0.15 },
-      ].map((transform, index) => (
-        <div
-          key={index}
-          style={{
-            position: "absolute",
-            right: 0,
-            transform: `translateY(${transform.translateY}) translateX(${transform.translateX})`,
-            pointerEvents: "none",
-            zIndex: -2,
-          }}
-          className="right-lotties"
-        >
-          <DelayedLottie
-            animationData={rightAnimation}
-            delay={transform.delay}
-          />
-        </div>
-      ))}
 
       <div className="platform-container container">
         <section className="platform">

@@ -12,6 +12,7 @@
     "format:check": "prettier --check \"src/**/*.{js,jsx,ts,tsx,css,md,json}\" --config .prettierrc"
   },
   "dependencies": {
+    "@gsap/react": "^2.1.2",
     "gsap": "^3.12.7",
     "lottie-react": "^2.4.1",
     "prettier": "^3.5.3",

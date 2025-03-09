@@ -6,11 +6,23 @@ import leftwing from "../assets/images/hero-image/leftwing.webp";
 import marbleMoon from "../assets/images/hero-image/marbleMoon.webp";
 import moon from "../assets/images/hero-image/moon.webp";
 import { useNavigate } from "react-router-dom";
-import { useEffect, useRef } from "react";
+import { useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { useGSAP } from "@gsap/react";
 
 gsap.registerPlugin(ScrollTrigger);
+
+// Animation configuration
+const ANIMATION_CONFIG = {
+  distance: 20,
+  ease: "none",
+  scrollTrigger: {
+    start: "top-=200 top",
+    end: "bottom center",
+    scrub: true,
+  },
+};
 
 function StartProject() {
   const navigate = useNavigate();
@@ -18,58 +30,61 @@ function StartProject() {
   const icarusRef = useRef(null);
   const leftWingRef = useRef(null);
   const bottomRef = useRef(null);
+  const containerRef = useRef(null);
 
-  useEffect(() => {
-    // Marble Moon animation - going up
-    gsap.to(marbleMoonRef.current, {
-      y: -20,
-      scrollTrigger: {
-        trigger: ".start-project-main",
-        start: "top-=200 top",
-        end: "bottom center",
-        scrub: 1,
+  // Element-specific animations with their refs
+  const ELEMENT_ANIMATIONS = [
+    {
+      ref: marbleMoonRef,
+      animateTo: {
+        x: 0,
+        y: -ANIMATION_CONFIG.distance,
       },
-    });
+    },
+    {
+      ref: icarusRef,
+      animateTo: {
+        x: ANIMATION_CONFIG.distance,
+        y: -ANIMATION_CONFIG.distance,
+      },
+    },
+    {
+      ref: leftWingRef,
+      animateTo: {
+        x: -ANIMATION_CONFIG.distance,
+        y: ANIMATION_CONFIG.distance,
+      },
+    },
+    {
+      ref: bottomRef,
+      animateTo: {
+        x: 0,
+        y: ANIMATION_CONFIG.distance,
+      },
+    },
+  ];
 
-    // Icarus animation - going top right
-    gsap.to(icarusRef.current, {
-      x: 20,
-      y: -20,
-      scrollTrigger: {
-        trigger: ".start-project-main",
-        start: "top-=200 top",
-        end: "bottom center",
-        scrub: 1,
-      },
-    });
-
-    // Left Wing animation - going bottom left
-    gsap.to(leftWingRef.current, {
-      x: -20,
-      y: 20,
-      scrollTrigger: {
-        trigger: ".start-project-main",
-        start: "top-=200 top",
-        end: "bottom center",
-        scrub: 1,
-      },
-    });
-
-    // Bottom animation - going bottom
-    gsap.to(bottomRef.current, {
-      y: 20,
-      scrollTrigger: {
-        trigger: ".start-project-main",
-        start: "top-=200 top",
-        end: "bottom center",
-        scrub: 1,
-      },
-    });
-  }, []);
+  useGSAP(
+    () => {
+      // Create animations for each element
+      ELEMENT_ANIMATIONS.forEach((element) => {
+        gsap.to(element.ref.current, {
+          x: element.animateTo.x,
+          y: element.animateTo.y,
+          ease: ANIMATION_CONFIG.ease,
+          scrollTrigger: {
+            ...ANIMATION_CONFIG.scrollTrigger,
+            trigger: containerRef.current,
+          },
+        });
+      });
+    },
+    { scope: containerRef },
+  );
 
   return (
     <>
-      <section className="start-project-main">
+      <section ref={containerRef} className="start-project-main">
         <div className="start-project-text-left">
           <span className="colored bai">Own a Piece of the Future</span>
 

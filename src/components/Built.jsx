@@ -9,36 +9,16 @@ function Built() {
   return (
     <>
       <section className="built">
-        {/* <svg
-          className="bgcircle"
-          width="1943"
-          height="1943"
-          viewBox="0 0 1943 1943"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <circle
-            opacity="0.36"
-            cx="971.5"
-            cy="971.5"
-            r="971.5"
-            fill="url(#paint0_radial_381_4282)"
-            fill-opacity="0.38"
-          />
-          <defs>
-            <radialGradient
-              id="paint0_radial_381_4282"
-              cx="0"
-              cy="0"
-              r="1"
-              gradientUnits="userSpaceOnUse"
-              gradientTransform="translate(971.5 971.5) rotate(49.1069) scale(876.348)"
-            >
-              <stop stop-color="#FFC9B8" />
-              <stop offset="1" stop-color="#C0684C" stop-opacity="0" />
-            </radialGradient>
-          </defs>
-        </svg> */}
+        <div
+          className="gradient-circle"
+          style={{
+            position: "absolute",
+            left: "50%",
+            transform: "translateX(-50%)",
+            width: "1500px",
+            height: "1500px",
+          }}
+        />
         <h2 className="bai">
           Built for Visionaries, <br />
           Backed by Communities

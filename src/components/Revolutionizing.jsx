@@ -9,6 +9,16 @@ function Revolutionizing() {
   return (
     <>
       <section className="revolutionizing">
+        <div
+          className="gradient-circle"
+          style={{
+            position: "absolute",
+            left: 0,
+            transform: "translateX(-50%)",
+            width: "1000px",
+            height: "1000px",
+          }}
+        />
         <h2 className="bai">
           Revolutionizing <br />
           Creative Funding & Ownership

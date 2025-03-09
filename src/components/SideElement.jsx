@@ -6,7 +6,12 @@ import PropTypes from "prop-types";
 function SideElement({ swap, empty, count = 1 }) {
   return (
     <>
-      <div className={`side ${swap ? "swap" : ""}`}>
+      <div
+        className={`side ${swap ? "swap" : ""}`}
+        style={{
+          zIndex: 12,
+        }}
+      >
         {!empty ? (
           Array.from({ length: count }).map((_, index) => (
             <div

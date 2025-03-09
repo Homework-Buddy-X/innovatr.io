@@ -107,7 +107,9 @@ function Footer() {
               <a href="#">Privacy Policy</a>
             </nav>
             <div className="copyright">
-              <span>© 2024 Innovatr. All rights reserved.</span>
+              <span>
+                © {new Date().getFullYear()} Innovatr. All rights reserved.
+              </span>
             </div>
           </div>
         </div>

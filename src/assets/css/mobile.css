@@ -1401,8 +1401,9 @@
       margin-top: 0 !important;
       padding-right: 24px !important;
     }
-    .imageMobile {
+    .images .imageMobile {
       display: block !important;
+      transform: translateX(23%) !important;
     }
     .imageDesk {
       display: none !important;

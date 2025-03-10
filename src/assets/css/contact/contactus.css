@@ -103,3 +103,9 @@
 .gradient-border-button::after {
   content: "Whitepaper";
 }
+
+@media (max-width: 1200px) {
+  .form-container .lottie-contact-form {
+    display: none;
+  }
+}

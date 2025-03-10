@@ -2,10 +2,22 @@
 
 import "../../assets/css/contact/contacttokenize.css";
 import image from "../../assets/images/contact-form.svg";
-
+import topBotAnimation from "../../assets/lotties/middle.json";
+import Lottie from "lottie-react";
 export default function TokenizationForm() {
   return (
-    <div className="form-container bai">
+    <div className="form-container bai" style={{ position: "relative" }}>
+      <div
+        style={{
+          position: "absolute",
+          pointerEvents: "none",
+          zIndex: 1,
+          width: "2250px",
+        }}
+        className="lottie-contact-form"
+      >
+        <Lottie animationData={topBotAnimation} loop={true} />
+      </div>
       <div
         className="gradient-circle"
         style={{

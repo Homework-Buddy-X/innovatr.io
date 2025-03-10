@@ -2,7 +2,9 @@ import { useState, useEffect } from "react";
 import "../../assets/css/tokenization/whytokenize.css";
 import image from "../../assets/images/tokenization31 1.webp";
 import image2 from "../../assets/images/tokenization31 1(1).webp";
-
+import Lottie from "lottie-react";
+import middleAnimation from "../../assets/lotties/middle.json";
+import topAnimation from "../../assets/lotties/topBot.json";
 function WhyTokenize() {
   const [isMobile, setIsMobile] = useState(false);
 
@@ -20,8 +22,15 @@ function WhyTokenize() {
 
   return (
     <>
-      <section className="why-tokenization">
+      <section className="why-tokenization" style={{ position: "relative" }}>
         <div className="tokenization-background">
+          <div className="lottie-middle">
+            <Lottie animationData={middleAnimation} loop={true} />
+          </div>
+          <div className="lottie-top">
+            <Lottie animationData={topAnimation} loop={true} />
+          </div>
+
           <div className="why-tokenization-right">
             <img src={isMobile ? image2 : image} alt="" />
           </div>

@@ -1,14 +1,25 @@
-import Tokenization from "../../pages/Tokenization";
 import "../../assets/css/tokenization/whatistokenization.css";
 
 import image from "../../assets/images/tokenomics1 1.webp";
 import { useNavigate } from "react-router-dom";
+import Lottie from "lottie-react";
+import middleAnimation from "../../assets/lotties/middle.json";
+import topAnimation from "../../assets/lotties/topBot.json";
 
 function WhatIsTokenization() {
   const navigate = useNavigate();
   return (
     <>
-      <section className="what-is-tokenization">
+      <section
+        className="what-is-tokenization"
+        style={{ position: "relative" }}
+      >
+        <div className="lottie-middle">
+          <Lottie animationData={middleAnimation} loop={true} />
+        </div>
+        <div className="lottie-top">
+          <Lottie animationData={topAnimation} loop={true} />
+        </div>
         <div className="tokenization-background">
           <div className="what-is-tokenization-left">
             <img src={image} alt="" />

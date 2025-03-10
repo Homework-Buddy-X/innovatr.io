@@ -9,7 +9,6 @@ import Phase from "../components/roadmap/Phase";
 import DiveIn from "../components/DiveIn";
 import NavbarArrow from "../components/navbar-arrow";
 import { useEffect } from "react";
-import AnimatedGlow from "../components/AnimatedGlow";
 
 function Roadmap() {
   useEffect(() => {
@@ -18,7 +17,6 @@ function Roadmap() {
 
   return (
     <>
-      <AnimatedGlow />
       <div className="wrapper">
         <div className="main-wrapper">
           <div style={{ position: "relative" }}>

@@ -8,6 +8,7 @@ import About from "./pages/About.jsx";
 import Roadmap from "./pages/Roadmap.jsx";
 import Tokenization from "./pages/Tokenization.jsx";
 import Contact from "./pages/Contact.jsx";
+import AnimatedGlow from "./components/AnimatedGlow.jsx";
 
 const router = createBrowserRouter([
   { path: "/", element: <HomePage /> },
@@ -20,6 +21,8 @@ const router = createBrowserRouter([
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
+    <AnimatedGlow />
+
     <RouterProvider router={router} />
   </StrictMode>,
 );

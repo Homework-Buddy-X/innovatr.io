@@ -14,7 +14,6 @@ import Platform from "../components/Platform";
 import Roadmap from "../components/Roadmap";
 import Divein from "../components/DiveIn";
 import NavbarArrow from "../components/navbar-arrow";
-import AnimatedGlow from "../components/AnimatedGlow";
 
 function HomePage() {
   useEffect(() => {
@@ -23,8 +22,6 @@ function HomePage() {
 
   return (
     <>
-      <AnimatedGlow />
-
       <div className="wrapper">
         <div className="main-wrapper">
           <SideElement swap={true} empty={false} className="side-element" />

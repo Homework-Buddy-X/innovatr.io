@@ -3,16 +3,19 @@ import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import PropTypes from "prop-types";
 
-const AnimatedGlow = () => {
+const AnimatedGlow = ({ size = 1166 }) => {
   const glowRef = useRef(null);
+  const centerPoint = size / 2;
+  const radius = size / 2;
+  const gradientScale = radius * 0.9; // Maintaining the same ratio as before
 
   useGSAP(() => {
     const handleMouseMove = (e) => {
       if (!glowRef.current) return;
 
       gsap.to(glowRef.current, {
-        x: e.clientX - 971.5,
-        y: e.clientY - 971.5,
+        x: e.clientX - centerPoint,
+        y: e.clientY - centerPoint,
         duration: 0.5,
         ease: "power2.out",
       });
@@ -23,7 +26,7 @@ const AnimatedGlow = () => {
     return () => {
       window.removeEventListener("mousemove", handleMouseMove);
     };
-  }, []);
+  }, [centerPoint]);
 
   if (typeof window !== "undefined" && window.innerWidth <= 768) return null;
 
@@ -31,9 +34,9 @@ const AnimatedGlow = () => {
     <svg
       ref={glowRef}
       className="animated-glow"
-      width="1943"
-      height="1943"
-      viewBox="0 0 1943 1943"
+      width={size}
+      height={size}
+      viewBox={`0 0 ${size} ${size}`}
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       style={{
@@ -45,9 +48,9 @@ const AnimatedGlow = () => {
     >
       <circle
         opacity="0.36"
-        cx="971.5"
-        cy="971.5"
-        r="971.5"
+        cx={centerPoint}
+        cy={centerPoint}
+        r={radius}
         fill="url(#paint0_radial_381_4282)"
         fillOpacity="0.38"
       />
@@ -58,7 +61,7 @@ const AnimatedGlow = () => {
           cy="0"
           r="1"
           gradientUnits="userSpaceOnUse"
-          gradientTransform="translate(971.5 971.5) rotate(49.1069) scale(876.348)"
+          gradientTransform={`translate(${centerPoint} ${centerPoint}) rotate(49.1069) scale(${gradientScale})`}
         >
           <stop stopColor="#FFC9B8" />
           <stop offset="1" stopColor="#C0684C" stopOpacity="0" />
@@ -69,7 +72,7 @@ const AnimatedGlow = () => {
 };
 
 AnimatedGlow.propTypes = {
-  nonGlowComponents: PropTypes.arrayOf(PropTypes.string).isRequired,
+  size: PropTypes.number,
 };
 
 export default AnimatedGlow;

@@ -95,8 +95,8 @@ function StartProject() {
             Empowering <br /> Creativity Through <br /> Blockchain
           </h2>
           <span className="start-project-span">
-            Join a global movement where creators and communities <br />
-            come together to fund, invest, and thrive.
+            Join a global movement where creators and communities come together
+            to fund, invest, and thrive.
           </span>
           <div className="buttons">
             <button onClick={() => navigate("/contact")} className="filled">

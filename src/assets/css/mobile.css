@@ -1372,8 +1372,9 @@
       height: 620px !important;
       .imageOne {
         height: auto !important;
-        width: 135% !important;
-        left: -13% !important;
+        width: 80% !important;
+        left: 50% !important;
+        transform: translateX(-47%);
       }
     }
   }

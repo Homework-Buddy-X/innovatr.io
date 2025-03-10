@@ -56,7 +56,7 @@ function WhatWeDo() {
         </div>
         <div className="buttons">
           <button onClick={() => navigate("/tokenization")} className="filled">
-            <span>Tokenization</span>
+            Tokenization
           </button>
           <button
             onClick={() =>

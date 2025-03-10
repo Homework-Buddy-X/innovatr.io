@@ -76,11 +76,7 @@
     color: #cbcbcb !important;
     margin-bottom: 17px;
   }
-  button.filled {
-    width: 281px;
-    height: 60px;
-    font-size: 24px;
-  }
+
   button.gray-out {
     filter: grayscale(100%);
     opacity: 30%;

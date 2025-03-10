@@ -72,11 +72,9 @@ function Built() {
         </div>
         <div className="buttons">
           <button onClick={() => navigate("/contact")} className="filled">
-            <span>Start Project</span>
+            Start Project
           </button>
-          <button className="gradient-border-button ">
-            <span>Tokenomics</span>
-          </button>
+          <button className="gradient-border-button ">Tokenomics</button>
         </div>
       </section>
     </>

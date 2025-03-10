@@ -65,12 +65,6 @@
   }
 }
 
-.filled {
-  color: black;
-  background: linear-gradient(135deg, #d5897d, #c46cd4);
-  border: 0 solid transparent;
-  border-radius: 10px;
-}
 .revo-text {
   display: flex;
   flex-direction: column;

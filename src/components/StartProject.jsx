@@ -100,13 +100,13 @@ function StartProject() {
           </span>
           <div className="buttons">
             <button onClick={() => navigate("/contact")} className="filled">
-              <span>Start Project</span>
+              Start Project
             </button>
             <button
               onClick={() => navigate("/tokenization")}
               className="gradient-border-button "
             >
-              <span>Tokenomics</span>
+              Tokenomics
             </button>
           </div>
         </div>

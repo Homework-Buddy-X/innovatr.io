@@ -72,12 +72,6 @@
   }
 }
 
-.filled {
-  color: black;
-  background: radial-gradient(circle at calc(50% - 20px) 50%, #d78e6e, #b96bce);
-  border: 0 solid transparent;
-  border-radius: 10px;
-}
 .tokenization-text {
   display: flex;
   flex-direction: column;

@@ -61,7 +61,7 @@ function Revolutionizing() {
 
         <div className="buttons">
           <button onClick={() => navigate("/contact")} className="filled">
-            <span>Start Project</span>
+            Start Project
           </button>
           <button
             onClick={() =>
@@ -69,7 +69,7 @@ function Revolutionizing() {
             }
             className="gradient-border-button"
           >
-            <span>Tokenomics</span>
+            Tokenomics
           </button>
         </div>
       </section>

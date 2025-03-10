@@ -26,7 +26,7 @@ function ContactUs() {
           </span>
           <div className="buttons">
             <button disabled className="filled gray-out">
-              <span> Launch the App</span>
+              Launch the App
             </button>
             <button
               onClick={() =>
@@ -34,7 +34,7 @@ function ContactUs() {
               }
               className="gradient-border-button"
             >
-              <span>Whitepaper</span>
+              Whitepaper
             </button>
           </div>
           <span className="contact-span-mobile">

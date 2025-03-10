@@ -709,17 +709,6 @@
       width: 100% !important;
     }
 
-    .filled {
-      color: black;
-      background: radial-gradient(
-        circle at calc(50% - 20px) 50%,
-        #d78e6e,
-        #b96bce
-      );
-      border: 0 solid transparent;
-      border-radius: 10px;
-    }
-
     .images {
       position: static !important;
       height: auto !important;
@@ -821,12 +810,6 @@
         font-size: 24px;
         cursor: pointer;
       }
-    }
-
-    .filled {
-      color: black;
-      border: 0 solid transparent;
-      border-radius: 10px;
     }
 
     .images {
@@ -1616,12 +1599,6 @@
         font-size: 24px;
         cursor: pointer;
       }
-    }
-
-    .filled {
-      color: black;
-      border: 0 solid transparent;
-      border-radius: 10px;
     }
   }
 

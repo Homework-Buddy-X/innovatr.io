@@ -58,18 +58,6 @@
   }
 }
 
-.filled {
-  color: black;
-  background: radial-gradient(
-    1320.2% 666.74% at -35.4% -188.33%,
-    #d78e6e 0%,
-    #b96bce 100%
-  );
-  /* background: linear-gradient(135deg, #D5897D, #C46CD4); */
-  border: 0 solid transparent;
-  border-radius: 10px;
-}
-
 .images {
   position: relative;
   min-height: 650px;

@@ -53,7 +53,7 @@
 
 .action-tokenization-left {
   position: absolute;
-  left: 294px;
+  left: 260px;
   bottom: 25px;
   z-index: 3;
   max-width: 658px;
@@ -80,7 +80,7 @@
     .action-tokenization-left {
       position: static !important;
       width: 428px !important;
-      height: 360px !important;
+      height: 400px !important;
       img {
         height: 100% !important;
         width: 100 !important;

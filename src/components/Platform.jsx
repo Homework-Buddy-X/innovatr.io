@@ -126,8 +126,7 @@ function Platform() {
         style={{
           position: "absolute",
           pointerEvents: "none",
-          transform: "translateY(-10%) translateX(-10vw)",
-          maxWidth: "3000px",
+          // transform: "translateY(-10%) translateX(-10vw)",
           zIndex: -2,
         }}
         className="right-lotties"

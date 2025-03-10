@@ -6,6 +6,17 @@ import image from "../../assets/images/contact-form.svg";
 export default function TokenizationForm() {
   return (
     <div className="form-container bai">
+      <div
+        className="gradient-circle"
+        style={{
+          position: "absolute",
+          top: 0,
+          right: 0,
+          transform: "translateX(50%)",
+          width: "1500px",
+          height: "1500px",
+        }}
+      />
       <img className="form-background" src={image} alt="" />
       <div className="form-wrapper">
         <div className="form-content">

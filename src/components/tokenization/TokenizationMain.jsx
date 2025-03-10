@@ -13,8 +13,13 @@ function TokenizationMain() {
           <img src={image2} alt="" />
         </div>
         <div className="tokenization-center">
-          <p className="colored bai">
-            Tokenization is changing the way <br /> we invest in creative works.
+          <p
+            className="colored bai"
+            style={{
+              textWrap: "balance",
+            }}
+          >
+            Tokenization is changing the way we invest in creative works.
           </p>
           <h2 className="bai">Unlocking Ownership in Creativity</h2>
           <span>

@@ -18,8 +18,16 @@
     display: none;
   }
 
-  .lottie {
+  .lottie-middle {
     display: none;
+  }
+  .lottie-top {
+    position: absolute;
+    top: -10px;
+    left: 0;
+    width: 120%;
+    transform: translateX(-10%);
+    pointer-events: none;
   }
 
   h2 {
@@ -129,13 +137,26 @@
 @media (min-width: 1400px) {
   .creatorSec {
     background-size: contain;
-    .lottie {
+    .lottie-middle {
       display: block;
       position: absolute;
       top: 20px;
       left: 0;
       width: 100%;
       pointer-events: none;
+    }
+    .lottie-top {
+      display: none;
+    }
+  }
+}
+
+@media (max-width: 1200px) {
+  .creatorSec {
+    .lottie-top {
+      width: 200%;
+      top: 30px;
+      transform: translateX(-25%);
     }
   }
 }

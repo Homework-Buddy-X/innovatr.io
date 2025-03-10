@@ -1891,9 +1891,9 @@
         display: none;
       }
       .circle {
-        top: 30%;
-        left: 15%;
-        scale: 1.5;
+        top: 25%;
+        left: 10%;
+        scale: 2;
       }
       .moon {
         transform: translateX(150%) translateY(70%);

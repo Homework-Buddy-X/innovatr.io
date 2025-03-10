@@ -1102,6 +1102,11 @@
     h2 {
       font-size: 40px !important;
     }
+    .lottie-roadmap {
+      width: 30% !important;
+      left: 50% !important;
+      transform: translateX(-50%) !important;
+    }
     .roadmap-second {
       display: flex;
     }

@@ -5,12 +5,25 @@ import imagetwo from "../assets/images/Mask group(3).webp";
 import imagethree from "../assets/images/roadmapsecodn.svg";
 import imagefour from "../assets/images/Mask group(4).webp";
 import { useNavigate } from "react-router-dom";
-
+import topBotAnimation from "../assets/lotties/topBot.json";
+import Lottie from "lottie-react";
 function Roadmap() {
   const navigate = useNavigate();
   return (
     <>
-      <section className="roadmap">
+      <section className="roadmap" style={{ position: "relative" }}>
+        <div
+          style={{
+            position: "absolute",
+            top: -28,
+            left: 0,
+            pointerEvents: "none",
+            zIndex: 1,
+          }}
+          className="lottie-roadmap"
+        >
+          <Lottie animationData={topBotAnimation} loop={true} />
+        </div>
         <img className="first-bck" src={image} alt="" />
         <img className=" second-bck" src={imagethree} alt="" />
         <img className="roadmap-bck roadmap-first " src={imagetwo} alt="" />

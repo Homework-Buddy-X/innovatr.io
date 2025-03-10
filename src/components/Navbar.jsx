@@ -82,6 +82,15 @@ function Navbar() {
         <div className="mobile-menu-content">
           <div className="mobile-nav-links">
             <NavLink
+              to="/"
+              className={({ isActive }) =>
+                `mobile-link ${isActive ? "active-link" : ""}`
+              }
+              onClick={() => setIsMobileMenuOpen(false)}
+            >
+              home
+            </NavLink>
+            <NavLink
               to="/about"
               className={({ isActive }) =>
                 `mobile-link ${isActive ? "active-link" : ""}`

@@ -6,6 +6,7 @@
   justify-content: center;
   position: relative;
   margin-top: 50px;
+  margin-bottom: 150px;
   span {
     width: 100%;
     color: #bebebe;
@@ -216,6 +217,9 @@
 }
 
 @media (max-width: 1200px) {
+  .form-content {
+    gap: 0.5rem;
+  }
   .form-background {
     display: none;
   }

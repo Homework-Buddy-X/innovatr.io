@@ -20,7 +20,13 @@ function GetStarted() {
               <span>
                 Tokenize your work and directly engage with your community.
               </span>
-              <button disabled className="filled gray-out">
+              <button
+                disabled
+                className="filled gray-out"
+                style={{
+                  width: "95%",
+                }}
+              >
                 {" "}
                 Launch the app
               </button>
@@ -35,7 +41,13 @@ function GetStarted() {
               <span>
                 Invest, and own a part of the projects you believe in.
               </span>
-              <button disabled className="filled gray-out">
+              <button
+                disabled
+                className="filled gray-out"
+                style={{
+                  width: "95%",
+                }}
+              >
                 Launch the app
               </button>
             </div>

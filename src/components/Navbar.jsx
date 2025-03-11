@@ -110,7 +110,7 @@ function Navbar() {
             </NavLink>
 
             <a
-              className="bai mobile-link"
+              className="mobile-link"
               href="https://innovatr.gitbook.io/"
               target="_blank"
               rel="noopener noreferrer"

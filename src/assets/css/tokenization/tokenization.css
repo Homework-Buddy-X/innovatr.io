@@ -187,7 +187,13 @@
 .why-tokenization .lottie-middle {
   display: none;
 }
-
+@media (min-width: 1200px) {
+  .tokenization-main {
+    min-height: 840px;
+    overflow: hidden;
+    margin-bottom: 100px;
+  }
+}
 @media (min-width: 1500px) {
   .what-is-tokenization,
   .why-tokenization,

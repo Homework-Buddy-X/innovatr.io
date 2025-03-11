@@ -32,10 +32,10 @@ function Built() {
               <span>Fund albums, concerts, and exclusive content..</span>
             </div>
             <button
-              onClick={() => navigate("/contact")}
+              onClick={() => navigate("/tokenization")}
               className="gradient-border-button"
             >
-              Start Project
+              Tokenization
             </button>
           </div>
 
@@ -47,10 +47,10 @@ function Built() {
               <span>Turn ideas into reality through tokenized ownership.</span>
             </div>
             <button
-              onClick={() => navigate("/contact")}
+              onClick={() => navigate("/roadmap")}
               className="gradient-border-button"
             >
-              Start Project
+              Roadmap
             </button>
           </div>
           <div className="built-item">
@@ -63,10 +63,10 @@ function Built() {
             </div>
 
             <button
-              onClick={() => navigate("/contact")}
+              onClick={() => navigate("/about")}
               className="gradient-border-button"
             >
-              Start Project
+              Read More
             </button>
           </div>
         </div>

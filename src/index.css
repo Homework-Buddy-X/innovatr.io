@@ -55,6 +55,9 @@ h2 {
 
 /*  */
 /* Mobile styles (default) */
+.what-is-tokenization,
+.why-tokenization,
+.action-tokenization,
 .creatorSec,
 .what-we-do {
   .lottie-middle {
@@ -62,6 +65,9 @@ h2 {
   }
 }
 
+.what-is-tokenization,
+.why-tokenization,
+.action-tokenization,
 .roadmap,
 .what-we-do,
 .creatorSec {
@@ -72,7 +78,9 @@ h2 {
     pointer-events: none;
   }
 }
-
+.what-is-tokenization,
+.why-tokenization,
+.action-tokenization,
 .creatorSec,
 .what-we-do {
   .lottie-bottom {
@@ -101,6 +109,9 @@ h2 {
 
 /* Tablet and up */
 @media (min-width: 441px) {
+  .what-is-tokenization,
+  .why-tokenization,
+  .action-tokenization,
   .creatorSec,
   .what-we-do {
     .lottie-bottom {
@@ -112,6 +123,16 @@ h2 {
       top: 25px;
       width: 200%;
       transform: translateX(-25%);
+    }
+  }
+  .what-is-tokenization,
+  .why-tokenization,
+  .action-tokenization {
+    .lottie-bottom {
+      bottom: -10px;
+    }
+    .lottie-top {
+      top: 5px;
     }
   }
 }
@@ -131,6 +152,9 @@ h2 {
 }
 
 @media (min-width: 1200px) {
+  .what-is-tokenization,
+  .why-tokenization,
+  .action-tokenization,
   .creatorSec,
   .what-we-do {
     .lottie-bottom {
@@ -160,6 +184,9 @@ h2 {
 
 /* Desktop */
 @media (min-width: 1400px) {
+  .what-is-tokenization,
+  .why-tokenization,
+  .action-tokenization,
   .creatorSec,
   .what-we-do {
     .lottie-middle {
@@ -170,6 +197,24 @@ h2 {
       width: 100%;
       pointer-events: none;
     }
+    .lottie-top,
+    .lottie-bottom {
+      display: none;
+    }
+  }
+  .what-is-tokenization,
+  .why-tokenization,
+  .action-tokenization {
+    .lottie-middle {
+      transform: scale(1.03);
+    }
+  }
+}
+@media (min-width: 800px) and (max-width: 1500px) {
+  .what-is-tokenization,
+  .why-tokenization,
+  .action-tokenization {
+    .lottie-middle,
     .lottie-top,
     .lottie-bottom {
       display: none;

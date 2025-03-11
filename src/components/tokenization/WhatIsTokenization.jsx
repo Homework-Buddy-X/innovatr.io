@@ -4,7 +4,8 @@ import image from "../../assets/images/tokenomics1 1.webp";
 import { useNavigate } from "react-router-dom";
 import Lottie from "lottie-react";
 import middleAnimation from "../../assets/lotties/middle.json";
-import topAnimation from "../../assets/lotties/topBot.json";
+import topAnimation from "../../assets/lotties/topMobile.json";
+import bottomAnimation from "../../assets/lotties/botMobile.json";
 
 function WhatIsTokenization() {
   const navigate = useNavigate();
@@ -19,6 +20,9 @@ function WhatIsTokenization() {
         </div>
         <div className="lottie-top">
           <Lottie animationData={topAnimation} loop={true} />
+        </div>
+        <div className="lottie-bottom">
+          <Lottie animationData={bottomAnimation} loop={true} />
         </div>
         <div className="tokenization-background">
           <div className="what-is-tokenization-left">

@@ -4,7 +4,9 @@ import image from "../../assets/images/tokenization31 1.webp";
 import image2 from "../../assets/images/tokenization31 1(1).webp";
 import Lottie from "lottie-react";
 import middleAnimation from "../../assets/lotties/middle.json";
-import topAnimation from "../../assets/lotties/topBot.json";
+import topAnimation from "../../assets/lotties/topMobile.json";
+import bottomAnimation from "../../assets/lotties/botMobile.json";
+
 function WhyTokenize() {
   const [isMobile, setIsMobile] = useState(false);
 
@@ -29,6 +31,9 @@ function WhyTokenize() {
           </div>
           <div className="lottie-top">
             <Lottie animationData={topAnimation} loop={true} />
+          </div>
+          <div className="lottie-bottom">
+            <Lottie animationData={bottomAnimation} loop={true} />
           </div>
 
           <div className="why-tokenization-right">

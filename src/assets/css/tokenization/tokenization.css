@@ -134,10 +134,11 @@
 }
 @media (max-width: 440px) {
   .tokenization-background {
-    background-image: url("../../images/mobileBg.svg") !important;
+    background-image: url("../../images/roadmapsecodn.svg") !important;
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
+    border-radius: 50px !important;
   }
   .tokenization-main {
     .buttons {
@@ -164,29 +165,6 @@
   }
 }
 
-@media (max-width: 800px) {
-  .action-tokenization .lottie-top,
-  .what-is-tokenization .lottie-top,
-  .why-tokenization .lottie-top {
-    display: block !important;
-    position: absolute;
-    top: 5px;
-    left: 0;
-    width: 200%;
-    transform: translateX(-25%);
-    pointer-events: none;
-  }
-}
-.action-tokenization .lottie-top,
-.what-is-tokenization .lottie-top,
-.why-tokenization .lottie-top {
-  display: none;
-}
-.action-tokenization .lottie-middle,
-.what-is-tokenization .lottie-middle,
-.why-tokenization .lottie-middle {
-  display: none;
-}
 @media (min-width: 1200px) {
   .tokenization-main {
     min-height: 840px;
@@ -199,17 +177,5 @@
   .why-tokenization,
   .action-tokenization {
     background-size: contain;
-    .lottie-middle {
-      display: block;
-      position: absolute;
-      top: 20px;
-      left: 0;
-      width: 100%;
-      pointer-events: none;
-      transform: scale(1.03);
-    }
-    .lottie-top {
-      display: none;
-    }
   }
 }

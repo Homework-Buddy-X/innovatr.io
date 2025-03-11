@@ -78,7 +78,8 @@
     width: 271px;
     height: 271px;
     right: 50%;
-    animation: rotate 20s linear infinite;
+    opacity: 0.3;
+    animation: rotate 40s linear infinite;
   }
 }
 @keyframes rotate {

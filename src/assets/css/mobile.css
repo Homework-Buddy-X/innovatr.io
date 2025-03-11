@@ -1891,10 +1891,12 @@
         display: none;
       }
       .circle {
-        top: 25%;
-        left: 10%;
-        scale: 2;
+        top: 0;
+        left: 0;
+        scale: 3.5;
+        animation: rotate-mobile 40s linear infinite;
       }
+
       .moon {
         transform: translateX(150%) translateY(70%);
         scale: 2;
@@ -1927,5 +1929,14 @@
         display: none;
       }
     }
+  }
+}
+
+@keyframes rotate-mobile {
+  from {
+    transform: translate(33%, 42%) rotate(0deg);
+  }
+  to {
+    transform: translate(33%, 42%) rotate(360deg);
   }
 }

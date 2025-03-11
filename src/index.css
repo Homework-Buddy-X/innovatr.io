@@ -55,29 +55,36 @@ h2 {
 
 /*  */
 /* Mobile styles (default) */
-.creatorSec .lottie-middle {
-  display: none;
+.creatorSec,
+.what-we-do {
+  .lottie-middle {
+    display: none;
+  }
 }
 
-.roadmap .lottie-top,
-.roadmap .lottie-bottom,
-.creatorSec .lottie-top,
-.creatorSec .lottie-bottom {
-  position: absolute;
-  left: 0;
-  pointer-events: none;
+.roadmap,
+.what-we-do,
+.creatorSec {
+  .lottie-top,
+  .lottie-bottom {
+    position: absolute;
+    left: 0;
+    pointer-events: none;
+  }
 }
 
-.creatorSec .lottie-top {
-  top: -20px;
-  width: 120%;
-  transform: translateX(-10%);
-}
-
-.creatorSec .lottie-bottom {
-  bottom: -25px;
-  width: 140%;
-  transform: translateX(-15%);
+.creatorSec,
+.what-we-do {
+  .lottie-bottom {
+    bottom: -25px;
+    width: 140%;
+    transform: translateX(-15%);
+  }
+  .lottie-top {
+    top: -20px;
+    width: 120%;
+    transform: translateX(-10%);
+  }
 }
 
 .roadmap .lottie-top {
@@ -94,7 +101,8 @@ h2 {
 
 /* Tablet and up */
 @media (min-width: 441px) {
-  .creatorSec {
+  .creatorSec,
+  .what-we-do {
     .lottie-bottom {
       bottom: 10px;
       width: 200%;
@@ -123,7 +131,8 @@ h2 {
 }
 
 @media (min-width: 1200px) {
-  .creatorSec {
+  .creatorSec,
+  .what-we-do {
     .lottie-bottom {
       bottom: -25px;
       width: 200%;
@@ -151,16 +160,16 @@ h2 {
 
 /* Desktop */
 @media (min-width: 1400px) {
-  .creatorSec .lottie-middle {
-    display: block;
-    position: absolute;
-    top: 20px;
-    left: 0;
-    width: 100%;
-    pointer-events: none;
-  }
-
-  .creatorSec {
+  .creatorSec,
+  .what-we-do {
+    .lottie-middle {
+      display: block;
+      position: absolute;
+      top: 20px;
+      left: 0;
+      width: 100%;
+      pointer-events: none;
+    }
     .lottie-top,
     .lottie-bottom {
       display: none;

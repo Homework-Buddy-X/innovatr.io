@@ -6,9 +6,10 @@ import icon2 from "../../assets/images/Nft, blockchain, crypto, non-fungible tok
 
 import icon3 from "../../assets/images/Nft, blockchain, graphics, art, design, illustration.svg";
 import { useNavigate } from "react-router-dom";
-import middleAnimation from "../../assets/lotties/middle.json";
-import topAnimation from "../../assets/lotties/topBot.json";
 import Lottie from "lottie-react";
+import middleAnimation from "../../assets/lotties/middle.json";
+import topAnimation from "../../assets/lotties/topMobile.json";
+import bottomAnimation from "../../assets/lotties/botMobile.json";
 
 function WhatWeDo() {
   const navigate = useNavigate();
@@ -24,6 +25,9 @@ function WhatWeDo() {
       </div>
       <div className="lottie-top">
         <Lottie animationData={topAnimation} loop={true} />
+      </div>
+      <div className="lottie-bottom">
+        <Lottie animationData={bottomAnimation} loop={true} />
       </div>
       <h2 className="bai">What We Do</h2>
 

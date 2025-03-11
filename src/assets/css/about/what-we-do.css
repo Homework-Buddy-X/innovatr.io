@@ -105,42 +105,15 @@
       }
     }
     background-image: url("../../images/longMobile.svg") !important;
+    border-radius: 40px !important;
     h2 {
       margin-bottom: 28px !important;
     }
   }
 }
 
-.what-we-do .lottie-top {
-  display: block !important;
-  position: absolute;
-  top: 5px;
-  left: 0;
-  width: 200%;
-  transform: translateX(-25%);
-  pointer-events: none;
-}
-.what-we-do .lottie-top {
-  display: none;
-}
-.what-we-do .lottie-middle {
-  display: none;
-}
-
 @media (min-width: 1200px) {
   .what-we-do {
     background-size: contain;
-    .lottie-middle {
-      display: block;
-      position: absolute;
-      top: 20px;
-      left: 0;
-      width: 100%;
-      pointer-events: none;
-      transform: scale(1.03);
-    }
-    .lottie-top {
-      display: none !important;
-    }
   }
 }

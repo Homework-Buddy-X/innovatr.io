@@ -95,6 +95,21 @@ h2 {
   }
 }
 
+.what-is-tokenization,
+.why-tokenization,
+.action-tokenization {
+  .lottie-bottom {
+    bottom: -25px;
+    width: 200%;
+    transform: translateX(-25%);
+  }
+  .lottie-top {
+    top: -20px;
+    width: 200%;
+    transform: translateX(-25%);
+  }
+}
+
 .roadmap .lottie-top {
   top: -20px;
   width: 40%;

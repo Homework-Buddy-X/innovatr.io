@@ -1102,11 +1102,7 @@
     h2 {
       font-size: 40px !important;
     }
-    .lottie-roadmap {
-      width: 30% !important;
-      left: 50% !important;
-      transform: translateX(-50%) !important;
-    }
+
     .roadmap-second {
       display: flex;
     }
@@ -1627,7 +1623,8 @@
     margin-top: 156px !important;
   }
   .what-we-do {
-    margin-bottom: 0 !important;
+    margin-bottom: 200px !important;
+    padding-block: 100px !important;
   }
   .why-innovatr {
     margin-bottom: 110px !important;

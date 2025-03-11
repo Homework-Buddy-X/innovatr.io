@@ -8,8 +8,8 @@ import icon4 from "../assets/images/laptop, Nft, blockchain, crypto, non-fungibl
 import icon5 from "../assets/images/decentralized autonomous organization, DAO, team, group, tick, network.svg";
 import Lottie from "lottie-react";
 import middleAnimation from "../assets/lotties/middle.json";
-import topAnimation from "../assets/lotties/topBot.json";
-
+import topAnimation from "../assets/lotties/topMobile.json";
+import bottomAnimation from "../assets/lotties/botMobile.json";
 function Creator() {
   return (
     <>
@@ -19,6 +19,9 @@ function Creator() {
         </div>
         <div className="lottie-top">
           <Lottie animationData={topAnimation} loop={true} />
+        </div>
+        <div className="lottie-bottom">
+          <Lottie animationData={bottomAnimation} loop={true} />
         </div>
         <h2 className="bai">
           Own, Invest, Thrive <br />

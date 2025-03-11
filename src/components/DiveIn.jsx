@@ -4,6 +4,7 @@ import rectSection from "../assets/images/rectSection.svg";
 import diveinmobile from "../assets/images/diveinmobile.svg";
 import Lottie from "lottie-react";
 import miniAnimation from "../assets/lotties/mini.json";
+import readyMobile from "../assets/lotties/readyMobile.json";
 
 function DiveIn() {
   return (
@@ -15,8 +16,12 @@ function DiveIn() {
             <div className="lottie">
               <Lottie animationData={miniAnimation} />
             </div>
-            <div className="shape-text">
+            <div className="lottie-mobile">
+              <Lottie animationData={readyMobile} />
+            </div>
+            <div className="shape-text" style={{ position: "relative" }}>
               <img className="shape-bg-mobile" src={diveinmobile} alt="" />
+
               <h2
                 className="bai"
                 style={{

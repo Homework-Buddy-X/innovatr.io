@@ -25,9 +25,7 @@ function Contact() {
         </div>
 
         <ContactTokenize />
-        <div className="container">
-          <DiveIn />
-        </div>
+        <DiveIn />
 
         <Footer />
         <NavbarArrow />

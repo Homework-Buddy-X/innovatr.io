@@ -190,7 +190,7 @@ function Platform() {
                                 : `translateX(${relativePosition * 20}%) translateY(-${relativePosition * 30}%)`,
                           zIndex:
                             platformButtonsFiltered.length - relativePosition,
-                          opacity: relativePosition === 0 ? 1 : 0.75,
+                          opacity: 1,
                         }}
                       />
                     );

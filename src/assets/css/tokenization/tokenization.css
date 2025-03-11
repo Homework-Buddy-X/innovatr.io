@@ -170,6 +170,7 @@
     min-height: 840px;
     overflow: hidden;
     margin-bottom: 100px;
+    margin-top: -40px;
   }
 }
 @media (min-width: 1500px) {

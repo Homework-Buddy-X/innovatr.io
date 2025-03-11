@@ -44,6 +44,7 @@ const AnimatedGlow = ({ size = 1166 }) => {
         top: 0,
         left: 0,
         pointerEvents: "none",
+        zIndex: 0,
       }}
     >
       <circle

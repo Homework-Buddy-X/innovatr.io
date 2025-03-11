@@ -225,6 +225,18 @@ h2 {
       transform: scale(1.03);
     }
   }
+  .roadmap {
+    .lottie-top {
+      top: -50px;
+      width: 105%;
+      transform: translateX(-2.5%);
+    }
+    .lottie-bottom {
+      bottom: -60px;
+      width: 105%;
+      transform: translateX(-2.5%);
+    }
+  }
 }
 @media (min-width: 800px) and (max-width: 1500px) {
   .what-is-tokenization,

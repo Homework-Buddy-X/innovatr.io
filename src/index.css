@@ -90,8 +90,8 @@ h2 {
   }
   .lottie-top {
     top: -20px;
-    width: 120%;
-    transform: translateX(-10%);
+    width: 140%;
+    transform: translateX(-15%);
   }
 }
 
@@ -112,8 +112,8 @@ h2 {
   .what-is-tokenization,
   .why-tokenization,
   .action-tokenization,
-  .creatorSec,
-  .what-we-do {
+  .what-we-do,
+  .creatorSec {
     .lottie-bottom {
       bottom: 10px;
       width: 200%;
@@ -125,6 +125,7 @@ h2 {
       transform: translateX(-25%);
     }
   }
+  .what-we-do,
   .what-is-tokenization,
   .why-tokenization,
   .action-tokenization {

@@ -21,7 +21,7 @@ function Tokenization() {
       <div className="wrapper tokenization">
         <div className="main-wrapper">
           <SideElement empty={true} />
-          <div className="container">
+          <div className="container" style={{ zIndex: 9999 }}>
             <Navbar />
           </div>
 

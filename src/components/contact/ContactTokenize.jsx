@@ -13,6 +13,7 @@ export default function TokenizationForm() {
           pointerEvents: "none",
           zIndex: 1,
           width: "2250px",
+          top: 0,
         }}
         className="lottie-contact-form"
       >

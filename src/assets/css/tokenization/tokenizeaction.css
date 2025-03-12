@@ -120,8 +120,13 @@
 }
 
 @media (max-width: 440px) {
-  .tokenization-background {
-    padding: 80px 0 40px 0 !important;
+  .action-tokenization {
+    .tokenization-background {
+      height: 1255px !important;
+    }
+    .bai {
+      text-align: start !important;
+    }
   }
   .action-tokenization {
     margin-top: 0 !important;

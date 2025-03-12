@@ -37,20 +37,8 @@ function About() {
         </div>
         <WhatWeDo />
         <WhyInnovatr />
-        <div style={{ position: "relative" }}>
-          <div
-            className="gradient-circle"
-            style={{
-              position: "absolute",
-              top: "50%",
-              left: 0,
-              transform: "translateY(-50%)",
-              width: "1500px",
-              height: "1500px",
-            }}
-          />
-          <Divein />
-        </div>
+
+        <Divein />
 
         <Footer />
 

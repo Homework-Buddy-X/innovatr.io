@@ -245,3 +245,35 @@
     }
   }
 }
+
+.footer-container {
+  .lottie-top-mobile,
+  .lottie-top {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    pointer-events: none;
+    z-index: 1;
+  }
+  .lottie-top-mobile {
+    top: -20px;
+    width: 120%;
+    transform: translateX(-7.5%);
+  }
+}
+
+.lottie-top {
+  display: none;
+}
+
+@media (min-width: 441px) {
+  .footer-container {
+    .lottie-top-mobile {
+      display: none;
+    }
+    .lottie-top {
+      display: block;
+    }
+  }
+}

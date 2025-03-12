@@ -6,6 +6,7 @@ import tg from "../assets/images/Vector(4).svg";
 import footerLogo from "../assets/images/Vector(1).svg";
 import Lottie from "lottie-react";
 import topBotAnimation from "../assets/lotties/topBot.json";
+import topMobileAnimation from "../assets/lotties/topMobile.json";
 function Footer() {
   return (
     <>
@@ -155,20 +156,11 @@ function Footer() {
             </defs>
           </svg>
 
-          <div
-            style={{
-              position: "absolute",
-              top: 0,
-              left: 0,
-              width: "100%",
-              pointerEvents: "none",
-              zIndex: 1,
-            }}
-          >
+          <div className="lottie-top">
             <Lottie animationData={topBotAnimation} loop={true} />
           </div>
         </div>
-        <div className="img-second">
+        <div className="img-second" style={{ position: "relative" }}>
           <svg
             width="440"
             height="795"
@@ -230,6 +222,9 @@ function Footer() {
               </radialGradient>
             </defs>
           </svg>
+          <div className="lottie-top-mobile">
+            <Lottie animationData={topMobileAnimation} loop={true} />
+          </div>
         </div>
       </div>
     </>

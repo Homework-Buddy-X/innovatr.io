@@ -185,16 +185,14 @@
   }
 }
 
-@media (max-width: 2200px) {
-  .right-lotties {
-    transform: translateY(-10%) translateX(-10vw);
-  }
+.right-lotties {
+  width: min(1644px, 100%);
+  margin-inline: auto;
 }
-@media (min-width: 2200px) {
-  .right-lotties {
-    transform: translateY(-10%);
-  }
+.right-lotties {
+  transform: translateY(-10%) translateX(max(-10vw, -200px));
 }
+
 @media (max-width: 1200px) {
   .platform {
     width: 100% !important;

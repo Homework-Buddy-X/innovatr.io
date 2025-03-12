@@ -2,37 +2,13 @@ import "../assets/css/platform.css";
 import image1 from "../assets/images/platform/1.webp";
 import image2 from "../assets/images/platform/2.webp";
 import PropTypes from "prop-types";
-import { useState, useEffect, useRef } from "react";
+import { useState } from "react";
 import icon1 from "../assets/images/platform/icon1.svg";
 import icon2 from "../assets/images/platform/icon2.svg";
 import icon3 from "../assets/images/platform/icon3.svg";
 import icon4 from "../assets/images/platform/icon4.svg";
 import Lottie from "lottie-react";
 import appPres from "../assets/lotties/appPres.json";
-
-function DelayedLottie({ animationData, delay }) {
-  const lottieRef = useRef(null);
-
-  useEffect(() => {
-    setTimeout(() => {
-      lottieRef.current?.play();
-    }, delay * 1000);
-  }, [delay]);
-
-  return (
-    <Lottie
-      lottieRef={lottieRef}
-      animationData={animationData}
-      loop={true}
-      autoplay={false}
-    />
-  );
-}
-
-DelayedLottie.propTypes = {
-  animationData: PropTypes.object.isRequired,
-  delay: PropTypes.number.isRequired,
-};
 
 function Platform() {
   const [activeButtonIndex, setActiveButtonIndex] = useState(0);

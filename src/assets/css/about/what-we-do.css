@@ -104,7 +104,8 @@
         height: 52px !important;
       }
     }
-    background-image: url("../../images/roadmapsecodn.svg") !important;
+    background-image: url("../../images/what-we-do-mobile.svg") !important;
+    background-position: top;
     h2 {
       margin-bottom: 28px !important;
     }

@@ -31,7 +31,9 @@ function Roadmap() {
             <span>
               The VATR token allocation is designer to support long- <br /> term
               growth, community involvement, and project <br /> sustainability.
-              <br /> <br />
+              <div>
+                <br />
+              </div>
               Team allocation ensures responsible project <br />
               management, while the strategic reserve enables <br />
               partnerships and ecosystem development. A <br />
@@ -94,8 +96,9 @@ function Roadmap() {
               Explore the exciting phases that will shape Innovatr’s <br />
               future—from tokenizing creative assets to global <br />
               expansion and industry leadership.
-              <br />
-              <br />
+              <div>
+                <br />
+              </div>
               Check out our roadmap to see how we’re building a <br />
               decentralized creative ecosystem for music, art, real <br />
               estate, and IP.

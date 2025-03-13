@@ -116,6 +116,12 @@
 }
 
 @media (max-width: 440px) {
+  .roadmap-bottom,
+  .roadmap-top {
+    span > br {
+      display: none;
+    }
+  }
   .roadmap-text {
     padding: 5rem 14rem !important;
     ul {

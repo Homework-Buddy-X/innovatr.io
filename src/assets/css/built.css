@@ -54,15 +54,20 @@
     width: 100%;
     height: auto;
   }
+  .built-item-1 .gradient-border-button::after {
+    content: "Tokenization" !important;
+  }
+  .built-item-2 .gradient-border-button::after {
+    content: "Roadmap" !important;
+  }
+  .built-item-3 .gradient-border-button::after {
+    content: "Read More" !important;
+  }
   .built-item {
     display: flex;
     flex-direction: column;
     align-items: center;
     width: 30%;
-
-    .gradient-border-button::after {
-      content: "Start Project" !important;
-    }
 
     p {
       font-size: 32px;

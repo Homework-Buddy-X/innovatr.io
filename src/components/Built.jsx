@@ -25,7 +25,7 @@ function Built() {
         </h2>
 
         <div className="built-items-cont">
-          <div className="built-item">
+          <div className="built-item built-item-1">
             <img src={image} alt="" />
             <div className="built-text">
               <p>Artist & Musicians</p>
@@ -39,7 +39,7 @@ function Built() {
             </button>
           </div>
 
-          <div className="built-item">
+          <div className="built-item built-item-2">
             <img src={image1} alt="" />
 
             <div className="built-text">
@@ -53,7 +53,7 @@ function Built() {
               Roadmap
             </button>
           </div>
-          <div className="built-item">
+          <div className="built-item built-item-3">
             <img src={image2} alt="" />
             <div className="built-text">
               <p>Investors & Fans</p>

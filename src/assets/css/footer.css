@@ -62,7 +62,7 @@
   .text {
     color: #cbcbcb;
     font-weight: 500;
-    font-size: 32px;
+    font-size: 24px;
     display: flex;
     flex-direction: column;
   }
@@ -78,9 +78,9 @@
 .subscribe {
   width: 542px;
   display: flex;
-  margin-top: 33px;
+  margin-top: 20px;
   input {
-    height: 60px;
+    height: 50px;
     width: calc(100% - 186px);
     border-top-left-radius: 12px;
     border-bottom-left-radius: 12px;
@@ -88,6 +88,11 @@
     border: 1px solid rgba(255, 255, 255, 0.2);
   }
   button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #cbcbcb;
+    cursor: pointer;
     width: 186px;
     border: none !important;
     border-top-right-radius: 12px;
@@ -276,4 +281,32 @@
       display: block;
     }
   }
+}
+
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #ffffff;
+  border-top: 2px solid transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.subscribe button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.subscription-status {
+  font-size: 14px;
+  text-align: left;
 }

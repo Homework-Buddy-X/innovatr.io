@@ -843,10 +843,8 @@
     .subscribe {
       flex-direction: column !important;
       gap: 20px !important;
-      margin-top: 30px !important;
       input {
         width: 100% !important;
-        height: 56px !important;
         border-radius: 9.19px !important;
       }
       button {

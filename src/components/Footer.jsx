@@ -7,7 +7,49 @@ import footerLogo from "../assets/images/Vector(1).svg";
 import Lottie from "lottie-react";
 import topBotAnimation from "../assets/lotties/topBot.json";
 import topMobileAnimation from "../assets/lotties/topMobile.json";
+import { useState } from "react";
+import axios from "axios";
+
 function Footer() {
+  const [isLoading, setIsLoading] = useState(false);
+  const [subscriptionStatus, setSubscriptionStatus] = useState({
+    type: "",
+    message: "",
+  });
+
+  const handleSubscribe = async (e) => {
+    e.preventDefault();
+    const formData = new FormData(e.target);
+    const email = formData.get("email");
+
+    setIsLoading(true);
+    setSubscriptionStatus({ type: "", message: "" });
+
+    try {
+      await axios.post(
+        `${import.meta.env.VITE_BASE_API_URL}/api/newsletter/subscribe`,
+        {
+          email,
+        },
+      );
+
+      setSubscriptionStatus({
+        type: "success",
+        message: "Successfully subscribed to newsletter!",
+      });
+      e.target.reset();
+    } catch (err) {
+      setSubscriptionStatus({
+        type: "error",
+        message:
+          err.response?.data?.error?.issues[0]?.message ||
+          "Failed to subscribe. Please try again.",
+      });
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
   return (
     <>
       <div className="footer-container">
@@ -53,19 +95,40 @@ function Footer() {
               <div className="text">
                 <span>It pays to be early</span>
               </div>
-              <div className="subscribe">
+              <form onSubmit={handleSubscribe} className="subscribe">
                 <input
-                  type="text"
+                  required
+                  type="email"
+                  name="email"
+                  placeholder="Enter your email"
                   style={{
                     color: "white",
-                    fontSize: "20px",
+                    fontSize: "18px",
                     paddingInlineStart: "10px",
                   }}
                 />
-                <button>
-                  <span>Subscribe</span>
+                <button type="submit" disabled={isLoading}>
+                  {isLoading ? (
+                    <div className="spinner"></div>
+                  ) : (
+                    <span>Subscribe</span>
+                  )}
                 </button>
-              </div>
+              </form>
+              {subscriptionStatus.message && (
+                <div
+                  className={`subscription-status ${subscriptionStatus.type}`}
+                  style={{
+                    marginTop: "10px",
+                    color:
+                      subscriptionStatus.type === "success"
+                        ? "#4CAF50"
+                        : "#f44336",
+                  }}
+                >
+                  {subscriptionStatus.message}
+                </div>
+              )}
             </div>
             <div className="footer-right">
               <nav>

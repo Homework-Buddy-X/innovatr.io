@@ -80,17 +80,10 @@
     }
 
     .footer-bottom .footer-left {
-      .text {
-        span {
-          font-size: 20px !important;
-        }
-      }
       .subscribe {
         width: 382px;
         display: flex;
-        margin-top: 33px;
         input {
-          height: 40px;
           width: calc(100% - 100px);
         }
         button {

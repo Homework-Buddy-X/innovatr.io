@@ -9,6 +9,7 @@ import Roadmap from "./pages/Roadmap.jsx";
 import Tokenization from "./pages/Tokenization.jsx";
 import Contact from "./pages/Contact.jsx";
 import AnimatedGlow from "./components/AnimatedGlow.jsx";
+import { Toaster } from "react-hot-toast";
 
 // Layout component that conditionally renders AnimatedGlow
 const RootLayout = () => {
@@ -45,5 +46,6 @@ const router = createBrowserRouter([
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <RouterProvider router={router} />
+    <Toaster />
   </StrictMode>,
 );

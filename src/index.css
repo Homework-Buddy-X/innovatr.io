@@ -180,10 +180,25 @@ h2 {
   }
 }
 @media (min-width: 1200px) {
+  .creatorSec {
+    .lottie-middle {
+      display: block;
+      position: absolute;
+      top: -10px;
+      left: 0;
+      width: 140%;
+      pointer-events: none;
+      transform: translateX(-15%);
+    }
+    .lottie-top,
+    .lottie-bottom {
+      display: none;
+    }
+  }
+
   .what-is-tokenization,
   .why-tokenization,
   .action-tokenization,
-  .creatorSec,
   .what-we-do {
     .lottie-bottom {
       bottom: -25px;
@@ -223,6 +238,7 @@ h2 {
       left: 0;
       width: 100%;
       pointer-events: none;
+      transform: translateX(0);
     }
     .lottie-top,
     .lottie-bottom {

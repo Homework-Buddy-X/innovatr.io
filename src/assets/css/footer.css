@@ -261,10 +261,10 @@
     width: 120%;
     transform: translateX(-7.5%);
   }
-}
 
-.lottie-top {
-  display: none;
+  .lottie-top {
+    display: none;
+  }
 }
 
 @media (min-width: 441px) {

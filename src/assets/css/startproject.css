@@ -80,6 +80,8 @@
     right: 50%;
     opacity: 0.3;
     animation: rotate 40s linear infinite;
+    filter: drop-shadow(0 0 30px rgb(255, 255, 255))
+      drop-shadow(0 0 60px rgb(255, 255, 255));
   }
 }
 @keyframes rotate {

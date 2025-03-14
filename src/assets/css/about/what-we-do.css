@@ -43,7 +43,6 @@
     font-size: 24px;
 
     text-align: center;
-    margin-top: 33px;
   }
 }
 
@@ -51,7 +50,6 @@
   display: flex;
   justify-content: center;
   width: 100%;
-  height: 100%;
 
   .cards-container {
     display: flex;
@@ -63,12 +61,13 @@
       align-items: center;
       gap: 25px;
       width: 274px;
-      height: min-content;
-
+      height: 100%;
       .what-we-do-card-text {
         display: flex;
         flex-direction: column;
         align-items: center;
+        justify-content: space-between;
+        flex: 1;
       }
       img {
         height: 82px;
@@ -91,6 +90,9 @@
       .card {
         p {
           text-align: center;
+        }
+        .what-we-do-card-text {
+          gap: 32px;
         }
       }
     }

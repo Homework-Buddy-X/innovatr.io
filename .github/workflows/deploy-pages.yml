@@ -1,0 +1,84 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  # Daily check: once innovatr.io points at GitHub Pages, switch the site over to it.
+  schedule:
+    - cron: "17 6 * * *"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  CUSTOM_DOMAIN: innovatr.io
+
+jobs:
+  domain:
+    runs-on: ubuntu-latest
+    outputs:
+      deploy: ${{ steps.check.outputs.deploy }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          current=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.cname // ""' 2>/dev/null || true)
+          if [ "$current" = "$CUSTOM_DOMAIN" ]; then
+            echo "Custom domain already set."
+            echo "deploy=${{ github.event_name != 'schedule' }}" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          # GitHub Pages apex IPs: 185.199.108-111.153
+          if dig +short A "$CUSTOM_DOMAIN" | grep -qE '^185\.199\.(108|109|110|111)\.153$'; then
+            echo "$CUSTOM_DOMAIN points at GitHub Pages; setting it as the custom domain."
+            gh api -X PUT "repos/$GITHUB_REPOSITORY/pages" -f cname="$CUSTOM_DOMAIN"
+            echo "deploy=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "$CUSTOM_DOMAIN does not point at GitHub Pages yet; staying on github.io."
+            echo "deploy=${{ github.event_name != 'schedule' }}" >> "$GITHUB_OUTPUT"
+          fi
+
+  build:
+    needs: domain
+    if: needs.domain.outputs.deploy == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - id: pages
+        uses: actions/configure-pages@v5
+      - run: npm ci
+      - run: npm run build
+        env:
+          # "" on a custom domain, "/innovatr.io" on github.io
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}/
+          VITE_BASE_API_URL: ${{ vars.VITE_BASE_API_URL || 'https://function-bun-production-a86f.up.railway.app' }}
+          VITE_EMAILJS_SERVICE_ID: ${{ vars.VITE_EMAILJS_SERVICE_ID }}
+          VITE_EMAILJS_TEMPLATE_ID: ${{ vars.VITE_EMAILJS_TEMPLATE_ID }}
+          VITE_EMAILJS_USER_ID: ${{ vars.VITE_EMAILJS_USER_ID }}
+      # Serve the app for deep links like /roadmap that have no file of their own.
+      - run: cp dist/index.html dist/404.html
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -41,7 +41,7 @@ const router = createBrowserRouter([
     element: <TokenizationLayout />,
     children: [{ path: "/tokenization", element: <Tokenization /> }],
   },
-]);
+], { basename: import.meta.env.BASE_URL });
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>

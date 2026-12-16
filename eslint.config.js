@@ -12,4 +12,8 @@ export default [
     },
     rules: { ...js.configs.recommended.rules },
   },
+  {
+    files: ["vite.config.js"],
+    languageOptions: { globals: globals.node },
+  },
 ];
